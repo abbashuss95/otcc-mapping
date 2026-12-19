@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/OWNER/otcc-mapping/schema/mappings.schema.json",
+  "title": "OTCC mapping set",
+  "type": "object",
+  "required": ["meta", "mappings"],
+  "additionalProperties": false,
+  "properties": {
+    "meta": {
+      "type": "object",
+      "required": ["source", "relationship"],
+      "properties": {
+        "source": {"enum": ["official", "inferred"]},
+        "relationship": {"enum": ["related", "as_published"]},
+        "status": {"enum": ["pending", "partial", "complete"]}
+      }
+    },
+    "mappings": {
+      "type": "object",
+      "propertyNames": {"pattern": "^[1-4]-[0-9]{1,2}-[0-9]{1,2}(-[0-9]{1,2})?$"},
+      "additionalProperties": {
+        "type": "object",
+        "required": ["confidence"],
+        "properties": {
+          "confidence": {"enum": ["high", "medium", "low", "official"]},
+          "note": {"type": "string"}
+        },
+        "additionalProperties": {
+          "type": "array",
+          "items": {"type": "string", "minLength": 1},
+          "uniqueItems": true
+        }
+      }
+    }
+  }
+}
