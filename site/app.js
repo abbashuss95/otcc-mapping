@@ -40,7 +40,12 @@ const T = {
   },
 };
 
-const state = { lang: localStorage.getItem("otcc-lang") || "en", controls: [], byId: {}, selected: null };
+// localStorage can be missing or blocked (private mode, pages opened from disk).
+const store = {
+  get(k) { try { return window.localStorage.getItem(k); } catch (_) { return null; } },
+  set(k, v) { try { window.localStorage.setItem(k, v); } catch (_) { /* not saved */ } },
+};
+const state = { lang: store.get("otcc-lang") || "en", controls: [], byId: {}, selected: null };
 const $ = (id) => document.getElementById(id);
 const t = (k) => T[state.lang][k];
 
@@ -165,7 +170,7 @@ function showDetail(id) {
 
 function select(id) {
   state.selected = id;
-  history.replaceState(null, "", "#" + id);
+  try { history.replaceState(null, "", "#" + id); } catch (_) { /* file:// in some browsers */ }
   render();
   if (window.matchMedia("(max-width: 760px)").matches) $("detail").scrollIntoView({ behavior: "smooth" });
 }
@@ -207,7 +212,7 @@ function wire() {
   $("export").addEventListener("click", exportCsv);
   $("lang").addEventListener("click", () => {
     state.lang = state.lang === "en" ? "ar" : "en";
-    localStorage.setItem("otcc-lang", state.lang);
+    store.set("otcc-lang", state.lang);
     applyLang();
   });
 }
