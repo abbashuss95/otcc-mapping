@@ -1,0 +1,118 @@
+# Reference catalogs for the mapping targets.
+# Only identifiers and short titles are listed, to validate mapping targets.
+# Read the source standards for the actual requirements.
+
+frameworks:
+  iec62443-3-3:
+    name: "IEC 62443-3-3:2013 System security requirements and security levels"
+    publisher: IEC / ISA
+    url: https://webstore.iec.ch/en/publication/7033
+    id_pattern: '^SR [1-7]\.[0-9]{1,2}$'
+    items:
+      "SR 1.1": Human user identification and authentication
+      "SR 1.2": Software process and device identification and authentication
+      "SR 1.3": Account management
+      "SR 1.4": Identifier management
+      "SR 1.5": Authenticator management
+      "SR 1.6": Wireless access management
+      "SR 1.7": Strength of password-based authentication
+      "SR 1.8": Public key infrastructure certificates
+      "SR 1.9": Strength of public key authentication
+      "SR 1.10": Authenticator feedback
+      "SR 1.11": Unsuccessful login attempts
+      "SR 1.12": System use notification
+      "SR 1.13": Access via untrusted networks
+      "SR 2.1": Authorization enforcement
+      "SR 2.2": Wireless use control
+      "SR 2.3": Use control for portable and mobile devices
+      "SR 2.4": Mobile code
+      "SR 2.5": Session lock
+      "SR 2.6": Remote session termination
+      "SR 2.7": Concurrent session control
+      "SR 2.8": Auditable events
+      "SR 2.9": Audit storage capacity
+      "SR 2.10": Response to audit processing failures
+      "SR 2.11": Timestamps
+      "SR 2.12": Non-repudiation
+      "SR 3.1": Communication integrity
+      "SR 3.2": Malicious code protection
+      "SR 3.3": Security functionality verification
+      "SR 3.4": Software and information integrity
+      "SR 3.5": Input validation
+      "SR 3.6": Deterministic output
+      "SR 3.7": Error handling
+      "SR 3.8": Session integrity
+      "SR 3.9": Protection of audit information
+      "SR 4.1": Information confidentiality
+      "SR 4.2": Information persistence
+      "SR 4.3": Use of cryptography
+      "SR 5.1": Network segmentation
+      "SR 5.2": Zone boundary protection
+      "SR 5.3": General purpose person-to-person communication restrictions
+      "SR 5.4": Application partitioning
+      "SR 6.1": Audit log accessibility
+      "SR 6.2": Continuous monitoring
+      "SR 7.1": Denial of service protection
+      "SR 7.2": Resource management
+      "SR 7.3": Control system backup
+      "SR 7.4": Control system recovery and reconstitution
+      "SR 7.5": Emergency power
+      "SR 7.6": Network and security configuration settings
+      "SR 7.7": Least functionality
+      "SR 7.8": Control system component inventory
+
+  nist-sp800-53r5:
+    name: "NIST SP 800-53 Rev. 5 controls, as tailored for OT in the NIST SP 800-82 Rev. 3 OT overlay (Appendix F)"
+    publisher: NIST
+    url: https://csrc.nist.gov/pubs/sp/800/82/r3/final
+    id_pattern: '^(AC|AT|AU|CA|CM|CP|IA|IR|MA|MP|PE|PL|PM|PS|PT|RA|SA|SC|SI|SR)-[0-9]{1,2}$'
+    families:
+      AC: Access Control
+      AT: Awareness and Training
+      AU: Audit and Accountability
+      CA: Assessment, Authorization, and Monitoring
+      CM: Configuration Management
+      CP: Contingency Planning
+      IA: Identification and Authentication
+      IR: Incident Response
+      MA: Maintenance
+      MP: Media Protection
+      PE: Physical and Environmental Protection
+      PL: Planning
+      PM: Program Management
+      PS: Personnel Security
+      PT: PII Processing and Transparency
+      RA: Risk Assessment
+      SA: System and Services Acquisition
+      SC: System and Communications Protection
+      SI: System and Information Integrity
+      SR: Supply Chain Risk Management
+
+  nist-csf-2.0:
+    name: "NIST Cybersecurity Framework 2.0 (categories)"
+    publisher: NIST
+    url: https://www.nist.gov/cyberframework
+    id_pattern: '^(GV|ID|PR|DE|RS|RC)\.[A-Z]{2}$'
+    items:
+      GV.OC: Organizational Context
+      GV.RM: Risk Management Strategy
+      GV.RR: Roles, Responsibilities, and Authorities
+      GV.PO: Policy
+      GV.OV: Oversight
+      GV.SC: Cybersecurity Supply Chain Risk Management
+      ID.AM: Asset Management
+      ID.RA: Risk Assessment
+      ID.IM: Improvement
+      PR.AA: Identity Management, Authentication, and Access Control
+      PR.AT: Awareness and Training
+      PR.DS: Data Security
+      PR.PS: Platform Security
+      PR.IR: Technology Infrastructure Resilience
+      DE.CM: Continuous Monitoring
+      DE.AE: Adverse Event Analysis
+      RS.MA: Incident Management
+      RS.AN: Incident Analysis
+      RS.CO: Incident Response Reporting and Communication
+      RS.MI: Incident Mitigation
+      RC.RP: Incident Recovery Plan Execution
+      RC.CO: Incident Recovery Communication
