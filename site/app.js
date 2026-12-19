@@ -16,7 +16,8 @@ const T = {
     domain: "Domain", subdomain: "Subdomain", level: "Facility level", standard: "Standard", source: "Mapping source",
     all: "All", any: "Any", l1: "Level 1 (most critical)", l2: "Level 2", l3: "Level 3",
     both: "Official and inferred", official: "Official (NCA annex)", inferred: "Inferred (this project)",
-    reset: "Reset", export: "Export to Excel (CSV)", pick: "Pick a control to see its mappings.",
+    reset: "Reset", export: "Export to Excel (CSV)", copy: "Copy for Excel",
+    copied: (n) => `Copied ${n} rows. Paste into Excel.`, copyFail: "Copy was blocked by the browser.", pick: "Pick a control to see its mappings.",
     count: (n) => `${n} controls`, levels: "Levels", sub: "Subcontrol of", main: "Main control",
     subcontrols: "Subcontrols", noMap: "No mapping for this control.", conf: "Confidence",
     offTitle: "Official mapping (NCA Mapping Annex)", infTitle: "Inferred mapping (not from the NCA)",
@@ -30,7 +31,8 @@ const T = {
     domain: "المكون الأساسي", subdomain: "المكون الفرعي", level: "مستوى المنشأة", standard: "المعيار", source: "مصدر الربط",
     all: "الكل", any: "أي معيار", l1: "المستوى 1 (الأعلى حساسية)", l2: "المستوى 2", l3: "المستوى 3",
     both: "الرسمي والمستنتج", official: "رسمي (ملحق الهيئة)", inferred: "مستنتج (من المشروع)",
-    reset: "مسح الفلاتر", export: "تصدير لـ Excel (CSV)", pick: "اختر ضابط عشان تشوف الربط حقه.",
+    reset: "مسح الفلاتر", export: "تصدير لـ Excel (CSV)", copy: "نسخ لـ Excel",
+    copied: (n) => `تم نسخ ${n} صف. الصقها في Excel.`, copyFail: "المتصفح منع النسخ.", pick: "اختر ضابط عشان تشوف الربط حقه.",
     count: (n) => `${n} ضابط`, levels: "المستويات", sub: "ضابط فرعي من", main: "ضابط أساسي",
     subcontrols: "الضوابط الفرعية", noMap: "ما فيه ربط لهذا الضابط.", conf: "درجة الثقة",
     offTitle: "الربط الرسمي (ملحق المنهجية والمواءمة)", infTitle: "الربط المستنتج (مو من الهيئة)",
@@ -120,16 +122,21 @@ function render() {
       current = c.subdomain_id;
       const g = document.createElement("li");
       g.className = "group";
-      g.textContent = `${c.subdomain_id} ${c.subdomain}`;
+      g.innerHTML = `<span class="id">${esc(c.subdomain_id)}</span> <bdi>${esc(c.subdomain)}</bdi>`;
       list.appendChild(g);
     }
     const li = document.createElement("li");
     li.className = c.kind === "sub" ? "sub" : "main";
     li.setAttribute("role", "option");
     li.setAttribute("aria-selected", state.selected === c.id ? "true" : "false");
-    li.innerHTML = `<span class="id">${esc(c.id)}</span><span>${esc(c.title)}<span class="lv">L${esc((c.levels || []).join(","))}</span></span>`;
+    li.innerHTML = `<span class="id">${esc(c.id)}</span><span><bdi>${esc(c.title)}</bdi> <span class="lv" dir="ltr">L${esc((c.levels || []).join(","))}</span></span>`;
     li.addEventListener("click", () => select(c.id));
     list.appendChild(li);
+  }
+  // Keep the detail panel in step with the filters: drop a selection the filters now hide.
+  if (state.selected && !rows.some((c) => c.id === state.selected)) {
+    state.selected = null;
+    $("detail").innerHTML = `<p class="hint">${esc(t("pick"))}</p>`;
   }
   if (state.selected) showDetail(state.selected);
 }
@@ -141,10 +148,10 @@ function mappingTable(c, source) {
   const by = {};
   maps.forEach((m) => (by[m.framework] = by[m.framework] || []).push(m.target));
   const rows = ORDER.filter((f) => by[f]).map((f) =>
-    `<tr><th>${esc(LABELS[f])}</th><td>${by[f].map((x) => `<span class="ref" title="${esc(x)}">${esc(x)}</span>`).join("")}</td></tr>`).join("");
+    `<tr><th><bdi>${esc(LABELS[f])}</bdi></th><td>${by[f].map((x) => `<span class="ref" title="${esc(x)}">${esc(x)}</span>`).join("")}</td></tr>`).join("");
   let extra = "";
   if (source === "inferred") {
-    extra = `<p class="note">${esc(t("conf"))}: ${esc(maps[0].confidence)}${maps[0].note ? " · " + esc(maps[0].note) : ""}</p>`;
+    extra = `<p class="note">${esc(t("conf"))}: <bdi>${esc(maps[0].confidence)}</bdi>${maps[0].note ? ` · <bdi>${esc(maps[0].note)}</bdi>` : ""}</p>`;
   }
   const title = source === "official" ? t("offTitle") : t("infTitle");
   return `<h3><span class="badge ${source === "inferred" ? "inf" : ""}">${esc(source)}</span>${esc(title)}</h3><table>${rows}</table>${extra}`;
@@ -155,8 +162,8 @@ function showDetail(id) {
   if (!c) return;
   const kids = state.controls.filter((x) => x.parent === c.id).map((x) => x.id);
   const kind = c.kind === "sub" ? `${t("sub")} ${c.parent}` : t("main");
-  let html = `<h2><span class="id">${esc(c.id)}</span> ${esc(c.title)}</h2>
-    <p class="meta">${esc(c.domain_id)} ${esc(c.domain)} › ${esc(c.subdomain_id)} ${esc(c.subdomain)}<br>
+  let html = `<h2><span class="id">${esc(c.id)}</span> <bdi>${esc(c.title)}</bdi></h2>
+    <p class="meta"><bdi>${esc(c.domain_id)} ${esc(c.domain)}</bdi> › <bdi>${esc(c.subdomain_id)} ${esc(c.subdomain)}</bdi><br>
     ${esc(kind)} · ${esc(t("levels"))}: ${esc((c.levels || []).join(", "))}${kids.length ? ` · ${esc(t("subcontrols"))}: ${kids.map(esc).join(", ")}` : ""}</p>`;
   const body = mappingTable(c, "official") + mappingTable(c, "inferred");
   html += body || `<p class="hint">${esc(t("noMap"))}</p>`;
@@ -175,24 +182,39 @@ function select(id) {
   if (window.matchMedia("(max-width: 760px)").matches) $("detail").scrollIntoView({ behavior: "smooth" });
 }
 
-function exportCsv() {
+function exportRows() {
   const fw = $("framework").value, src = $("source").value;
-  const head = ["otcc_id", "kind", "domain", "subdomain", "title", "levels", "source", "framework", "target", "confidence"];
-  const lines = [head];
+  const rows = [["otcc_id", "kind", "domain", "subdomain", "title", "levels", "source", "framework", "target", "confidence"]];
   for (const c of filtered()) {
     const base = [c.id, c.kind, `${c.domain_id} ${c.domain}`, `${c.subdomain_id} ${c.subdomain}`, c.title, (c.levels || []).join(";")];
     const maps = c.mappings.filter((m) => (!src || m.source === src) && (!fw || m.framework === fw));
-    if (!maps.length) lines.push([...base, "", "", "", ""]);
-    maps.forEach((m) => lines.push([...base, m.source, LABELS[m.framework] || m.framework, m.target, m.confidence]));
+    if (!maps.length) rows.push([...base, "", "", "", ""]);
+    maps.forEach((m) => rows.push([...base, m.source, LABELS[m.framework] || m.framework, m.target, m.confidence]));
   }
-  const csv = lines.map((r) => r.map((v) => `"${String(v).replace(/"/g, '""')}"`).join(",")).join("\r\n");
+  return rows;
+}
+
+function exportCsv() {
+  const csv = exportRows().map((r) => r.map((v) => `"${String(v).replace(/"/g, '""')}"`).join(",")).join("\r\n");
   // BOM so Excel opens the file as UTF-8.
   const blob = new Blob(["\ufeff" + csv], { type: "text/csv;charset=utf-8" });
   const a = document.createElement("a");
   a.href = URL.createObjectURL(blob);
   a.download = "otcc-filtered.csv";
   a.click();
-  URL.revokeObjectURL(a.href);
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+}
+
+// Tab-separated text pastes straight into Excel or Google Sheets cells.
+async function copyTsv() {
+  const rows = exportRows();
+  const tsv = rows.map((r) => r.map((v) => String(v).replace(/[\t\r\n]+/g, " ")).join("\t")).join("\n");
+  try {
+    await navigator.clipboard.writeText(tsv);
+    $("count").textContent = t("copied")(rows.length - 1);
+  } catch (_) {
+    $("count").textContent = t("copyFail");
+  }
 }
 
 function wire() {
@@ -210,6 +232,9 @@ function wire() {
     render();
   });
   $("export").addEventListener("click", exportCsv);
+  $("copy").addEventListener("click", copyTsv);
+  // Embedded viewers (for example a sandboxed frame) can block file downloads: offer copy only there.
+  if (window.self !== window.top) $("export").hidden = true;
   $("lang").addEventListener("click", () => {
     state.lang = state.lang === "en" ? "ar" : "en";
     store.set("otcc-lang", state.lang);
