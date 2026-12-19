@@ -29,4 +29,4 @@ jobs:
       - name: Exports are up to date
         run: |
           python scripts/build_exports.py
-          git diff --exit-code -- exports docs
+          git diff --exit-code -- exports docs explorer
