@@ -1,0 +1,23 @@
+Data license
+
+The data written for this project is licensed under the Creative Commons
+Attribution 4.0 International License (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+This covers:
+  - the control titles in data/otcc.yaml (paraphrases written for this project)
+  - data/mappings/inferred.yaml
+  - data/frameworks.yaml, schema/, and the generated files in exports/ and docs/
+
+Attribution: "otcc-mapping by Abbas Alhamed, CC BY 4.0".
+
+Not covered, and not claimed by this project:
+  - The Operational Technology Cybersecurity Controls (OTCC-1:2022), the OTCC
+    Methodology and Mapping Annex, their structure and control identifiers,
+    which are published by the National Cybersecurity Authority (NCA) of the
+    Kingdom of Saudi Arabia. data/mappings/official.yaml transcribes the
+    references printed in the annex.
+  - IEC 62443, NIST, NERC CIP, DOE C2M2 and NOG 104 identifiers and titles,
+    which belong to their respective publishers.
+
+This project is not affiliated with or endorsed by the NCA, IEC, ISA or NIST.
