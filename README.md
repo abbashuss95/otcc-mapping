@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Saudi NCA OTCC-1:2022 as open, machine-readable data, mapped to IEC 62443 and NIST.</b><br>
-  169 OT cybersecurity controls · 1,221 official cross-references · one CLI to query them
+  169 OT cybersecurity controls · 1,221 official cross-references · a no-install explorer for anyone
 </p>
 
 <p align="center">
@@ -15,34 +15,63 @@
 
 ---
 
-## Why
+## Try it in 2 minutes (no install)
 
-The National Cybersecurity Authority (NCA) publishes the Operational Technology Cybersecurity Controls (OTCC) and their cross-mapping to international standards as PDF files. That works for reading, but not for tooling: you can't query a PDF, diff it between versions, import it into a GRC platform or tag SIEM detections with it.
+1. Download **[`explorer/otcc-explorer.html`](explorer/otcc-explorer.html)** (on that page, click the download icon).
+2. Open the file in any browser: Chrome, Edge, Safari, on a laptop or a phone.
+3. Type a topic such as `remote access`, or pick your facility level, and click a control.
 
-This repository turns OTCC into validated YAML, JSON and CSV, keeps the NCA's own mapping separate from anything inferred, and adds a small CLI to answer everyday questions such as *"what does a Level 3 facility have to implement?"* or *"which OTCC controls does IEC 62443 SR 5.1 cover?"*
+That's it. The file works offline and sends nothing anywhere. Switch to Arabic with the button at the top.
+
+> Once this repository is public, the same page will also be online at `https://abbashuss95.github.io/otcc-mapping/`.
+
+## What is this, in plain words?
+
+Saudi organizations that run industrial systems (oil and gas, power, water, manufacturing) have to follow the NCA's **Operational Technology Cybersecurity Controls (OTCC)**. Most of them also follow international standards such as **IEC 62443** or **NIST**.
+
+The NCA publishes a table showing which international requirements match each OTCC control, but only inside a PDF. This project turns that table into a searchable tool and open data, so you can answer questions like *"we already did X for IEC 62443, which OTCC controls does that help with?"* in seconds instead of scrolling a PDF.
 
 > [!IMPORTANT]
-> **Unofficial.** This project is not affiliated with or endorsed by the NCA. Control titles here are short paraphrases written for search, not the official control text. The Arabic version of OTCC is the binding text. Always check the [official documents](https://nca.gov.sa/en/regulatory-documents/controls-list/otcc/) before relying on a control.
+> **Unofficial.** This project is not affiliated with or endorsed by the NCA. Control titles here are short summaries written for search, not the official control text. The Arabic version of OTCC is the binding text. Always check the [official documents](https://nca.gov.sa/en/regulatory-documents/controls-list/otcc/) before relying on a control.
 
-## OTCC Explorer (no install)
+## Who is it for?
 
-`site/` is a single static page for people who don't use a terminal: compliance and GRC teams, auditors, managers. It works on phone and desktop, in English and Arabic.
+| You are | Start with | What you get |
+|---|---|---|
+| New to OT security | The Explorer | A guided way to learn what OTCC asks for, area by area |
+| GRC, compliance or audit | The Explorer, then **Export to Excel** | A filtered control list for your facility level, with matching 62443 and NIST references |
+| OT security engineer | The Explorer or the `otcc` CLI | Reverse lookups from 62443 SRs and NIST controls to OTCC |
+| Tool builder | `exports/otcc.json` or the CSV files | Clean, validated data to load into a GRC platform, SIEM or script |
 
-- Search by topic, OTCC ID, or a standard ID such as `SR 5.1` or `CM-8` (reverse lookup)
-- Filter by domain, subdomain, facility level, standard, and official vs. inferred mapping
-- Open a control to see every mapping, grouped by standard
-- Export the filtered view to CSV that opens in Excel
+## Everyday questions it answers
 
-It reads `exports/otcc.json` and loads nothing else: no trackers, no external fonts or scripts.
+| Question | How, in the Explorer |
+|---|---|
+| What does a Level 3 facility have to implement? | Facility level: **Level 3**. Then **Export to Excel** for a checklist. |
+| What does OTCC say about asset inventory? | Search `inventory` |
+| We follow IEC 62443. Which OTCC controls does SR 5.1 (network segmentation) relate to? | Search `SR 5.1` |
+| Which OTCC controls touch NIST 800-53 CM-8? | Search `CM-8` |
+| What does the NCA itself map, versus this project's own analysis? | Mapping source: **Official** or **Inferred** |
+| Everything about remote access, for an audit | Search `remote access`, then **Export to Excel** |
 
-**Live page:** `https://abbashuss95.github.io/otcc-mapping/` (available once the repository is public and GitHub Pages is set to "GitHub Actions"; the `pages` workflow publishes it)
+## Words you'll see
 
-To try it locally:
+| Term | Meaning |
+|---|---|
+| **OTCC** | NCA Operational Technology Cybersecurity Controls (OTCC-1:2022). Saudi requirements for securing industrial control systems. They add to the NCA's general Essential Cybersecurity Controls (ECC). |
+| **Domain / Subdomain** | How OTCC is organized: 4 domains (Governance, Defense, Resilience, Third-Party) split into 23 subdomains such as *2-1 Asset Management*. |
+| **Main control / Subcontrol** | A requirement such as `2-1-1`, and the detailed points under it such as `2-1-1-1`. There are 47 main controls and 122 subcontrols. |
+| **Facility level** | How critical a facility is, from **Level 1** (most critical, every control applies) to **Level 3** (fewer controls). The NCA has a method to set each facility's level. |
+| **IEC 62443** | The main international standard series for industrial cybersecurity. *62443-3-3* lists system requirements as **SRs**, for example *SR 5.1 Network segmentation*. *62443-2-1* covers the security program and *62443-3-2* covers risk assessment and zones and conduits. |
+| **NIST SP 800-53 / 800-82** | US security controls (for example *CM-8 System component inventory*) and the NIST guide that applies them to OT. |
+| **NIST CSF** | The NIST Cybersecurity Framework: high-level outcomes such as *ID.AM Asset Management*. |
+| **NERC CIP, DOE C2M2, NOG 104** | Other energy-sector frameworks that the NCA also mapped. |
+| **Official mapping** | What the NCA published in its *OTCC Methodology and Mapping Annex*, copied exactly. |
+| **Inferred mapping** | This project's own mapping to newer versions (IEC 62443-3-3, NIST 800-53 Rev. 5, CSF 2.0), each with a confidence of high, medium or low. Useful for analysis, not proof of compliance. |
 
-```bash
-python -m http.server 8000
-# then open http://localhost:8000/site/
-```
+---
+
+# For engineers and contributors
 
 ## What's inside
 
@@ -55,7 +84,8 @@ python -m http.server 8000
 | `schema/` | JSON Schemas for the catalog and mapping files |
 | `exports/` | Generated `otcc.json`, `otcc-controls.csv`, `otcc-mappings.csv` |
 | `docs/` | Generated mapping tables in Markdown ([official](docs/official-mapping.md), [inferred](docs/inferred-mapping.md)) |
-| `site/` | OTCC Explorer, a static search page (see above) |
+| `site/` | OTCC Explorer source (HTML, CSS, JS), published by the `pages` workflow |
+| `explorer/otcc-explorer.html` | The same Explorer as one offline file with the data inside (generated) |
 | `otcc_mapping/` | Python package and `otcc` CLI |
 | `scripts/import_annex.py` | Re-transcribes the official mapping from the annex PDF |
 
@@ -68,7 +98,7 @@ Every mapping row carries a `source`:
 
 The two are kept in separate files and never merged, so you always know whose claim you are reading.
 
-## Quick start
+## Command-line quick start
 
 ```bash
 git clone https://github.com/abbashuss95/otcc-mapping.git
@@ -161,7 +191,13 @@ pip install -e ".[import]"
 # download the annex PDF from nca.gov.sa first
 python scripts/import_annex.py annex.pdf --check     # list cells that don't fit their column
 python scripts/import_annex.py annex.pdf > data/mappings/official.yaml
-python scripts/build_exports.py
+python scripts/build_exports.py    # also rebuilds explorer/otcc-explorer.html
+```
+
+To work on the Explorer, serve the repository and open `http://localhost:8000/site/`:
+
+```bash
+python -m http.server 8000
 ```
 
 The source PDFs are not committed. They are published by the NCA as *Document Classification: Public, TLP:WHITE*; download them from the official page.
@@ -191,10 +227,12 @@ Maintained by **Abbas Alhamed**, OT cybersecurity engineer (Saudi Arabia).
 
 ## ملخص بالعربي
 
-هذا المشروع يحوّل **ضوابط الأمن السيبراني للأنظمة التشغيلية (OTCC-1:2022)** الصادرة من الهيئة الوطنية للأمن السيبراني إلى بيانات مفتوحة بصيغ YAML وJSON وCSV، مع أداة سطر أوامر للبحث والتصدير.
+هذا المشروع يحوّل **ضوابط الأمن السيبراني للأنظمة التشغيلية (OTCC-1:2022)** الصادرة من الهيئة الوطنية للأمن السيبراني إلى أداة بحث وبيانات مفتوحة، ويربط كل ضابط بالمعايير الدولية مثل IEC 62443 وNIST.
+
+**جرّبه بدون أي تثبيت:** نزّل ملف [`explorer/otcc-explorer.html`](explorer/otcc-explorer.html) وافتحه في أي متصفح، في الجوال أو اللابتوب. تقدر تبحث بموضوع مثل «remote access»، أو تختار مستوى منشأتك، أو تكتب رقم معيار مثل `SR 5.1` وتشوف وش يقابله في OTCC، وبعدها تصدّر النتيجة لـ Excel. وفيه زر يحوّل الواجهة للعربي.
 
 - **الضوابط:** 4 مكونات أساسية، 23 مكون فرعي، 47 ضابط أساسي، 122 ضابط فرعي، مع مستوى المنشأة لكل ضابط.
-- **الربط الرسمي:** منقول من ملحق المنهجية والمواءمة الصادر من الهيئة، ويربط الضوابط بـ IEC 62443 وNIST وNERC CIP وDOE C2M2 وNOG 104.
-- **الربط المستنتج:** ربط إضافي بالإصدارات الحديثة (NIST SP 800-82 Rev. 3 وCSF 2.0)، ومعلَّم بوضوح إنه مو من الهيئة.
+- **الربط الرسمي:** منقول من ملحق المنهجية والمواءمة الصادر من الهيئة.
+- **الربط المستنتج:** ربط إضافي بالإصدارات الحديثة (NIST 800-53 Rev.5 وCSF 2.0)، ومعلَّم بوضوح إنه مو من الهيئة.
 
-المشروع **غير رسمي** وما له علاقة بالهيئة. عناوين الضوابط هنا مختصرة بصياغة المشروع، والنص العربي في وثيقة الهيئة هو المرجع المعتمد.
+المشروع **غير رسمي** وما له علاقة بالهيئة. عناوين الضوابط مختصرة بصياغة المشروع، والنص العربي في وثيقة الهيئة هو المرجع المعتمد.

@@ -6,4 +6,4 @@
 - Official mapping transcribed from the NCA OTCC Methodology and Mapping Annex (1,221 references, 8 standards), with annex issues recorded.
 - Inferred mapping to IEC 62443-3-3, NIST SP 800-53 Rev. 5 (SP 800-82 Rev. 3 overlay) and NIST CSF 2.0 for all 169 controls.
 - JSON Schemas, `otcc` CLI (list, show, search, map, reverse, gaps, stats, export, validate), tests and CI.
-- OTCC Explorer: static bilingual search page in `site/`, with a GitHub Pages workflow.
+- OTCC Explorer: static bilingual search page in `site/`, an offline single-file build in `explorer/`, and a GitHub Pages workflow.
