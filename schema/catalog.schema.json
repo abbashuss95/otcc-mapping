@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/OWNER/otcc-mapping/schema/catalog.schema.json",
+  "title": "OTCC control catalog",
+  "type": "object",
+  "required": ["framework", "domains"],
+  "additionalProperties": false,
+  "$defs": {
+    "levels": {
+      "oneOf": [
+        {"type": "null"},
+        {"type": "array", "items": {"enum": [1, 2, 3]}, "uniqueItems": true}
+      ]
+    },
+    "subcontrol": {
+      "type": "object",
+      "required": ["id", "title", "levels"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {"type": "string", "pattern": "^[1-4]-[0-9]{1,2}-[0-9]{1,2}-[0-9]{1,2}$"},
+        "title": {"type": "string", "minLength": 5, "maxLength": 140},
+        "levels": {"$ref": "#/$defs/levels"},
+        "note": {"type": "string"}
+      }
+    },
+    "control": {
+      "type": "object",
+      "required": ["id", "title", "levels"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {"type": "string", "pattern": "^[1-4]-[0-9]{1,2}-[0-9]{1,2}$"},
+        "title": {"type": "string", "minLength": 5, "maxLength": 140},
+        "levels": {"$ref": "#/$defs/levels"},
+        "note": {"type": "string"},
+        "subcontrols": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/subcontrol"}}
+      }
+    }
+  },
+  "properties": {
+    "framework": {
+      "type": "object",
+      "required": ["id", "name", "version", "publisher", "official_source", "stated_totals"],
+      "properties": {
+        "id": {"type": "string"},
+        "name": {"type": "string"},
+        "short_name": {"type": "string"},
+        "version": {"type": "string"},
+        "publisher": {"type": "string"},
+        "official_source": {"type": "string", "format": "uri"},
+        "binding_language": {"type": "string"},
+        "notes": {"type": "string"},
+        "stated_totals": {
+          "type": "object",
+          "required": ["domains", "subdomains", "main_controls", "subcontrols"],
+          "additionalProperties": {"type": "integer"}
+        }
+      }
+    },
+    "domains": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "subdomains"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {"type": "string", "pattern": "^[1-4]$"},
+          "name": {"type": "string"},
+          "subdomains": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["id", "name", "controls"],
+              "additionalProperties": false,
+              "properties": {
+                "id": {"type": "string", "pattern": "^[1-4]-[0-9]{1,2}$"},
+                "name": {"type": "string"},
+                "controls": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/control"}}
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
