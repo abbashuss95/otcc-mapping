@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "otcc-mapping"
-version = "0.1.0"
+version = "0.2.0"
 description = "Unofficial machine-readable NCA OTCC-1:2022 controls mapped to IEC 62443 and NIST"
 readme = "README.md"
 requires-python = ">=3.10"

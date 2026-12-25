@@ -1,0 +1,28 @@
+name: Bug report
+description: The Explorer, the CLI or an export does not work as expected
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what you saw instead. A screenshot helps.
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where?
+      options:
+        - Explorer (offline file)
+        - Explorer (website)
+        - otcc command line
+        - CSV or JSON export
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Browser or Python version
+      placeholder: Chrome 131 on Windows 11, or Python 3.12

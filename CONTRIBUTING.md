@@ -17,11 +17,13 @@ pip install -e ".[dev]"
 otcc validate
 pytest -q
 ruff check .
-python scripts/build_exports.py   # regenerate exports/ and docs/, and commit them
+python scripts/build_exports.py   # regenerate exports/, docs/ (examples, coverage) and explorer/, and commit them
 ```
 
-CI runs the same steps and fails if `exports/` or `docs/` are out of date.
+CI runs the same steps and fails if `exports/`, `docs/` or `explorer/` are out of date.
+
+Screenshots in `docs/images/` are taken by hand from `explorer/otcc-explorer.html`; retake them when the Explorer looks different.
 
 ## Reporting an issue
 
-Open an issue with the OTCC control ID, what the data says, what it should say, and where you found that (document and page).
+Use **Issues → New issue** and pick a form: **Mapping correction** (control ID, what is wrong, and the source), **Bug report**, or **Question**. Arabic or English are both fine.

@@ -44,6 +44,8 @@ select { width: 100%; max-width: 100%; font: inherit; padding: .4rem; border: 1p
 .id { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-weight: 600; direction: ltr; unicode-bidi: isolate; }
 .lv { display: inline-block; font-size: .72rem; color: var(--muted); margin-inline-start: .3rem; }
 .group .id { margin-inline-end: .35rem; }
+.num { unicode-bidi: isolate; }
+.detail h2 .id { display: block; width: fit-content; font-size: .85em; color: var(--accent); }
 .group { background: var(--bg); font-weight: 600; cursor: default !important; display: block !important; color: var(--muted); font-size: .85rem; }
 .detail { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 1rem;
           max-height: 70vh; overflow: auto; }
@@ -66,3 +68,4 @@ td .ref:hover { border-color: var(--accent); }
   .list, .detail { max-height: none; }
   .detail:empty { display: none; }
 }
+#lang { flex-shrink: 0; white-space: nowrap; }
