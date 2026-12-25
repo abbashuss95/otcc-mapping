@@ -64,10 +64,10 @@ All screenshots are of the real Explorer file in this repository, taken in Chrom
 
 ```mermaid
 flowchart LR
-    A["<b>Published by the NCA</b><br>OTCC-1:2022 document<br>Mapping Annex (PDF)<br>Assessment Tool (Excel)"]
-    B["<b>This repository: data/</b><br>169 controls and levels<br>official mapping: 1,221 refs<br>inferred mapping: current NIST"]
-    C["<b>Checked on every change</b><br>JSON Schemas<br>tests + CI"]
-    D["<b>What you use</b><br>Explorer: one HTML file<br>Excel / CSV exports<br>JSON · otcc CLI"]
+    A["Published by the NCA<br>OTCC-1:2022 document<br>Mapping Annex (PDF)<br>Assessment Tool (Excel)"]
+    B["This repository: data/<br>169 controls and levels<br>official mapping: 1,221 refs<br>inferred mapping: current NIST"]
+    C["Checked on every change<br>JSON Schemas<br>tests + CI"]
+    D["What you use<br>Explorer: one HTML file<br>Excel / CSV exports<br>JSON · otcc CLI"]
     A -- source --> B --> C --> D
 ```
 
