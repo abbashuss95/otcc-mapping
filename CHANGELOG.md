@@ -10,6 +10,8 @@
 - Explorer: clickable example searches, clearer control IDs in Arabic, language button no longer squeezed on phones.
 - `otcc reverse`: one line per control, saying whether the NCA, this project or both map it.
 - Issue forms for mapping corrections, bugs and questions.
+- `pip install .` (without `-e`) now works: data and schemas are installed too, and CI checks it.
+- `otcc ... | head` no longer prints a broken-pipe error.
 
 ## 0.1.0 - 2026-12
 

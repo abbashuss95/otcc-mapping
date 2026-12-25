@@ -27,6 +27,12 @@ otcc = "otcc_mapping.cli:main"
 [tool.setuptools]
 packages = ["otcc_mapping"]
 
+# So `pip install .` (not only `pip install -e .`) carries the data and schemas.
+[tool.setuptools.data-files]
+"share/otcc-mapping/data" = ["data/otcc.yaml", "data/frameworks.yaml"]
+"share/otcc-mapping/data/mappings" = ["data/mappings/official.yaml", "data/mappings/inferred.yaml"]
+"share/otcc-mapping/schema" = ["schema/catalog.schema.json", "schema/mappings.schema.json"]
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 

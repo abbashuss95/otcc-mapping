@@ -4,13 +4,12 @@ from __future__ import annotations
 
 import json
 import re
-from pathlib import Path
 
 import jsonschema
 
-from .data import OFFICIAL_FRAMEWORKS, Dataset
+from .data import OFFICIAL_FRAMEWORKS, Dataset, _installed
 
-SCHEMA_DIR = Path(__file__).resolve().parent.parent / "schema"
+SCHEMA_DIR = _installed("schema")
 
 
 def _schema(name: str) -> dict:
