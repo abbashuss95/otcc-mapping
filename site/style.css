@@ -69,3 +69,25 @@ td .ref:hover { border-color: var(--accent); }
   .detail:empty { display: none; }
 }
 #lang { flex-shrink: 0; white-space: nowrap; }
+
+/* Printing (Ctrl+P or Save as PDF): keep a margin on every side so Arabic and English text never touches
+   or runs past the paper edge, print the whole list instead of the scroll window, and drop the controls. */
+@page { size: A4; margin: 15mm; }
+@media print {
+  :root, :root[data-theme="dark"], :root:not([data-theme="light"]) {
+    --bg: #fff; --panel: #fff; --text: #000; --muted: #444; --line: #bbb;
+    --accent: #006c35; --accent-soft: #e5f2ea; --off: #fff4e0; --off-text: #7a4b00;
+  }
+  body { overflow: visible; background: #fff; font-size: 11pt; }
+  .top, .filters, .layout, .foot { max-width: none; padding-left: 0; padding-right: 0; }
+  #lang, #q, .tries, .filters .row:not(.actions), .actions button { display: none !important; }
+  .layout { display: block; }
+  .list, .detail { max-height: none; overflow: visible; border: 0; border-radius: 0; }
+  .list li { break-inside: avoid; }
+  .detail { margin-top: 1rem; padding: 0; }
+  .detail .hint { display: none; }
+  .detail h2, .detail h3 { break-after: avoid; }
+  table, tr { break-inside: avoid; }
+  td .ref { border-color: #999; }
+  * { overflow-wrap: anywhere; }
+}
