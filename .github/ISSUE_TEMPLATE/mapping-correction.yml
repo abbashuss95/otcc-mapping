@@ -1,0 +1,41 @@
+name: Mapping correction
+description: A wrong, missing or outdated mapping, level or control summary
+title: "Mapping: <OTCC ID> "
+labels: ["mapping"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping. Please do not paste confidential company or client information here: this repository may be public.
+  - type: input
+    id: control
+    attributes:
+      label: OTCC control
+      description: The control or subcontrol ID, for example 2-4-1-2
+      placeholder: 2-4-1-2
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is wrong?
+      options:
+        - An official (NCA annex) reference is wrong or missing
+        - An inferred reference is wrong, missing or has the wrong confidence
+        - The facility level is wrong
+        - The control summary is misleading
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: reference
+    attributes:
+      label: Standard and requirement
+      description: For example "IEC 62443-3-3 SR 5.2" or "NIST SP 800-53 Rev. 5 AC-4"
+  - type: textarea
+    id: source
+    attributes:
+      label: Where does this come from?
+      description: For official rows, the page of the NCA annex. For inferred rows, a short reason.
+    validations:
+      required: true

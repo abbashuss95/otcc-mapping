@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.2.0 - 2026-12-25
+
+- README rewritten for first-time users: screenshots, Mermaid diagrams of how the project works and how OTCC is organized, step-by-step guides, example results and an FAQ.
+- Full Arabic guide in `README.ar.md`.
+- `docs/examples/`: real results (reverse lookups, Level 3 list, gaps, stats) and a blank Level 3 checklist CSV, generated and checked by CI.
+- `docs/coverage.md`: charts of what is mapped.
+- Arabic domain and subdomain names (`name_ar`) from the NCA Assessment and Compliance Tool, in the data, the exports and the Explorer, with Arabic search.
+- Explorer: clickable example searches, clearer control IDs in Arabic, language button no longer squeezed on phones.
+- `otcc reverse`: one line per control, saying whether the NCA, this project or both map it.
+- Issue forms for mapping corrections, bugs and questions.
+
 ## 0.1.0 - 2026-12
 
 - OTCC-1:2022 catalog: 4 domains, 23 subdomains, 47 main controls, 122 subcontrols, with facility levels from the NCA Assessment and Compliance Tool.

@@ -53,6 +53,8 @@ select { width: 100%; max-width: 100%; font: inherit; padding: .4rem; border: 1p
 .id { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-weight: 600; direction: ltr; unicode-bidi: isolate; }
 .lv { display: inline-block; font-size: .72rem; color: var(--muted); margin-inline-start: .3rem; }
 .group .id { margin-inline-end: .35rem; }
+.num { unicode-bidi: isolate; }
+.detail h2 .id { display: block; width: fit-content; font-size: .85em; color: var(--accent); }
 .group { background: var(--bg); font-weight: 600; cursor: default !important; display: block !important; color: var(--muted); font-size: .85rem; }
 .detail { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 1rem;
           max-height: 70vh; overflow: auto; }
@@ -75,6 +77,7 @@ td .ref:hover { border-color: var(--accent); }
   .list, .detail { max-height: none; }
   .detail:empty { display: none; }
 }
+#lang { flex-shrink: 0; white-space: nowrap; }
 </style>
 </head>
 <body>
@@ -330,10 +333,12 @@ function showDetail(id) {
   const c = state.byId[id];
   if (!c) return;
   const kids = state.controls.filter((x) => x.parent === c.id).map((x) => x.id);
-  const kind = c.kind === "sub" ? `${t("sub")} ${c.parent}` : t("main");
+  // IDs such as 2-1-1 sit in an LTR span, or an RTL page shows them as 1-1-2.
+  const num = (x) => `<span class="num" dir="ltr">${esc(x)}</span>`;
+  const kind = c.kind === "sub" ? `${esc(t("sub"))} ${num(c.parent)}` : esc(t("main"));
   let html = `<h2><span class="id">${esc(c.id)}</span> <bdi>${esc(c.title)}</bdi></h2>
-    <p class="meta"><bdi>${esc(c.domain_id)} ${esc(dn(c))}</bdi> › <bdi>${esc(c.subdomain_id)} ${esc(sn(c))}</bdi><br>
-    ${esc(kind)} · ${esc(t("levels"))}: ${esc((c.levels || []).join(", "))}${kids.length ? ` · ${esc(t("subcontrols"))}: ${kids.map(esc).join(", ")}` : ""}</p>`;
+    <p class="meta">${num(c.domain_id)} <bdi>${esc(dn(c))}</bdi> › ${num(c.subdomain_id)} <bdi>${esc(sn(c))}</bdi><br>
+    ${kind} · ${esc(t("levels"))}: ${num((c.levels || []).join(", "))}${kids.length ? ` · ${esc(t("subcontrols"))}: ${kids.map(num).join(", ")}` : ""}</p>`;
   const body = mappingTable(c, "official") + mappingTable(c, "inferred");
   html += body || `<p class="hint">${esc(t("noMap"))}</p>`;
   if (state.lang === "ar") html += `<p class="note">${esc(t("titlesNote"))}</p>`;

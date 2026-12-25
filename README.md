@@ -11,19 +11,26 @@
   <a href="LICENSE"><img alt="Code: MIT" src="https://img.shields.io/badge/code-MIT-green"></a>
   <a href="LICENSE-DATA"><img alt="Data: CC BY 4.0" src="https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey"></a>
   <img alt="OTCC-1:2022" src="https://img.shields.io/badge/NCA-OTCC--1%3A2022-006C35">
+  <img alt="No install" src="https://img.shields.io/badge/install-none-brightgreen">
 </p>
+
+<p align="center"><a href="README.ar.md"><b>اقرأ الدليل بالعربي ←</b></a></p>
+
+<p align="center"><img src="docs/images/explorer-reverse-lookup.jpg" alt="OTCC Explorer: searching SR 5.1 lists the 17 OTCC controls it relates to, with the official NCA mapping of control 2-4-1-2 on the right" width="900"></p>
 
 ---
 
-## Try it in 2 minutes (no install)
+## Contents
 
-1. Download **[`explorer/otcc-explorer.html`](explorer/otcc-explorer.html)** (on that page, click the download icon).
-2. Open the file in any browser: Chrome, Edge, Safari, on a laptop or a phone.
-3. Type a topic such as `remote access`, or pick your facility level, and click a control.
-
-That's it. The file works offline and sends nothing anywhere. Switch to Arabic with the button at the top.
-
-> Once this repository is public, the same page will also be online at `https://abbashuss95.github.io/otcc-mapping/`.
+- [What is this, in plain words?](#what-is-this-in-plain-words)
+- [Try it in 2 minutes](#try-it-in-2-minutes-no-install)
+- [Screenshots](#screenshots)
+- [How it works](#how-it-works)
+- [How OTCC is organized](#how-otcc-is-organized)
+- [Step-by-step guides](#step-by-step-guides)
+- [Example results](#example-results-no-need-to-run-anything)
+- [Who is it for?](#who-is-it-for) · [Words you'll see](#words-youll-see) · [FAQ](#faq)
+- [For engineers and contributors](#for-engineers-and-contributors)
 
 ## What is this, in plain words?
 
@@ -34,25 +41,158 @@ The NCA publishes a table showing which international requirements match each OT
 > [!IMPORTANT]
 > **Unofficial.** This project is not affiliated with or endorsed by the NCA. Control titles here are short summaries written for search, not the official control text. The Arabic version of OTCC is the binding text. Always check the [official documents](https://nca.gov.sa/en/regulatory-documents/controls-list/otcc/) before relying on a control.
 
+## Try it in 2 minutes (no install)
+
+1. Open **[`explorer/otcc-explorer.html`](explorer/otcc-explorer.html)** and click the **download** icon (top right of the file view).
+2. Double-click the downloaded file. It opens in your browser: Chrome, Edge, Safari or Firefox, on a laptop or a phone.
+3. Click one of the **Try:** examples under the search box, or type a topic such as `remote access`.
+4. Click any control in the list to see what it maps to.
+
+The file works offline and sends nothing anywhere. Press **العربية** at the top for Arabic.
+
+> Once this repository is public, the same page will also be online at `https://abbashuss95.github.io/otcc-mapping/`.
+
+## Screenshots
+
+| Arabic interface, searching by subdomain name | Level 3 facility: 77 controls to implement | On a phone |
+|---|---|---|
+| <img src="docs/images/explorer-arabic.jpg" alt="Explorer in Arabic, searching إدارة الأصول" width="360"> | <img src="docs/images/explorer-level-3.jpg" alt="Explorer filtered to Level 3, showing 77 controls" width="360"> | <img src="docs/images/explorer-mobile.jpg" alt="Explorer on a phone-sized screen, in Arabic" width="180"> |
+
+All screenshots are of the real Explorer file in this repository, taken in Chrome.
+
+## How it works
+
+```mermaid
+flowchart LR
+    subgraph NCA["Published by the NCA"]
+        A1["OTCC-1:2022<br>control document"]
+        A2["Methodology and<br>Mapping Annex (PDF)"]
+        A3["Assessment and<br>Compliance Tool (Excel)"]
+    end
+    subgraph DATA["This repository: data/"]
+        B1["otcc.yaml<br>169 controls, levels,<br>Arabic names"]
+        B2["mappings/official.yaml<br>1,221 NCA references"]
+        B3["mappings/inferred.yaml<br>this project's mapping<br>to current NIST versions"]
+    end
+    subgraph CHECK["Checked on every change"]
+        C1["JSON Schemas<br>+ tests + CI"]
+    end
+    subgraph USE["What you use"]
+        D1["OTCC Explorer<br>one HTML file"]
+        D2["Excel / CSV<br>exports"]
+        D3["JSON for tools"]
+        D4["otcc command line"]
+    end
+    A1 --> B1
+    A3 --> B1
+    A2 -- "scripts/import_annex.py" --> B2
+    B1 & B2 & B3 --> C1 --> D1 & D2 & D3 & D4
+```
+
+The official mapping is copied from the NCA annex exactly, mistakes included (they are listed, not silently fixed). The inferred mapping is kept in a separate file, so you always know whose claim you are reading.
+
+## How OTCC is organized
+
+```mermaid
+flowchart TD
+    O["OTCC-1:2022"] --> D1["1 Governance"] & D2["2 Defense"] & D3["3 Resilience"] & D4["4 Third-Party"]
+    D2 --> S["Subdomain 2-1<br>Asset Management<br>(23 subdomains in total)"]
+    S --> M["Main control 2-1-1<br>asset management requirements<br>(47 in total)"]
+    M --> SC1["Subcontrol 2-1-1-1<br>keep an asset inventory"]
+    M --> SC2["Subcontrol 2-1-1-2<br>collect inventory automatically"]
+    M --> SC3["... (122 subcontrols in total)"]
+    SC1 -.official.-> R1["IEC 62443-3-3 SR 1.2<br>NIST 800-53 CM-8<br>NERC CIP 002-R1 ..."]
+    SC1 -.inferred.-> R2["SR 7.8 · CM-8 · CSF 2.0 ID.AM"]
+```
+
+**Facility levels** decide how many controls apply. Level 1 is the most critical, and levels are cumulative:
+
+```mermaid
+flowchart LR
+    L3["Level 3<br>77 controls"] -- "plus 62 more" --> L2["Level 2<br>139 controls"] -- "plus 30 more" --> L1["Level 1<br>all 169 controls"]
+```
+
+## Step-by-step guides
+
+### 1. Build a checklist for your facility (GRC, compliance, audit)
+
+1. Open the Explorer (see [Try it in 2 minutes](#try-it-in-2-minutes-no-install)).
+2. Set **Facility level** to your level, for example **Level 3**. The count shows **77 controls**.
+3. Optional: pick a **Domain** or **Subdomain** to split the work between teams.
+4. Click **Export to Excel (CSV)**. Open the file in Excel. Every control comes with its matching IEC 62443 and NIST references.
+
+Want a blank sheet with *Status*, *Evidence*, *Owner* and *Due date* columns instead? Use the ready-made [Level 3 checklist](docs/examples/level-3-checklist.csv), or the full self-assessment workbook in [otcc-assessment-kit](https://github.com/abbashuss95/otcc-assessment-kit).
+
+### 2. "We already follow IEC 62443. What does that cover in OTCC?" (OT security engineer)
+
+1. Type the requirement ID in the search box, for example `SR 5.1` (network segmentation).
+2. The list shows every OTCC control mapped to it: **17 controls** for SR 5.1.
+3. Set **Mapping source** to **Official** to see only what the NCA itself mapped, or **Inferred** for this project's analysis.
+4. Click a control, then click any reference chip (such as `SR 5.2`) to jump to the next lookup.
+
+NIST works the same way: type `CM-8`, `SC-7` or `PR.AC-5`.
+
+### 3. Prepare for an audit on one topic
+
+1. Search the topic: `remote`, `backup`, `inventory`, `password`, `patch`, `log`.
+2. Click each control and note the references your auditor may ask about.
+3. Click **Copy for Excel** and paste the list into your audit workbook.
+
+### 4. Load the data into Excel, Power BI or a GRC tool
+
+| File | Use it for |
+|---|---|
+| [`exports/otcc-controls.csv`](exports/otcc-controls.csv) | One row per control: ID, domain, subdomain (English and Arabic), title, levels |
+| [`exports/otcc-mappings.csv`](exports/otcc-mappings.csv) | One row per reference: control, standard, requirement ID, official or inferred |
+| [`exports/otcc.json`](exports/otcc.json) | Everything in one file, for scripts and APIs |
+
+Join the two CSV files on `otcc_id` to build a pivot table or a coverage dashboard.
+
+## Example results (no need to run anything)
+
+Real output from this repository's data. More in **[docs/examples](docs/examples/README.md)** and the **[coverage page](docs/coverage.md)** with charts.
+
+**Which OTCC controls does IEC 62443-3-3 SR 5.1 relate to?** ([full result](docs/examples/reverse-sr-5-1.md))
+
+| OTCC control | Mapped by | Summary |
+|---|---|---|
+| 2-3-1-7 | NCA + inferred | Dedicate, segment and harden engineering workstations and HMIs |
+| 2-4-1-1 | NCA + inferred | Segment the OT/ICS environment logically or physically from other networks |
+| 2-4-1-2 | NCA + inferred | Segment zones by level and route traffic through choke points |
+| 2-4-1-3 | NCA + inferred | Segment Safety Instrumented Systems from other OT/ICS networks |
+| 2-4-1-9 | NCA | Route corporate-to-OT access through a hardened jump host in a DMZ |
+| ... | | 17 controls in total |
+
+**What a Level 3 facility has to implement** ([full list](docs/examples/level-3.md), [as a checklist](docs/examples/level-3-checklist.csv))
+
+| Facility level | Controls and subcontrols |
+|---|---|
+| Level 1 (most critical) | 169 |
+| Level 2 | 139 |
+| Level 3 | 77 |
+
+**Which standards the NCA maps OTCC to** ([coverage page](docs/coverage.md))
+
+```mermaid
+pie showData title Official NCA references by standard (1221)
+    "NIST SP 800-53r4 / 800-82r2" : 228
+    "NERC CIP v6" : 225
+    "NIST CSF 1.1" : 185
+    "IEC 62443-2-1 (draft)" : 170
+    "IEC 62443-3-3" : 135
+    "DOE C2M2" : 128
+    "NOG 104" : 105
+    "IEC 62443-3-2" : 45
+```
+
 ## Who is it for?
 
 | You are | Start with | What you get |
 |---|---|---|
-| New to OT security | The Explorer | A guided way to learn what OTCC asks for, area by area |
-| GRC, compliance or audit | The Explorer, then **Export to Excel** | A filtered control list for your facility level, with matching 62443 and NIST references |
-| OT security engineer | The Explorer or the `otcc` CLI | Reverse lookups from 62443 SRs and NIST controls to OTCC |
-| Tool builder | `exports/otcc.json` or the CSV files | Clean, validated data to load into a GRC platform, SIEM or script |
-
-## Everyday questions it answers
-
-| Question | How, in the Explorer |
-|---|---|
-| What does a Level 3 facility have to implement? | Facility level: **Level 3**. Then **Export to Excel** for a checklist. |
-| What does OTCC say about asset inventory? | Search `inventory` |
-| We follow IEC 62443. Which OTCC controls does SR 5.1 (network segmentation) relate to? | Search `SR 5.1` |
-| Which OTCC controls touch NIST 800-53 CM-8? | Search `CM-8` |
-| What does the NCA itself map, versus this project's own analysis? | Mapping source: **Official** or **Inferred** |
-| Everything about remote access, for an audit | Search `remote access`, then **Export to Excel** |
+| New to OT security | The Explorer and [How OTCC is organized](#how-otcc-is-organized) | A guided way to learn what OTCC asks for, area by area |
+| GRC, compliance or audit | [Guide 1](#1-build-a-checklist-for-your-facility-grc-compliance-audit) | A control list for your facility level, with matching 62443 and NIST references |
+| OT security engineer | [Guide 2](#2-we-already-follow-iec-62443-what-does-that-cover-in-otcc-ot-security-engineer) | Reverse lookups from 62443 SRs and NIST controls to OTCC |
+| Tool builder | [Guide 4](#4-load-the-data-into-excel-power-bi-or-a-grc-tool) or the CLI | Clean, validated data for a GRC platform, SIEM or script |
 
 ## Words you'll see
 
@@ -69,6 +209,26 @@ The NCA publishes a table showing which international requirements match each OT
 | **Official mapping** | What the NCA published in its *OTCC Methodology and Mapping Annex*, copied exactly. |
 | **Inferred mapping** | This project's own mapping to newer versions (IEC 62443-3-3, NIST 800-53 Rev. 5, CSF 2.0), each with a confidence of high, medium or low. Useful for analysis, not proof of compliance. |
 
+## FAQ
+
+**Is this official?** No. It is an independent project. The NCA's own documents are the reference, and the Arabic text is binding.
+
+**Why are the control titles in English and short?** They are summaries written for search, not the NCA's wording. Domain and subdomain names are shown in Arabic too, taken from the NCA's Assessment and Compliance Tool.
+
+**What is the difference between "official" and "inferred"?** Official rows are copied from the NCA annex. Inferred rows are this project's own analysis against newer NIST versions, each with a confidence rating. Use official rows when you need to cite the NCA.
+
+**Does the Explorer send my searches anywhere?** No. It is one HTML file with the data inside. It makes no network calls.
+
+**The level counts differ from the OTCC document. Why?** See [NCA annex errata and known gaps](#nca-annex-errata-and-known-gaps). Check the NCA's official tool before using levels for scoping.
+
+**I found a mistake or want a mapping added.** Open an issue with the **Mapping correction** form (Issues → New issue). It asks for the control, the reference and where it comes from, so it can be fixed without back-and-forth.
+
+**Can I use this in my company's GRC tool?** Yes. Code is MIT and the project's own data is CC BY 4.0: keep the attribution and the "unofficial" note.
+
+## Related project
+
+- **[otcc-assessment-kit](https://github.com/abbashuss95/otcc-assessment-kit)**: self-assess a facility against OTCC in Excel or an offline web page, with a dashboard and gap report. It uses this repository's data.
+
 ---
 
 # For engineers and contributors
@@ -83,11 +243,13 @@ The NCA publishes a table showing which international requirements match each OT
 | `data/frameworks.yaml` | Identifier catalogs used to validate mapping targets |
 | `schema/` | JSON Schemas for the catalog and mapping files |
 | `exports/` | Generated `otcc.json`, `otcc-controls.csv`, `otcc-mappings.csv` |
-| `docs/` | Generated mapping tables in Markdown ([official](docs/official-mapping.md), [inferred](docs/inferred-mapping.md)) |
+| `docs/` | Generated mapping tables ([official](docs/official-mapping.md), [inferred](docs/inferred-mapping.md)), [example results](docs/examples/README.md), the [coverage page](docs/coverage.md) and screenshots in `docs/images/` |
 | `site/` | OTCC Explorer source (HTML, CSS, JS), published by the `pages` workflow |
 | `explorer/otcc-explorer.html` | The same Explorer as one offline file with the data inside (generated) |
 | `otcc_mapping/` | Python package and `otcc` CLI |
 | `scripts/import_annex.py` | Re-transcribes the official mapping from the annex PDF |
+| `scripts/build_exports.py` | Rebuilds everything generated: exports, docs, examples and the offline Explorer |
+| `.github/ISSUE_TEMPLATE/` | Forms for mapping corrections, bugs and questions |
 
 ### Official vs. inferred
 
@@ -136,7 +298,7 @@ More commands:
 otcc list --level 3                      # what a Level 3 facility must implement
 otcc list --subdomain 2-11               # logging and monitoring controls
 otcc search "remote access"
-otcc reverse iec62443-3-3 "SR 5.1"       # which OTCC controls cover network segmentation?
+otcc reverse iec62443-3-3 "SR 5.1"       # which OTCC controls cover network segmentation? (17)
 otcc reverse nist-sp800-53r5 CM-8 --source inferred
 otcc gaps iec62443-3-3 --source official # 62443-3-3 SRs the NCA annex never references (19 of 51)
 otcc stats
@@ -149,12 +311,16 @@ You can also use the data without the CLI: `exports/otcc.json` holds every contr
 ## Data model
 
 ```yaml
-# data/otcc.yaml
-- id: "2-1-1"
-  title: "OT/ICS asset management requirements to include the following"
-  levels: [1, 2, 3]
-  subcontrols:
-    - {id: "2-1-1-1", title: "Maintain an electronic OT/ICS asset inventory and review it periodically", levels: [1, 2, 3]}
+# data/otcc.yaml (one subdomain, shortened)
+- id: "2-1"
+  name: Asset Management
+  name_ar: "إدارة الأصول"        # from the NCA Assessment and Compliance Tool
+  controls:
+    - id: "2-1-1"
+      title: "OT/ICS asset management requirements to include the following"
+      levels: [1, 2, 3]
+      subcontrols:
+        - {id: "2-1-1-1", title: "Maintain an electronic OT/ICS asset inventory and review it periodically", levels: [1, 2, 3]}
 ```
 
 ```yaml
@@ -225,14 +391,10 @@ Maintained by **Abbas Alhamed**, OT cybersecurity engineer (Saudi Arabia).
 
 ---
 
-## ملخص بالعربي
+---
 
-هذا المشروع يحوّل **ضوابط الأمن السيبراني للأنظمة التشغيلية (OTCC-1:2022)** الصادرة من الهيئة الوطنية للأمن السيبراني إلى أداة بحث وبيانات مفتوحة، ويربط كل ضابط بالمعايير الدولية مثل IEC 62443 وNIST.
+## بالعربي
 
-**جرّبه بدون أي تثبيت:** نزّل ملف [`explorer/otcc-explorer.html`](explorer/otcc-explorer.html) وافتحه في أي متصفح، في الجوال أو اللابتوب. تقدر تبحث بموضوع مثل «remote access»، أو تختار مستوى منشأتك، أو تكتب رقم معيار مثل `SR 5.1` وتشوف وش يقابله في OTCC، وبعدها تصدّر النتيجة لـ Excel. وفيه زر يحوّل الواجهة للعربي.
+هذا المشروع يحوّل **ضوابط الأمن السيبراني للأنظمة التشغيلية (OTCC-1:2022)** إلى أداة بحث وبيانات مفتوحة، ويربط كل ضابط بالمعايير الدولية مثل IEC 62443 وNIST. المشروع **غير رسمي** وما له علاقة بالهيئة الوطنية للأمن السيبراني.
 
-- **الضوابط:** 4 مكونات أساسية، 23 مكون فرعي، 47 ضابط أساسي، 122 ضابط فرعي، مع مستوى المنشأة لكل ضابط.
-- **الربط الرسمي:** منقول من ملحق المنهجية والمواءمة الصادر من الهيئة.
-- **الربط المستنتج:** ربط إضافي بالإصدارات الحديثة (NIST 800-53 Rev.5 وCSF 2.0)، ومعلَّم بوضوح إنه مو من الهيئة.
-
-المشروع **غير رسمي** وما له علاقة بالهيئة. عناوين الضوابط مختصرة بصياغة المشروع، والنص العربي في وثيقة الهيئة هو المرجع المعتمد.
+**الدليل الكامل بالعربي، بالخطوات والصور:** [README.ar.md](README.ar.md)

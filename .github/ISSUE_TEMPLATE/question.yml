@@ -1,0 +1,14 @@
+name: Question
+description: Ask how to use the project or what something means
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Before asking, the [README](https://github.com/abbashuss95/otcc-mapping#readme) has step-by-step guides, a glossary and an FAQ, and [docs/examples](https://github.com/abbashuss95/otcc-mapping/tree/main/docs/examples) shows ready-made results. Questions in Arabic are welcome.
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+    validations:
+      required: true
