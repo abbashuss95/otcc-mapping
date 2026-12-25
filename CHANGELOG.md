@@ -12,6 +12,7 @@
 - Issue forms for mapping corrections, bugs and questions.
 - `pip install .` (without `-e`) now works: data and schemas are installed too, and CI checks it.
 - `otcc ... | head` no longer prints a broken-pipe error.
+- Explorer prints cleanly (Ctrl+P or Save as PDF): 15 mm margin on every side so Arabic and English text never touches the edge, the whole list instead of the scroll window, no buttons. A test guards the print rules.
 
 ## 0.1.0 - 2026-12
 
