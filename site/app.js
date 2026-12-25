@@ -113,6 +113,7 @@ function fitPlaceholder() {
   };
   const options = ["searchPh", "searchPhMid", "searchPhMid2", "searchPhShort"].map((k) => t(k));
   el.placeholder = options.find(fits) || options[options.length - 1];
+  el.setAttribute("aria-label", options[0]);
 }
 
 function renderTries() {
