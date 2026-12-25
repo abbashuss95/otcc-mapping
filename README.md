@@ -77,16 +77,11 @@ The official mapping is copied from the NCA annex exactly, mistakes included (th
 ## How OTCC is organized
 
 ```mermaid
-flowchart TD
-    O["OTCC-1:2022"] --> D1["1 Governance"] & D2["2 Defense"] & D3["3 Resilience"] & D4["4 Third-Party"]
-    D2 --> S["Subdomain 2-1<br>Asset Management<br>(23 subdomains in total)"]
-    S --> M["Main control 2-1-1<br>asset management requirements<br>(47 in total)"]
-    M --> SC1["Subcontrol 2-1-1-1<br>keep an asset inventory"]
-    M --> SC2["Subcontrol 2-1-1-2<br>collect inventory automatically"]
-    M --> SC3["... (122 subcontrols in total)"]
-    SC1 -.official.-> R1["IEC 62443-3-3 SR 1.2<br>NIST 800-53 CM-8<br>NERC CIP 002-R1 ..."]
-    SC1 -.inferred.-> R2["SR 7.8 · CM-8 · CSF 2.0 ID.AM"]
+flowchart LR
+    O["OTCC-1:2022"] --> D["4 domains"] --> S["23 subdomains"] --> M["47 main controls"] --> SC["122 subcontrols"]
 ```
+
+For example: domain **2 Cybersecurity Defense** → subdomain **2-1 Asset Management** → main control **2-1-1** (asset management requirements) → subcontrol **2-1-1-1** (keep an electronic asset inventory). Each control then points to the international requirements that match it: officially IEC 62443-3-3 SR 1.2, NIST SP 800-53 CM-8, NERC CIP 002-R1 and more, and in this project's inferred mapping SR 7.8, CM-8 and CSF 2.0 ID.AM.
 
 **Facility levels** decide how many controls apply. Level 1 is the most critical, and levels are cumulative:
 
