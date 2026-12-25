@@ -100,10 +100,19 @@ def cmd_reverse(ds, args):
     rows = ds.reverse(args.framework, args.target)
     if args.source:
         rows = [m for m in rows if m.source == args.source]
+    # One line per OTCC control, in catalog order, saying which source maps it.
+    sources: dict[str, set[str]] = {}
     for m in rows:
-        c = ds.controls[m.otcc_id]
-        print(f"{m.otcc_id:<10} {m.source:<9} {c.title}")
-    print(f"\n{len(rows)} OTCC controls map to {args.framework} {args.target}", file=sys.stderr)
+        sources.setdefault(m.otcc_id, set()).add(m.source)
+    order = [cid for cid in ds.controls if cid in sources]
+    for cid in order:
+        src = "+".join(s for s in ("official", "inferred") if s in sources[cid])
+        print(f"{cid:<10} {src:<18} {ds.controls[cid].title}")
+    n_off = sum(1 for cid in order if "official" in sources[cid])
+    n_inf = sum(1 for cid in order if "inferred" in sources[cid])
+    label = FRAMEWORK_LABELS.get(args.framework, args.framework)
+    print(f"\n{len(order)} OTCC controls map to {label} {args.target} "
+          f"({n_off} in the NCA mapping, {n_inf} in the inferred mapping)", file=sys.stderr)
     return 0 if rows else 1
 
 

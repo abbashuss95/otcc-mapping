@@ -20,6 +20,7 @@ def to_json(ds: Dataset) -> str:
             "id": c.id, "kind": c.kind, "parent": c.parent,
             "domain_id": c.domain_id, "domain": c.domain,
             "subdomain_id": c.subdomain_id, "subdomain": c.subdomain,
+            "domain_ar": c.domain_ar, "subdomain_ar": c.subdomain_ar,
             "title": c.title, "levels": c.levels,
             "mappings": [
                 {"framework": m.framework, "target": m.target, "source": m.source,
@@ -33,10 +34,12 @@ def to_json(ds: Dataset) -> str:
 def controls_csv(ds: Dataset) -> str:
     buf = io.StringIO()
     w = csv.writer(buf, lineterminator="\n")
-    w.writerow(["otcc_id", "kind", "parent", "domain_id", "domain", "subdomain_id", "subdomain", "title", "levels"])
+    w.writerow(["otcc_id", "kind", "parent", "domain_id", "domain", "subdomain_id", "subdomain", "title", "levels",
+                "domain_ar", "subdomain_ar"])
     for c in ds.controls.values():
         levels = "" if c.levels is None else ";".join(map(str, c.levels))
-        w.writerow([c.id, c.kind, c.parent or "", c.domain_id, c.domain, c.subdomain_id, c.subdomain, c.title, levels])
+        w.writerow([c.id, c.kind, c.parent or "", c.domain_id, c.domain, c.subdomain_id, c.subdomain, c.title, levels,
+                    c.domain_ar, c.subdomain_ar])
     return buf.getvalue()
 
 

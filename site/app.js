@@ -23,7 +23,7 @@ const T = {
     offTitle: "Official mapping (NCA Mapping Annex)", infTitle: "Inferred mapping (not from the NCA)",
     disclaimer: "Unofficial and not endorsed by the NCA. Titles are short paraphrases, not the official control text; the Arabic OTCC document is binding. Inferred mappings are this project's analysis, not the NCA's.",
     officialLink: "Official OTCC documents", lang: "العربية", loadErr: "Could not load the data file.",
-    titlesNote: "Control titles are in English.",
+    titlesNote: "Control titles are in English.", try: "Try:",
   },
   ar: {
     title: "مستكشف OTCC", subtitle: "ضوابط OTCC-1:2022 من الهيئة الوطنية للأمن السيبراني مربوطة بـ IEC 62443 وNIST. غير رسمي.",
@@ -38,7 +38,7 @@ const T = {
     offTitle: "الربط الرسمي (ملحق المنهجية والمواءمة)", infTitle: "الربط المستنتج (مو من الهيئة)",
     disclaimer: "غير رسمي وما له علاقة بالهيئة. عناوين الضوابط مختصرة بصياغة المشروع، والنص العربي في وثيقة الهيئة هو المعتمد. الربط المستنتج تحليل من المشروع، مو من الهيئة.",
     officialLink: "وثائق OTCC الرسمية", lang: "English", loadErr: "ما قدرت أحمّل ملف البيانات.",
-    titlesNote: "عناوين الضوابط بالإنجليزي.",
+    titlesNote: "عناوين الضوابط بالإنجليزي، وأسماء المكونات بالعربي من أداة الهيئة.", try: "جرّب:",
   },
 };
 
@@ -54,7 +54,18 @@ const t = (k) => T[state.lang][k];
 function esc(s) {
   return String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 }
-const norm = (s) => s.toLowerCase().replace(/\s+/g, " ").trim();
+// Lower-case, collapse spaces, and fold Arabic letter variants so "الاصول" finds "الأصول".
+const norm = (s) => String(s).toLowerCase()
+  .replace(/[\u064B-\u0652\u0640]/g, "").replace(/[أإآ]/g, "ا").replace(/ة/g, "ه").replace(/ى/g, "ي")
+  .replace(/\s+/g, " ").trim();
+// Domain and subdomain names in the current language (Arabic names come from the NCA tool).
+const dn = (c) => (state.lang === "ar" && c.domain_ar) || c.domain;
+const sn = (c) => (state.lang === "ar" && c.subdomain_ar) || c.subdomain;
+// Example searches shown under the search box, so a first-time visitor knows what to type.
+const TRIES = {
+  en: ["SR 5.1", "inventory", "remote", "CM-8", "backup"],
+  ar: ["SR 5.1", "إدارة الأصول", "النسخ الاحتياطية", "remote", "CM-8"],
+};
 // "sr 5.1" matches "SR 5.1 (all)"; "cm-8" matches "CM-8 (2)" but not "CM-80".
 function targetMatches(target, q) {
   const tt = norm(target);
@@ -81,7 +92,30 @@ function applyLang() {
   });
   document.querySelectorAll("[data-i18n-ph]").forEach((el) => { el.placeholder = T[L][el.dataset.i18nPh]; });
   $("lang").textContent = t("lang");
+  labelSelects();
+  renderTries();
   render();
+}
+
+function renderTries() {
+  const box = $("tries");
+  if (!box) return;
+  box.innerHTML = `<span>${esc(t("try"))}</span>`;
+  TRIES[state.lang].forEach((q) => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "chip";
+    b.textContent = q;
+    b.addEventListener("click", () => { $("q").value = q; render(); });
+    box.appendChild(b);
+  });
+}
+
+function labelSelects() {
+  const first = {};
+  state.controls.forEach((c) => { first[c.domain_id] ??= c; first[c.subdomain_id] ??= c; });
+  [...$("domain").options].forEach((o) => { if (o.value) o.textContent = `${o.value} ${dn(first[o.value])}`; });
+  [...$("subdomain").options].forEach((o) => { if (o.value) o.textContent = `${o.value} ${sn(first[o.value])}`; });
 }
 
 function fillSelects() {
@@ -107,6 +141,7 @@ function filtered() {
     if ((fw || src) && maps.length === 0) return false;
     if (!q) return true;
     if (c.id === q || norm(c.title).includes(q) || norm(c.subdomain).includes(q)) return true;
+    if (norm(c.subdomain_ar || "").includes(q) || norm(c.domain_ar || "").includes(q)) return true;
     return maps.some((m) => targetMatches(m.target, q));
   });
 }
@@ -122,7 +157,7 @@ function render() {
       current = c.subdomain_id;
       const g = document.createElement("li");
       g.className = "group";
-      g.innerHTML = `<span class="id">${esc(c.subdomain_id)}</span> <bdi>${esc(c.subdomain)}</bdi>`;
+      g.innerHTML = `<span class="id">${esc(c.subdomain_id)}</span> <bdi>${esc(sn(c))}</bdi>`;
       list.appendChild(g);
     }
     const li = document.createElement("li");
@@ -163,7 +198,7 @@ function showDetail(id) {
   const kids = state.controls.filter((x) => x.parent === c.id).map((x) => x.id);
   const kind = c.kind === "sub" ? `${t("sub")} ${c.parent}` : t("main");
   let html = `<h2><span class="id">${esc(c.id)}</span> <bdi>${esc(c.title)}</bdi></h2>
-    <p class="meta"><bdi>${esc(c.domain_id)} ${esc(c.domain)}</bdi> › <bdi>${esc(c.subdomain_id)} ${esc(c.subdomain)}</bdi><br>
+    <p class="meta"><bdi>${esc(c.domain_id)} ${esc(dn(c))}</bdi> › <bdi>${esc(c.subdomain_id)} ${esc(sn(c))}</bdi><br>
     ${esc(kind)} · ${esc(t("levels"))}: ${esc((c.levels || []).join(", "))}${kids.length ? ` · ${esc(t("subcontrols"))}: ${kids.map(esc).join(", ")}` : ""}</p>`;
   const body = mappingTable(c, "official") + mappingTable(c, "inferred");
   html += body || `<p class="hint">${esc(t("noMap"))}</p>`;
