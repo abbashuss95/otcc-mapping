@@ -3,12 +3,22 @@
 from __future__ import annotations
 
 import os
+import sys
 from dataclasses import dataclass, field
 from pathlib import Path
 
 import yaml
 
-DEFAULT_DATA_DIR = Path(__file__).resolve().parent.parent / "data"
+
+def _installed(name: str) -> Path:
+    """data/ or schema/: next to the package in a clone, or under share/ after `pip install .`."""
+    here = Path(__file__).resolve().parent.parent / name
+    if here.is_dir():
+        return here
+    return Path(sys.prefix) / "share" / "otcc-mapping" / name
+
+
+DEFAULT_DATA_DIR = _installed("data")
 
 FRAMEWORK_LABELS = {
     # official (NCA Mapping Annex)

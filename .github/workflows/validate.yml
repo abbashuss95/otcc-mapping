@@ -30,3 +30,8 @@ jobs:
         run: |
           python scripts/build_exports.py
           git diff --exit-code -- exports docs explorer
+      - name: Works when installed without -e
+        run: |
+          python -m venv /tmp/plain
+          /tmp/plain/bin/pip install -q .
+          cd /tmp && /tmp/plain/bin/otcc validate
