@@ -63,31 +63,12 @@ All screenshots are of the real Explorer file in this repository, taken in Chrom
 ## How it works
 
 ```mermaid
-flowchart TB
-    subgraph NCA["Published by the NCA"]
-        direction LR
-        A1["OTCC-1:2022<br>control document"]
-        A2["Methodology and<br>Mapping Annex (PDF)"]
-        A3["Assessment and<br>Compliance Tool (Excel)"]
-    end
-    subgraph DATA["This repository: data/"]
-        direction LR
-        B1["otcc.yaml<br>169 controls, levels,<br>Arabic names"]
-        B2["mappings/official.yaml<br>1,221 NCA references"]
-        B3["mappings/inferred.yaml<br>this project's mapping<br>to current NIST versions"]
-    end
-    subgraph CHECK["Checked on every change"]
-        direction LR
-        C1["JSON Schemas<br>+ tests + CI"]
-    end
-    subgraph USE["What you use"]
-        direction LR
-        D1["OTCC Explorer<br>one HTML file"]
-        D2["Excel / CSV<br>exports"]
-        D3["JSON for tools"]
-        D4["otcc command line"]
-    end
-    NCA -- "source" --> DATA --> CHECK --> USE
+flowchart LR
+    A["<b>Published by the NCA</b><br>OTCC-1:2022 document<br>Mapping Annex (PDF)<br>Assessment Tool (Excel)"]
+    B["<b>This repository: data/</b><br>169 controls and levels<br>official mapping: 1,221 refs<br>inferred mapping: current NIST"]
+    C["<b>Checked on every change</b><br>JSON Schemas<br>tests + CI"]
+    D["<b>What you use</b><br>Explorer: one HTML file<br>Excel / CSV exports<br>JSON · otcc CLI"]
+    A -- source --> B --> C --> D
 ```
 
 The official mapping is copied from the NCA annex exactly, mistakes included (they are listed, not silently fixed). The inferred mapping is kept in a separate file, so you always know whose claim you are reading.
