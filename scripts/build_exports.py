@@ -4,6 +4,8 @@
 import json
 from pathlib import Path
 
+import examples
+
 from otcc_mapping.data import load
 from otcc_mapping.export import controls_csv, mappings_csv, to_json, to_markdown
 
@@ -35,6 +37,7 @@ def main() -> None:
         "docs/official-mapping.md": to_markdown(ds, "official"),
         "docs/inferred-mapping.md": to_markdown(ds, "inferred"),
         "explorer/otcc-explorer.html": offline_explorer(otcc_json),
+        **examples.files(ds),
     }
     for rel, text in files.items():
         path = ROOT / rel

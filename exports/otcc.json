@@ -14,6 +14,7 @@
       "subcontrols": 122
     },
     "levels_source": "NCA OTCC-1:2022 Assessment and Compliance Tool, column 'Control Level'",
+    "names_ar_source": "NCA OTCC-1:2022 Assessment and Compliance Tool, domain and subdomain names",
     "notes": "OTCC extends the NCA Essential Cybersecurity Controls (ECC-1:2018) for organizations that own or operate OT/ICS. Many OTCC controls apply \"in addition to\" a corresponding ECC control."
   },
   "disclaimer": "Unofficial. Titles are paraphrases, not NCA text. Inferred mappings are not NCA's.",
@@ -26,6 +27,8 @@
       "domain": "Cybersecurity Governance",
       "subdomain_id": "1-1",
       "subdomain": "Cybersecurity Policies and Procedures",
+      "domain_ar": "حوكمة الأمن السيبراني",
+      "subdomain_ar": "سياسات وإجراءات الأمن السيبراني",
       "title": "Document, approve and implement OT/ICS-specific cybersecurity policies and procedures",
       "levels": [
         1,
@@ -139,6 +142,8 @@
       "domain": "Cybersecurity Governance",
       "subdomain_id": "1-1",
       "subdomain": "Cybersecurity Policies and Procedures",
+      "domain_ar": "حوكمة الأمن السيبراني",
+      "subdomain_ar": "سياسات وإجراءات الأمن السيبراني",
       "title": "Base OT/ICS policies on vendor recommendations and secure configuration guidance",
       "levels": [
         1,
@@ -258,6 +263,8 @@
       "domain": "Cybersecurity Governance",
       "subdomain_id": "1-1",
       "subdomain": "Cybersecurity Policies and Procedures",
+      "domain_ar": "حوكمة الأمن السيبراني",
+      "subdomain_ar": "سياسات وإجراءات الأمن السيبراني",
       "title": "Review OT/ICS policies periodically and after risk or organizational changes",
       "levels": [
         1,
@@ -449,6 +456,8 @@
       "domain": "Cybersecurity Governance",
       "subdomain_id": "1-2",
       "subdomain": "Cybersecurity Roles and Responsibilities",
+      "domain_ar": "حوكمة الأمن السيبراني",
+      "subdomain_ar": "أدوار ومسؤوليات الأمن السيبراني",
       "title": "Define and assign OT/ICS cybersecurity roles and responsibilities",
       "levels": [
         1,
@@ -484,6 +493,8 @@
       "domain": "Cybersecurity Governance",
       "subdomain_id": "1-2",
       "subdomain": "Cybersecurity Roles and Responsibilities",
+      "domain_ar": "حوكمة الأمن السيبراني",
+      "subdomain_ar": "أدوار ومسؤوليات الأمن السيبراني",
       "title": "Approved RACI matrix for OT/ICS cybersecurity without conflicts of interest",
       "levels": [
         1,
@@ -615,6 +626,8 @@
       "domain": "Cybersecurity Governance",
       "subdomain_id": "1-2",
       "subdomain": "Cybersecurity Roles and Responsibilities",
+      "domain_ar": "حوكمة الأمن السيبراني",
+      "subdomain_ar": "أدوار ومسؤوليات الأمن السيبراني",
       "title": "Cybersecurity function holds the cybersecurity roles for OT/ICS assets",
       "levels": [
         1,
@@ -739,6 +752,8 @@
       "domain": "Cybersecurity Governance",
       "subdomain_id": "1-3",
       "subdomain": "Cybersecurity Risk Management",
+      "domain_ar": "حوكمة الأمن السيبراني",
+      "subdomain_ar": "إدارة مخاطر الأمن السيبراني",
       "title": "Establish an OT/ICS cybersecurity risk management methodology and assessments",
       "levels": [
         1,
@@ -791,6 +806,8 @@
       "domain": "Cybersecurity Governance",
       "subdomain_id": "1-3",
       "subdomain": "Cybersecurity Risk Management",
+      "domain_ar": "حوكمة الأمن السيبراني",
+      "subdomain_ar": "إدارة مخاطر الأمن السيبراني",
       "title": "Integrate OT/ICS cyber risk management with process safety risk management",
       "levels": [
         1,
@@ -889,6 +906,8 @@
       "domain": "Cybersecurity Governance",
       "subdomain_id": "1-3",
       "subdomain": "Cybersecurity Risk Management",
+      "domain_ar": "حوكمة الأمن السيبراني",
+      "subdomain_ar": "إدارة مخاطر الأمن السيبراني",
       "title": "Run risk assessments periodically, including third-party and regulatory changes",
       "levels": [
         1,
@@ -1086,6 +1105,8 @@
       "domain": "Cybersecurity Governance",
       "subdomain_id": "1-3",
       "subdomain": "Cybersecurity Risk Management",
+      "domain_ar": "حوكمة الأمن السيبراني",
+      "subdomain_ar": "إدارة مخاطر الأمن السيبراني",
       "title": "Record OT/ICS cyber risks in the organizational risk register",
       "levels": [
         1,
@@ -1151,6 +1172,8 @@
       "domain": "Cybersecurity Governance",
       "subdomain_id": "1-3",
       "subdomain": "Cybersecurity Risk Management",
+      "domain_ar": "حوكمة الأمن السيبراني",
+      "subdomain_ar": "إدارة مخاطر الأمن السيبراني",
       "title": "Assign each OT/ICS facility a level using the approved method",
       "levels": [
         1,
@@ -1219,6 +1242,8 @@
       "domain": "Cybersecurity Governance",
       "subdomain_id": "1-3",
       "subdomain": "Cybersecurity Risk Management",
+      "domain_ar": "حوكمة الأمن السيبراني",
+      "subdomain_ar": "إدارة مخاطر الأمن السيبراني",
       "title": "Include qualitative cyber risk analysis in Process Hazard Analysis (PHA)",
       "levels": [
         1
@@ -1294,6 +1319,8 @@
       "domain": "Cybersecurity Governance",
       "subdomain_id": "1-3",
       "subdomain": "Cybersecurity Risk Management",
+      "domain_ar": "حوكمة الأمن السيبراني",
+      "subdomain_ar": "إدارة مخاطر الأمن السيبراني",
       "title": "Document and approve justification for requirements that cannot be implemented",
       "levels": [
         1,
@@ -1353,6 +1380,8 @@
       "domain": "Cybersecurity Governance",
       "subdomain_id": "1-3",
       "subdomain": "Cybersecurity Risk Management",
+      "domain_ar": "حوكمة الأمن السيبراني",
+      "subdomain_ar": "إدارة مخاطر الأمن السيبراني",
       "title": "Define, approve and reassess compensating controls for accepted risks",
       "levels": [
         1,
@@ -1408,6 +1437,8 @@
       "domain": "Cybersecurity Governance",
       "subdomain_id": "1-4",
       "subdomain": "Cybersecurity in Industrial Control System Project Management",
+      "domain_ar": "حوكمة الأمن السيبراني",
+      "subdomain_ar": "الأمن السيبراني ضمن إدارة مشاريع أنظمة التحكم الصناعي",
       "title": "Embed cybersecurity requirements in OT/ICS project management",
       "levels": [
         1,
@@ -1443,6 +1474,8 @@
       "domain": "Cybersecurity Governance",
       "subdomain_id": "1-4",
       "subdomain": "Cybersecurity in Industrial Control System Project Management",
+      "domain_ar": "حوكمة الأمن السيبراني",
+      "subdomain_ar": "الأمن السيبراني ضمن إدارة مشاريع أنظمة التحكم الصناعي",
       "title": "Cover cybersecurity across the whole project lifecycle",
       "levels": [
         1,
@@ -1562,6 +1595,8 @@
       "domain": "Cybersecurity Governance",
       "subdomain_id": "1-4",
       "subdomain": "Cybersecurity in Industrial Control System Project Management",
+      "domain_ar": "حوكمة الأمن السيبراني",
+      "subdomain_ar": "الأمن السيبراني ضمن إدارة مشاريع أنظمة التحكم الصناعي",
       "title": "Include cybersecurity checks in acceptance and integration testing (FAT/SAT)",
       "levels": [
         1,
@@ -1632,6 +1667,8 @@
       "domain": "Cybersecurity Governance",
       "subdomain_id": "1-4",
       "subdomain": "Cybersecurity in Industrial Control System Project Management",
+      "domain_ar": "حوكمة الأمن السيبراني",
+      "subdomain_ar": "الأمن السيبراني ضمن إدارة مشاريع أنظمة التحكم الصناعي",
       "title": "Apply secure-by-design principles to OT/ICS architecture",
       "levels": [
         1,
@@ -1691,6 +1728,8 @@
       "domain": "Cybersecurity Governance",
       "subdomain_id": "1-4",
       "subdomain": "Cybersecurity in Industrial Control System Project Management",
+      "domain_ar": "حوكمة الأمن السيبراني",
+      "subdomain_ar": "الأمن السيبراني ضمن إدارة مشاريع أنظمة التحكم الصناعي",
       "title": "Protect development and test environments",
       "levels": [
         1,
@@ -1737,6 +1776,8 @@
       "domain": "Cybersecurity Governance",
       "subdomain_id": "1-4",
       "subdomain": "Cybersecurity in Industrial Control System Project Management",
+      "domain_ar": "حوكمة الأمن السيبراني",
+      "subdomain_ar": "الأمن السيبراني ضمن إدارة مشاريع أنظمة التحكم الصناعي",
       "title": "Review project cybersecurity requirements and their effectiveness periodically",
       "levels": [
         1,
@@ -1783,6 +1824,8 @@
       "domain": "Cybersecurity Governance",
       "subdomain_id": "1-5",
       "subdomain": "Cybersecurity in Change Management",
+      "domain_ar": "حوكمة الأمن السيبراني",
+      "subdomain_ar": "الأمن السيبراني ضمن إدارة التغيير",
       "title": "Define, document and approve cybersecurity requirements for OT/ICS change management",
       "levels": [
         1,
@@ -1860,6 +1903,8 @@
       "domain": "Cybersecurity Governance",
       "subdomain_id": "1-5",
       "subdomain": "Cybersecurity in Change Management",
+      "domain_ar": "حوكمة الأمن السيبراني",
+      "subdomain_ar": "الأمن السيبراني ضمن إدارة التغيير",
       "title": "Implement change management cybersecurity requirements",
       "levels": [
         1,
@@ -1931,6 +1976,8 @@
       "domain": "Cybersecurity Governance",
       "subdomain_id": "1-5",
       "subdomain": "Cybersecurity in Change Management",
+      "domain_ar": "حوكمة الأمن السيبراني",
+      "subdomain_ar": "الأمن السيبراني ضمن إدارة التغيير",
       "title": "Change management cybersecurity requirements to include the following",
       "levels": [
         1,
@@ -1960,6 +2007,8 @@
       "domain": "Cybersecurity Governance",
       "subdomain_id": "1-5",
       "subdomain": "Cybersecurity in Change Management",
+      "domain_ar": "حوكمة الأمن السيبراني",
+      "subdomain_ar": "الأمن السيبراني ضمن إدارة التغيير",
       "title": "Cover cybersecurity throughout the change lifecycle",
       "levels": [
         1,
@@ -2049,6 +2098,8 @@
       "domain": "Cybersecurity Governance",
       "subdomain_id": "1-5",
       "subdomain": "Cybersecurity in Change Management",
+      "domain_ar": "حوكمة الأمن السيبراني",
+      "subdomain_ar": "الأمن السيبراني ضمن إدارة التغيير",
       "title": "Validate changes in a separate environment before production",
       "levels": [
         1,
@@ -2131,6 +2182,8 @@
       "domain": "Cybersecurity Governance",
       "subdomain_id": "1-5",
       "subdomain": "Cybersecurity in Change Management",
+      "domain_ar": "حوكمة الأمن السيبراني",
+      "subdomain_ar": "الأمن السيبراني ضمن إدارة التغيير",
       "title": "Validate replacement devices for cybersecurity before operational use",
       "levels": [
         1,
@@ -2213,6 +2266,8 @@
       "domain": "Cybersecurity Governance",
       "subdomain_id": "1-5",
       "subdomain": "Cybersecurity in Change Management",
+      "domain_ar": "حوكمة الأمن السيبراني",
+      "subdomain_ar": "الأمن السيبراني ضمن إدارة التغيير",
       "title": "Restrict and control emergency or exceptional changes",
       "levels": [
         1,
@@ -2290,6 +2345,8 @@
       "domain": "Cybersecurity Governance",
       "subdomain_id": "1-5",
       "subdomain": "Cybersecurity in Change Management",
+      "domain_ar": "حوكمة الأمن السيبراني",
+      "subdomain_ar": "الأمن السيبراني ضمن إدارة التغيير",
       "title": "Detect configuration and asset changes automatically",
       "levels": [
         1,
@@ -2384,6 +2441,8 @@
       "domain": "Cybersecurity Governance",
       "subdomain_id": "1-5",
       "subdomain": "Cybersecurity in Change Management",
+      "domain_ar": "حوكمة الأمن السيبراني",
+      "subdomain_ar": "الأمن السيبراني ضمن إدارة التغيير",
       "title": "Review change management cybersecurity requirements periodically",
       "levels": [
         1,
@@ -2472,6 +2531,8 @@
       "domain": "Cybersecurity Governance",
       "subdomain_id": "1-6",
       "subdomain": "Periodical Cybersecurity Review and Audit",
+      "domain_ar": "حوكمة الأمن السيبراني",
+      "subdomain_ar": "المراجعة والتدقيق الدوري للأمن السيبراني",
       "title": "Cybersecurity function reviews OTCC implementation at least annually",
       "levels": [
         1,
@@ -2585,6 +2646,8 @@
       "domain": "Cybersecurity Governance",
       "subdomain_id": "1-6",
       "subdomain": "Periodical Cybersecurity Review and Audit",
+      "domain_ar": "حوكمة الأمن السيبراني",
+      "subdomain_ar": "المراجعة والتدقيق الدوري للأمن السيبراني",
       "title": "Independent party reviews OTCC implementation at least every three years",
       "levels": [
         1,
@@ -2634,6 +2697,8 @@
       "domain": "Cybersecurity Governance",
       "subdomain_id": "1-7",
       "subdomain": "Cybersecurity in Human Resources",
+      "domain_ar": "حوكمة الأمن السيبراني",
+      "subdomain_ar": "الأمن السيبراني المتعلق بالموارد البشرية",
       "title": "Screen or vet personnel before granting OT/ICS access",
       "levels": [
         1,
@@ -2710,6 +2775,8 @@
       "domain": "Cybersecurity Governance",
       "subdomain_id": "1-7",
       "subdomain": "Cybersecurity in Human Resources",
+      "domain_ar": "حوكمة الأمن السيبراني",
+      "subdomain_ar": "الأمن السيبراني المتعلق بالموارد البشرية",
       "title": "Review HR cybersecurity requirements periodically",
       "levels": [
         1,
@@ -2750,6 +2817,8 @@
       "domain": "Cybersecurity Governance",
       "subdomain_id": "1-8",
       "subdomain": "Cybersecurity Awareness and Training Program",
+      "domain_ar": "حوكمة الأمن السيبراني",
+      "subdomain_ar": "برنامج التوعية والتدريب بالأمن السيبراني",
       "title": "Awareness program covers secure and safe interaction with OT/ICS assets",
       "levels": [
         1,
@@ -2839,6 +2908,8 @@
       "domain": "Cybersecurity Governance",
       "subdomain_id": "1-8",
       "subdomain": "Cybersecurity Awareness and Training Program",
+      "domain_ar": "حوكمة الأمن السيبراني",
+      "subdomain_ar": "برنامج التوعية والتدريب بالأمن السيبراني",
       "title": "Training program for OT/ICS personnel to include the following",
       "levels": [
         1,
@@ -2867,6 +2938,8 @@
       "domain": "Cybersecurity Governance",
       "subdomain_id": "1-8",
       "subdomain": "Cybersecurity Awareness and Training Program",
+      "domain_ar": "حوكمة الأمن السيبراني",
+      "subdomain_ar": "برنامج التوعية والتدريب بالأمن السيبراني",
       "title": "Role-specific OT/ICS cybersecurity training and qualifications",
       "levels": [
         1,
@@ -2943,6 +3016,8 @@
       "domain": "Cybersecurity Governance",
       "subdomain_id": "1-8",
       "subdomain": "Cybersecurity Awareness and Training Program",
+      "domain_ar": "حوكمة الأمن السيبراني",
+      "subdomain_ar": "برنامج التوعية والتدريب بالأمن السيبراني",
       "title": "Encourage participation in specialized OT security groups and organizations",
       "levels": [
         1,
@@ -3019,6 +3094,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-1",
       "subdomain": "Asset Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة الأصول",
       "title": "OT/ICS asset management requirements to include the following",
       "levels": [
         1,
@@ -3054,6 +3131,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-1",
       "subdomain": "Asset Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة الأصول",
       "title": "Maintain an electronic OT/ICS asset inventory and review it periodically",
       "levels": [
         1,
@@ -3143,6 +3222,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-1",
       "subdomain": "Asset Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة الأصول",
       "title": "Collect asset inventory information automatically",
       "levels": [
         1
@@ -3233,6 +3314,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-1",
       "subdomain": "Asset Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة الأصول",
       "title": "Store the asset inventory securely",
       "levels": [
         1
@@ -3338,6 +3421,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-1",
       "subdomain": "Asset Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة الأصول",
       "title": "Identify asset owners and involve them across the inventory lifecycle",
       "levels": [
         1,
@@ -3404,6 +3489,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-1",
       "subdomain": "Asset Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة الأصول",
       "title": "Document and approve a criticality rating for every asset",
       "levels": [
         1,
@@ -3492,6 +3579,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-1",
       "subdomain": "Asset Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة الأصول",
       "title": "Review asset management requirements periodically",
       "levels": [
         1,
@@ -3574,6 +3663,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-2",
       "subdomain": "Identity and Access Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة هويات الدخول والصلاحيات",
       "title": "OT/ICS identity and access management requirements to include the following",
       "levels": [
         1,
@@ -3621,6 +3712,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-2",
       "subdomain": "Identity and Access Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة هويات الدخول والصلاحيات",
       "title": "Manage OT/ICS identities centrally and separately from IT",
       "levels": [
         1
@@ -3684,6 +3777,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-2",
       "subdomain": "Identity and Access Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة هويات الدخول والصلاحيات",
       "title": "Manage service accounts securely and separately from interactive logins",
       "levels": [
         1,
@@ -3766,6 +3861,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-2",
       "subdomain": "Identity and Access Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة هويات الدخول والصلاحيات",
       "title": "Change, disable or remove default credentials",
       "levels": [
         1,
@@ -3843,6 +3940,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-2",
       "subdomain": "Identity and Access Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة هويات الدخول والصلاحيات",
       "title": "Manage session authenticity, account lockout and timeouts",
       "levels": [
         1
@@ -3966,6 +4065,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-2",
       "subdomain": "Identity and Access Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة هويات الدخول والصلاحيات",
       "title": "Prevent automatic disabling or removal of OT/ICS service accounts (monitoring systems excepted)",
       "levels": [
         1
@@ -4014,6 +4115,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-2",
       "subdomain": "Identity and Access Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة هويات الدخول والصلاحيات",
       "title": "Require dual approval and explicit elevation for sensitive actions",
       "levels": [
         1
@@ -4099,6 +4202,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-2",
       "subdomain": "Identity and Access Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة هويات الدخول والصلاحيات",
       "title": "Restrict, risk-assess, protect with MFA and monitor remote access",
       "levels": [
         1,
@@ -4211,6 +4316,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-2",
       "subdomain": "Identity and Access Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة هويات الدخول والصلاحيات",
       "title": "Enforce strong password standards",
       "levels": [
         1,
@@ -4281,6 +4388,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-2",
       "subdomain": "Identity and Access Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة هويات الدخول والصلاحيات",
       "title": "Store OT asset passwords in a secure mechanism",
       "levels": [
         1
@@ -4356,6 +4465,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-2",
       "subdomain": "Identity and Access Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة هويات الدخول والصلاحيات",
       "title": "Review access after incidents, role changes or architecture changes",
       "levels": [
         1,
@@ -4426,6 +4537,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-2",
       "subdomain": "Identity and Access Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة هويات الدخول والصلاحيات",
       "title": "Revoke access as soon as it is no longer needed",
       "levels": [
         1,
@@ -4502,6 +4615,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-2",
       "subdomain": "Identity and Access Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة هويات الدخول والصلاحيات",
       "title": "Review identity and access management requirements periodically",
       "levels": [
         1,
@@ -4554,6 +4669,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-3",
       "subdomain": "System and Processing Facilities Protection",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "حماية الأنظمة وأجهزة معالجة المعلومات",
       "title": "OT/ICS system protection requirements to include the following",
       "levels": [
         1,
@@ -4613,6 +4730,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-3",
       "subdomain": "System and Processing Facilities Protection",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "حماية الأنظمة وأجهزة معالجة المعلومات",
       "title": "Keep malware and advanced threat protection up to date",
       "levels": [
         1,
@@ -4737,6 +4856,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-3",
       "subdomain": "System and Processing Facilities Protection",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "حماية الأنظمة وأجهزة معالجة المعلومات",
       "title": "Review and harden security configurations periodically",
       "levels": [
         1
@@ -4830,6 +4951,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-3",
       "subdomain": "System and Processing Facilities Protection",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "حماية الأنظمة وأجهزة معالجة المعلومات",
       "title": "Apply patches and upgrades periodically per vendor guidance",
       "levels": [
         1
@@ -4913,6 +5036,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-3",
       "subdomain": "System and Processing Facilities Protection",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "حماية الأنظمة وأجهزة معالجة المعلومات",
       "title": "Apply least privilege and least functionality",
       "levels": [
         1,
@@ -4983,6 +5108,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-3",
       "subdomain": "System and Processing Facilities Protection",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "حماية الأنظمة وأجهزة معالجة المعلومات",
       "title": "Keep SIS controllers in the correct, tamper-resistant operating mode",
       "levels": [
         1,
@@ -5049,6 +5176,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-3",
       "subdomain": "System and Processing Facilities Protection",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "حماية الأنظمة وأجهزة معالجة المعلومات",
       "title": "Use application allowlisting or equivalent controls",
       "levels": [
         1,
@@ -5110,6 +5239,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-3",
       "subdomain": "System and Processing Facilities Protection",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "حماية الأنظمة وأجهزة معالجة المعلومات",
       "title": "Dedicate, segment and harden engineering workstations and HMIs",
       "levels": [
         1
@@ -5269,6 +5400,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-3",
       "subdomain": "System and Processing Facilities Protection",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "حماية الأنظمة وأجهزة معالجة المعلومات",
       "title": "Scan external media in an isolated environment before use",
       "levels": [
         1,
@@ -5405,6 +5538,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-3",
       "subdomain": "System and Processing Facilities Protection",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "حماية الأنظمة وأجهزة معالجة المعلومات",
       "title": "Restrict external media in production unless securely managed",
       "levels": [
         1,
@@ -5530,6 +5665,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-3",
       "subdomain": "System and Processing Facilities Protection",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "حماية الأنظمة وأجهزة معالجة المعلومات",
       "title": "Protect logs and critical files from tampering or deletion",
       "levels": [
         1
@@ -5635,6 +5772,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-3",
       "subdomain": "System and Processing Facilities Protection",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "حماية الأنظمة وأجهزة معالجة المعلومات",
       "title": "Detect and analyze unauthorized software, scripts and changes",
       "levels": [
         1,
@@ -5723,6 +5862,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-3",
       "subdomain": "System and Processing Facilities Protection",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "حماية الأنظمة وأجهزة معالجة المعلومات",
       "title": "Detect and analyze new sessions and command execution",
       "levels": [
         1,
@@ -5811,6 +5952,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-3",
       "subdomain": "System and Processing Facilities Protection",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "حماية الأنظمة وأجهزة معالجة المعلومات",
       "title": "Detect and analyze direct communication with external hosts",
       "levels": [
         1,
@@ -5906,6 +6049,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-3",
       "subdomain": "System and Processing Facilities Protection",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "حماية الأنظمة وأجهزة معالجة المعلومات",
       "title": "Review system protection requirements periodically",
       "levels": [
         1,
@@ -6024,6 +6169,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-4",
       "subdomain": "Network Security Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة أمن الشبكات",
       "title": "OT/ICS network security requirements to include the following",
       "levels": [
         1,
@@ -6071,6 +6218,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-4",
       "subdomain": "Network Security Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة أمن الشبكات",
       "title": "Segment the OT/ICS environment logically or physically from other networks",
       "levels": [
         1,
@@ -6190,6 +6339,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-4",
       "subdomain": "Network Security Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة أمن الشبكات",
       "title": "Segment zones by level and route traffic through choke points",
       "levels": [
         1
@@ -6312,6 +6463,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-4",
       "subdomain": "Network Security Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة أمن الشبكات",
       "title": "Segment Safety Instrumented Systems from other OT/ICS networks",
       "levels": [
         1,
@@ -6425,6 +6578,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-4",
       "subdomain": "Network Security Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة أمن الشبكات",
       "title": "Restrict wireless and use it only when secured",
       "levels": [
         1,
@@ -6525,6 +6680,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-4",
       "subdomain": "Network Security Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة أمن الشبكات",
       "title": "Segment wireless networks from OT/ICS networks",
       "levels": [
         1,
@@ -6637,6 +6794,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-4",
       "subdomain": "Network Security Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة أمن الشبكات",
       "title": "Minimize communications, services and connections between zones",
       "levels": [
         1,
@@ -6756,6 +6915,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-4",
       "subdomain": "Network Security Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة أمن الشبكات",
       "title": "Do not expose remote authentication or access services on external-facing hosts",
       "levels": [
         1,
@@ -6863,6 +7024,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-4",
       "subdomain": "Network Security Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة أمن الشبكات",
       "title": "Expose only authorized business-critical services to OT networks; limit vulnerable services",
       "levels": [
         1,
@@ -6970,6 +7133,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-4",
       "subdomain": "Network Security Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة أمن الشبكات",
       "title": "Route corporate-to-OT access through a hardened jump host in a DMZ",
       "levels": [
         1,
@@ -7100,6 +7265,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-4",
       "subdomain": "Network Security Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة أمن الشبكات",
       "title": "Connect DMZ remote access only when needed, with MFA and session recording",
       "levels": [
         1,
@@ -7242,6 +7409,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-4",
       "subdomain": "Network Security Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة أمن الشبكات",
       "title": "Use proxies for all machine-to-machine traffic between corporate and OT zones",
       "levels": [
         1,
@@ -7363,6 +7532,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-4",
       "subdomain": "Network Security Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة أمن الشبكات",
       "title": "Use dedicated gateways between OT and corporate networks",
       "levels": [
         1
@@ -7480,6 +7651,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-4",
       "subdomain": "Network Security Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة أمن الشبكات",
       "title": "Host systems that need corporate services in a dedicated DMZ",
       "levels": [
         1,
@@ -7587,6 +7760,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-4",
       "subdomain": "Network Security Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة أمن الشبكات",
       "title": "Restrict industrial protocols and ports to the minimum needed",
       "levels": [
         1,
@@ -7706,6 +7881,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-4",
       "subdomain": "Network Security Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة أمن الشبكات",
       "title": "Use vendor-certified patches tested in a separate environment first",
       "levels": [
         1,
@@ -7800,6 +7977,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-4",
       "subdomain": "Network Security Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة أمن الشبكات",
       "title": "Document and maintain network architecture, data flows and dependencies",
       "levels": [
         1,
@@ -7907,6 +8086,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-4",
       "subdomain": "Network Security Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة أمن الشبكات",
       "title": "Review network security requirements periodically",
       "levels": [
         1,
@@ -8001,6 +8182,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-5",
       "subdomain": "Mobile Devices Security",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "أمن الأجهزة المحمولة",
       "title": "Mobile device security requirements to include the following",
       "levels": [
         1,
@@ -8035,6 +8218,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-5",
       "subdomain": "Mobile Devices Security",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "أمن الأجهزة المحمولة",
       "title": "Restrict mobile device use with risk assessment and time-limited approval",
       "levels": [
         1,
@@ -8117,6 +8302,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-5",
       "subdomain": "Mobile Devices Security",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "أمن الأجهزة المحمولة",
       "title": "Harden, patch and scan mobile devices; use them only as intended",
       "levels": [
         1,
@@ -8277,6 +8464,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-5",
       "subdomain": "Mobile Devices Security",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "أمن الأجهزة المحمولة",
       "title": "Allow only approved mobile devices to connect to OT",
       "levels": [
         1,
@@ -8335,6 +8524,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-5",
       "subdomain": "Mobile Devices Security",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "أمن الأجهزة المحمولة",
       "title": "Manage mobile devices centrally (MDM)",
       "levels": [
         1
@@ -8380,6 +8571,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-5",
       "subdomain": "Mobile Devices Security",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "أمن الأجهزة المحمولة",
       "title": "Encrypt mobile devices that access OT assets",
       "levels": [
         1
@@ -8437,6 +8630,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-5",
       "subdomain": "Mobile Devices Security",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "أمن الأجهزة المحمولة",
       "title": "Review mobile device security requirements periodically",
       "levels": [
         1,
@@ -8543,6 +8738,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-6",
       "subdomain": "Data and Information Protection",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "حماية البيانات والمعلومات",
       "title": "OT/ICS data protection requirements to include the following",
       "levels": [
         1,
@@ -8590,6 +8787,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-6",
       "subdomain": "Data and Information Protection",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "حماية البيانات والمعلومات",
       "title": "Protect data at rest and in transit according to classification",
       "levels": [
         1,
@@ -8679,6 +8878,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-6",
       "subdomain": "Data and Information Protection",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "حماية البيانات والمعلومات",
       "title": "Use data leakage prevention for classified data",
       "levels": [
         1,
@@ -8743,6 +8944,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-6",
       "subdomain": "Data and Information Protection",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "حماية البيانات والمعلومات",
       "title": "Securely wipe OT asset data before decommissioning",
       "levels": [
         1,
@@ -8813,6 +9016,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-6",
       "subdomain": "Data and Information Protection",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "حماية البيانات والمعلومات",
       "title": "Limit and strictly control use of OT data outside production",
       "levels": [
         1
@@ -8900,6 +9105,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-6",
       "subdomain": "Data and Information Protection",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "حماية البيانات والمعلومات",
       "title": "Review data protection requirements periodically",
       "levels": [
         1,
@@ -8982,6 +9189,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-7",
       "subdomain": "Cryptography",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "التشفير",
       "title": "Use cryptography in line with the National Cryptographic Standard (NCS-1:2020)",
       "levels": [
         1,
@@ -9069,6 +9278,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-7",
       "subdomain": "Cryptography",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "التشفير",
       "title": "Review cryptography requirements periodically",
       "levels": [
         1,
@@ -9139,6 +9350,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-8",
       "subdomain": "Backup and Recovery Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة النسخ الاحتياطية",
       "title": "OT/ICS backup requirements to include the following",
       "levels": [
         1,
@@ -9174,6 +9387,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-8",
       "subdomain": "Backup and Recovery Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة النسخ الاحتياطية",
       "title": "Back up all OT assets to central and offline storage",
       "levels": [
         1,
@@ -9239,6 +9454,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-8",
       "subdomain": "Backup and Recovery Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة النسخ الاحتياطية",
       "title": "Include critical configurations and engineering files in backups",
       "levels": [
         1,
@@ -9310,6 +9527,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-8",
       "subdomain": "Backup and Recovery Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة النسخ الاحتياطية",
       "title": "Set backup frequency by asset classification and risk",
       "levels": [
         1,
@@ -9381,6 +9600,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-8",
       "subdomain": "Backup and Recovery Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة النسخ الاحتياطية",
       "title": "Secure access to, storage of and transfer of backups and media",
       "levels": [
         1,
@@ -9464,6 +9685,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-8",
       "subdomain": "Backup and Recovery Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة النسخ الاحتياطية",
       "title": "Review backup requirements periodically",
       "levels": [
         1,
@@ -9522,6 +9745,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-9",
       "subdomain": "Vulnerabilities Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة الثغرات",
       "title": "OT/ICS vulnerability management requirements to include the following",
       "levels": [
         1,
@@ -9551,6 +9776,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-9",
       "subdomain": "Vulnerabilities Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة الثغرات",
       "title": "Scope vulnerability assessments to avoid production impact",
       "levels": [
         1,
@@ -9652,6 +9879,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-9",
       "subdomain": "Vulnerabilities Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة الثغرات",
       "title": "Remediate critical, high-risk vulnerabilities in a timely way",
       "levels": [
         1
@@ -9739,6 +9968,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-9",
       "subdomain": "Vulnerabilities Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة الثغرات",
       "title": "Assess OT/ICS vulnerabilities periodically",
       "levels": [
         1,
@@ -9792,6 +10023,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-9",
       "subdomain": "Vulnerabilities Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة الثغرات",
       "title": "Review vulnerability management requirements periodically",
       "levels": [
         1,
@@ -9868,6 +10101,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-10",
       "subdomain": "Penetration Testing",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "اختبار الاختراق",
       "title": "OT/ICS penetration testing requirements to include the following",
       "levels": [
         1,
@@ -9903,6 +10138,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-10",
       "subdomain": "Penetration Testing",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "اختبار الاختراق",
       "title": "Cover OT networks in scope, using qualified testers",
       "levels": [
         1
@@ -9948,6 +10185,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-10",
       "subdomain": "Penetration Testing",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "اختبار الاختراق",
       "title": "Avoid production impact or test in an identical environment",
       "levels": [
         1
@@ -9987,6 +10226,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-10",
       "subdomain": "Penetration Testing",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "اختبار الاختراق",
       "title": "Run OT/ICS penetration tests periodically",
       "levels": [
         1,
@@ -10034,6 +10275,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-10",
       "subdomain": "Penetration Testing",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "اختبار الاختراق",
       "title": "Define passive alternatives where active testing could affect production",
       "levels": [
         1
@@ -10085,6 +10328,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-10",
       "subdomain": "Penetration Testing",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "اختبار الاختراق",
       "title": "Review penetration testing requirements periodically",
       "levels": [
         1
@@ -10130,6 +10375,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-11",
       "subdomain": "Cybersecurity Event Logs and Monitoring Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة سجلات الأحداث ومراقبة الأمن السيبراني",
       "title": "OT/ICS logging and monitoring requirements to include the following",
       "levels": [
         1,
@@ -10195,6 +10442,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-11",
       "subdomain": "Cybersecurity Event Logs and Monitoring Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة سجلات الأحداث ومراقبة الأمن السيبراني",
       "title": "Enable event logs and audit trails on all OT assets",
       "levels": [
         1,
@@ -10314,6 +10563,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-11",
       "subdomain": "Cybersecurity Event Logs and Monitoring Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة سجلات الأحداث ومراقبة الأمن السيبراني",
       "title": "Detect and log failed access attempts to monitoring systems",
       "levels": [
         1,
@@ -10385,6 +10636,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-11",
       "subdomain": "Cybersecurity Event Logs and Monitoring Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة سجلات الأحداث ومراقبة الأمن السيبراني",
       "title": "Review logs and audit trails continuously and in depth",
       "levels": [
         1
@@ -10466,6 +10719,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-11",
       "subdomain": "Cybersecurity Event Logs and Monitoring Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة سجلات الأحداث ومراقبة الأمن السيبراني",
       "title": "Monitor and analyze user behavior (UBA)",
       "levels": [
         1
@@ -10545,6 +10800,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-11",
       "subdomain": "Cybersecurity Event Logs and Monitoring Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة سجلات الأحداث ومراقبة الأمن السيبراني",
       "title": "Detect program uploads and downloads on OT assets, including SIS",
       "levels": [
         1
@@ -10638,6 +10895,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-11",
       "subdomain": "Cybersecurity Event Logs and Monitoring Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة سجلات الأحداث ومراقبة الأمن السيبراني",
       "title": "Monitor all remote access sessions",
       "levels": [
         1,
@@ -10726,6 +10985,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-11",
       "subdomain": "Cybersecurity Event Logs and Monitoring Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة سجلات الأحداث ومراقبة الأمن السيبراني",
       "title": "Detect and analyze malicious events",
       "levels": [
         1,
@@ -10809,6 +11070,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-11",
       "subdomain": "Cybersecurity Event Logs and Monitoring Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة سجلات الأحداث ومراقبة الأمن السيبراني",
       "title": "Alert when new or unauthorized devices connect",
       "levels": [
         1,
@@ -10932,6 +11195,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-11",
       "subdomain": "Cybersecurity Event Logs and Monitoring Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة سجلات الأحداث ومراقبة الأمن السيبراني",
       "title": "Tune SIEM alerts with OT threat intelligence",
       "levels": [
         1
@@ -11013,6 +11278,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-11",
       "subdomain": "Cybersecurity Event Logs and Monitoring Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة سجلات الأحداث ومراقبة الأمن السيبراني",
       "title": "Monitor boundary access points and external connections",
       "levels": [
         1,
@@ -11102,6 +11369,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-11",
       "subdomain": "Cybersecurity Event Logs and Monitoring Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة سجلات الأحداث ومراقبة الأمن السيبراني",
       "title": "Review logging and monitoring requirements periodically",
       "levels": [
         1,
@@ -11214,6 +11483,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-12",
       "subdomain": "Cybersecurity Incident and Threat Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة حوادث وتهديدات الأمن السيبراني",
       "title": "OT/ICS incident and threat management requirements to include the following",
       "levels": [
         1,
@@ -11255,6 +11526,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-12",
       "subdomain": "Cybersecurity Incident and Threat Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة حوادث وتهديدات الأمن السيبراني",
       "title": "Align OT incident response plans with organizational plans",
       "levels": [
         1,
@@ -11338,6 +11611,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-12",
       "subdomain": "Cybersecurity Incident and Threat Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة حوادث وتهديدات الأمن السيبراني",
       "title": "Perform formal incident response and root cause analysis",
       "levels": [
         1,
@@ -11415,6 +11690,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-12",
       "subdomain": "Cybersecurity Incident and Threat Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة حوادث وتهديدات الأمن السيبراني",
       "title": "Define the sequence of steps to restore normal operations",
       "levels": [
         1,
@@ -11516,6 +11793,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-12",
       "subdomain": "Cybersecurity Incident and Threat Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة حوادث وتهديدات الأمن السيبراني",
       "title": "Establish an incident communications plan",
       "levels": [
         1,
@@ -11593,6 +11872,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-12",
       "subdomain": "Cybersecurity Incident and Threat Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة حوادث وتهديدات الأمن السيبراني",
       "title": "Include SIS and OT recovery in response and continuity plans",
       "levels": [
         1
@@ -11662,6 +11943,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-12",
       "subdomain": "Cybersecurity Incident and Threat Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة حوادث وتهديدات الأمن السيبراني",
       "title": "Train all relevant personnel in incident response",
       "levels": [
         1,
@@ -11751,6 +12034,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-12",
       "subdomain": "Cybersecurity Incident and Threat Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة حوادث وتهديدات الأمن السيبراني",
       "title": "Run cyber-attack simulation exercises periodically",
       "levels": [
         1,
@@ -11797,6 +12082,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-12",
       "subdomain": "Cybersecurity Incident and Threat Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة حوادث وتهديدات الأمن السيبراني",
       "title": "Use threat intelligence to identify TTPs targeting OT",
       "levels": [
         1
@@ -11890,6 +12177,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-12",
       "subdomain": "Cybersecurity Incident and Threat Management",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "إدارة حوادث وتهديدات الأمن السيبراني",
       "title": "Review incident and threat management requirements periodically",
       "levels": [
         1,
@@ -11990,6 +12279,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-13",
       "subdomain": "Physical Security",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "الأمن المادي",
       "title": "OT/ICS physical security requirements to include the following",
       "levels": [
         1,
@@ -12025,6 +12316,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-13",
       "subdomain": "Physical Security",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "الأمن المادي",
       "title": "Keep lists of personnel authorized for sensitive OT locations",
       "levels": [
         1,
@@ -12072,6 +12365,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-13",
       "subdomain": "Physical Security",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "الأمن المادي",
       "title": "Use real-time intrusion alarms and surveillance with defined response",
       "levels": [
         1
@@ -12117,6 +12412,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-13",
       "subdomain": "Physical Security",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "الأمن المادي",
       "title": "Monitor physical access points and perimeters continuously",
       "levels": [
         1,
@@ -12170,6 +12467,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-13",
       "subdomain": "Physical Security",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "الأمن المادي",
       "title": "Lock cabinets that contain control systems or sensitive assets",
       "levels": [
         1,
@@ -12241,6 +12540,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-13",
       "subdomain": "Physical Security",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "الأمن المادي",
       "title": "Strictly limit physical access to all OT assets, including SIS",
       "levels": [
         1,
@@ -12275,6 +12576,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-13",
       "subdomain": "Physical Security",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "الأمن المادي",
       "title": "Keep visitor access records for restricted OT locations",
       "levels": [
         1,
@@ -12316,6 +12619,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-13",
       "subdomain": "Physical Security",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "الأمن المادي",
       "title": "Monitor contractor and vendor work",
       "levels": [
         1,
@@ -12362,6 +12667,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-13",
       "subdomain": "Physical Security",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "الأمن المادي",
       "title": "Train security guards on OT physical security duties",
       "levels": [
         1,
@@ -12415,6 +12722,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-13",
       "subdomain": "Physical Security",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "الأمن المادي",
       "title": "Test physical security periodically, e.g. social engineering exercises",
       "levels": [
         1,
@@ -12469,6 +12778,8 @@
       "domain": "Cybersecurity Defense",
       "subdomain_id": "2-13",
       "subdomain": "Physical Security",
+      "domain_ar": "تعزيز الأمن السيبراني",
+      "subdomain_ar": "الأمن المادي",
       "title": "Review physical security requirements periodically",
       "levels": [
         1,
@@ -12503,6 +12814,8 @@
       "domain": "Cybersecurity Resilience",
       "subdomain_id": "3-1",
       "subdomain": "Cybersecurity Resilience Aspects of Business Continuity Management (BCM)",
+      "domain_ar": "صمود الأمن السيبراني",
+      "subdomain_ar": "جوانب صمود الأمن السيبراني في إدارة استمرارية الأعمال",
       "title": "OT/ICS cybersecurity resilience requirements to include the following",
       "levels": [
         1,
@@ -12538,6 +12851,8 @@
       "domain": "Cybersecurity Resilience",
       "subdomain_id": "3-1",
       "subdomain": "Cybersecurity Resilience Aspects of Business Continuity Management (BCM)",
+      "domain_ar": "صمود الأمن السيبراني",
+      "subdomain_ar": "جوانب صمود الأمن السيبراني في إدارة استمرارية الأعمال",
       "title": "Define the activities needed to keep minimum OT operations running",
       "levels": [
         1,
@@ -12609,6 +12924,8 @@
       "domain": "Cybersecurity Resilience",
       "subdomain_id": "3-1",
       "subdomain": "Cybersecurity Resilience Aspects of Business Continuity Management (BCM)",
+      "domain_ar": "صمود الأمن السيبراني",
+      "subdomain_ar": "جوانب صمود الأمن السيبراني في إدارة استمرارية الأعمال",
       "title": "Provide redundant OT networks, connections and devices based on risk",
       "levels": [
         1,
@@ -12721,6 +13038,8 @@
       "domain": "Cybersecurity Resilience",
       "subdomain_id": "3-1",
       "subdomain": "Cybersecurity Resilience Aspects of Business Continuity Management (BCM)",
+      "domain_ar": "صمود الأمن السيبراني",
+      "subdomain_ar": "جوانب صمود الأمن السيبراني في إدارة استمرارية الأعمال",
       "title": "Include OT in BCP, BIA, RTO and RPO",
       "levels": [
         1,
@@ -12804,6 +13123,8 @@
       "domain": "Cybersecurity Resilience",
       "subdomain_id": "3-1",
       "subdomain": "Cybersecurity Resilience Aspects of Business Continuity Management (BCM)",
+      "domain_ar": "صمود الأمن السيبراني",
+      "subdomain_ar": "جوانب صمود الأمن السيبراني في إدارة استمرارية الأعمال",
       "title": "Include OT in the disaster recovery plan",
       "levels": [
         1,
@@ -12971,6 +13292,8 @@
       "domain": "Cybersecurity Resilience",
       "subdomain_id": "3-1",
       "subdomain": "Cybersecurity Resilience Aspects of Business Continuity Management (BCM)",
+      "domain_ar": "صمود الأمن السيبراني",
+      "subdomain_ar": "جوانب صمود الأمن السيبراني في إدارة استمرارية الأعمال",
       "title": "Fail to a safe state after cyber-caused failures",
       "levels": [
         1,
@@ -13072,6 +13395,8 @@
       "domain": "Cybersecurity Resilience",
       "subdomain_id": "3-1",
       "subdomain": "Cybersecurity Resilience Aspects of Business Continuity Management (BCM)",
+      "domain_ar": "صمود الأمن السيبراني",
+      "subdomain_ar": "جوانب صمود الأمن السيبراني في إدارة استمرارية الأعمال",
       "title": "Test OT recovery plans and run tabletop exercises periodically",
       "levels": [
         1,
@@ -13136,6 +13461,8 @@
       "domain": "Cybersecurity Resilience",
       "subdomain_id": "3-1",
       "subdomain": "Cybersecurity Resilience Aspects of Business Continuity Management (BCM)",
+      "domain_ar": "صمود الأمن السيبراني",
+      "subdomain_ar": "جوانب صمود الأمن السيبراني في إدارة استمرارية الأعمال",
       "title": "Review resilience requirements periodically",
       "levels": [
         1,
@@ -13206,6 +13533,8 @@
       "domain": "Third-Party Cybersecurity",
       "subdomain_id": "4-1",
       "subdomain": "Third-Party Cybersecurity",
+      "domain_ar": "الأمن السيبراني المتعلق بالأطراف الخارجية",
+      "subdomain_ar": "الأمن السيبراني للأطراف الخارجية",
       "title": "OT/ICS third-party cybersecurity requirements to include the following",
       "levels": [
         1,
@@ -13251,6 +13580,8 @@
       "domain": "Third-Party Cybersecurity",
       "subdomain_id": "4-1",
       "subdomain": "Third-Party Cybersecurity",
+      "domain_ar": "الأمن السيبراني المتعلق بالأطراف الخارجية",
+      "subdomain_ar": "الأمن السيبراني للأطراف الخارجية",
       "title": "Include cybersecurity requirements across OT procurement",
       "levels": [
         1,
@@ -13334,6 +13665,8 @@
       "domain": "Third-Party Cybersecurity",
       "subdomain_id": "4-1",
       "subdomain": "Third-Party Cybersecurity",
+      "domain_ar": "الأمن السيبراني المتعلق بالأطراف الخارجية",
+      "subdomain_ar": "الأمن السيبراني للأطراف الخارجية",
       "title": "Define requirements for evaluating, selecting and sharing information with third parties",
       "levels": [
         1,
@@ -13410,6 +13743,8 @@
       "domain": "Third-Party Cybersecurity",
       "subdomain_id": "4-1",
       "subdomain": "Third-Party Cybersecurity",
+      "domain_ar": "الأمن السيبراني المتعلق بالأطراف الخارجية",
+      "subdomain_ar": "الأمن السيبراني للأطراف الخارجية",
       "title": "Require vendors to follow a documented secure development lifecycle",
       "levels": [
         1,
@@ -13514,6 +13849,8 @@
       "domain": "Third-Party Cybersecurity",
       "subdomain_id": "4-1",
       "subdomain": "Third-Party Cybersecurity",
+      "domain_ar": "الأمن السيبراني المتعلق بالأطراف الخارجية",
+      "subdomain_ar": "الأمن السيبراني للأطراف الخارجية",
       "title": "Assess and audit third-party providers periodically",
       "levels": [
         1
@@ -13559,6 +13896,8 @@
       "domain": "Third-Party Cybersecurity",
       "subdomain_id": "4-1",
       "subdomain": "Third-Party Cybersecurity",
+      "domain_ar": "الأمن السيبراني المتعلق بالأطراف الخارجية",
+      "subdomain_ar": "الأمن السيبراني للأطراف الخارجية",
       "title": "Review third-party cybersecurity requirements periodically",
       "levels": [
         1,

@@ -49,6 +49,8 @@ class Control:
     parent: str | None
     levels: list[int] | None
     note: str | None = None
+    domain_ar: str = ""
+    subdomain_ar: str = ""
     children: list[str] = field(default_factory=list)
 
 
@@ -102,6 +104,7 @@ def flatten_catalog(catalog: dict) -> dict[str, Control]:
                     domain_id=d["id"], domain=d["name"],
                     subdomain_id=s["id"], subdomain=s["name"],
                     parent=None, levels=c.get("levels"), note=c.get("note"),
+                    domain_ar=d.get("name_ar", ""), subdomain_ar=s.get("name_ar", ""),
                 )
                 controls[main.id] = main
                 for sc in c.get("subcontrols", []):
@@ -110,6 +113,7 @@ def flatten_catalog(catalog: dict) -> dict[str, Control]:
                         domain_id=d["id"], domain=d["name"],
                         subdomain_id=s["id"], subdomain=s["name"],
                         parent=main.id, levels=sc.get("levels"), note=sc.get("note"),
+                        domain_ar=d.get("name_ar", ""), subdomain_ar=s.get("name_ar", ""),
                     )
                     controls[sub.id] = sub
                     main.children.append(sub.id)

@@ -57,3 +57,11 @@ def test_export_markdown(capsys):
 def test_reverse(capsys):
     code, out = run(capsys, "reverse", "nist-sp800-53r5", "CM-8")
     assert code == 0 and "2-1-1-1" in out
+
+
+def test_reverse_one_line_per_control(capsys):
+    code, out = run(capsys, "reverse", "iec62443-3-3", "SR 5.1")
+    lines = [ln for ln in out.splitlines() if ln.strip()]
+    ids = [ln.split()[0] for ln in lines]
+    assert code == 0 and len(ids) == len(set(ids)) == 17
+    assert any(ln.startswith("2-4-1-2") and "official+inferred" in ln for ln in lines)

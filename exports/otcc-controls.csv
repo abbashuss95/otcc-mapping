@@ -1,170 +1,170 @@
-otcc_id,kind,parent,domain_id,domain,subdomain_id,subdomain,title,levels
-1-1-1,main,,1,Cybersecurity Governance,1-1,Cybersecurity Policies and Procedures,"Document, approve and implement OT/ICS-specific cybersecurity policies and procedures",1;2;3
-1-1-2,main,,1,Cybersecurity Governance,1-1,Cybersecurity Policies and Procedures,Base OT/ICS policies on vendor recommendations and secure configuration guidance,1;2;3
-1-1-3,main,,1,Cybersecurity Governance,1-1,Cybersecurity Policies and Procedures,Review OT/ICS policies periodically and after risk or organizational changes,1;2;3
-1-2-1,main,,1,Cybersecurity Governance,1-2,Cybersecurity Roles and Responsibilities,Define and assign OT/ICS cybersecurity roles and responsibilities,1;2;3
-1-2-1-1,sub,1-2-1,1,Cybersecurity Governance,1-2,Cybersecurity Roles and Responsibilities,Approved RACI matrix for OT/ICS cybersecurity without conflicts of interest,1;2;3
-1-2-1-2,sub,1-2-1,1,Cybersecurity Governance,1-2,Cybersecurity Roles and Responsibilities,Cybersecurity function holds the cybersecurity roles for OT/ICS assets,1;2
-1-3-1,main,,1,Cybersecurity Governance,1-3,Cybersecurity Risk Management,Establish an OT/ICS cybersecurity risk management methodology and assessments,1;2;3
-1-3-1-1,sub,1-3-1,1,Cybersecurity Governance,1-3,Cybersecurity Risk Management,Integrate OT/ICS cyber risk management with process safety risk management,1;2;3
-1-3-1-2,sub,1-3-1,1,Cybersecurity Governance,1-3,Cybersecurity Risk Management,"Run risk assessments periodically, including third-party and regulatory changes",1;2;3
-1-3-1-3,sub,1-3-1,1,Cybersecurity Governance,1-3,Cybersecurity Risk Management,Record OT/ICS cyber risks in the organizational risk register,1;2;3
-1-3-1-4,sub,1-3-1,1,Cybersecurity Governance,1-3,Cybersecurity Risk Management,Assign each OT/ICS facility a level using the approved method,1;2;3
-1-3-1-5,sub,1-3-1,1,Cybersecurity Governance,1-3,Cybersecurity Risk Management,Include qualitative cyber risk analysis in Process Hazard Analysis (PHA),1
-1-3-1-6,sub,1-3-1,1,Cybersecurity Governance,1-3,Cybersecurity Risk Management,Document and approve justification for requirements that cannot be implemented,1;2;3
-1-3-1-7,sub,1-3-1,1,Cybersecurity Governance,1-3,Cybersecurity Risk Management,"Define, approve and reassess compensating controls for accepted risks",1;2;3
-1-4-1,main,,1,Cybersecurity Governance,1-4,Cybersecurity in Industrial Control System Project Management,Embed cybersecurity requirements in OT/ICS project management,1;2;3
-1-4-1-1,sub,1-4-1,1,Cybersecurity Governance,1-4,Cybersecurity in Industrial Control System Project Management,Cover cybersecurity across the whole project lifecycle,1;2;3
-1-4-1-2,sub,1-4-1,1,Cybersecurity Governance,1-4,Cybersecurity in Industrial Control System Project Management,Include cybersecurity checks in acceptance and integration testing (FAT/SAT),1;2
-1-4-1-3,sub,1-4-1,1,Cybersecurity Governance,1-4,Cybersecurity in Industrial Control System Project Management,Apply secure-by-design principles to OT/ICS architecture,1;2;3
-1-4-1-4,sub,1-4-1,1,Cybersecurity Governance,1-4,Cybersecurity in Industrial Control System Project Management,Protect development and test environments,1;2
-1-4-2,main,,1,Cybersecurity Governance,1-4,Cybersecurity in Industrial Control System Project Management,Review project cybersecurity requirements and their effectiveness periodically,1;2
-1-5-1,main,,1,Cybersecurity Governance,1-5,Cybersecurity in Change Management,"Define, document and approve cybersecurity requirements for OT/ICS change management",1;2;3
-1-5-2,main,,1,Cybersecurity Governance,1-5,Cybersecurity in Change Management,Implement change management cybersecurity requirements,1;2;3
-1-5-3,main,,1,Cybersecurity Governance,1-5,Cybersecurity in Change Management,Change management cybersecurity requirements to include the following,1;2;3
-1-5-3-1,sub,1-5-3,1,Cybersecurity Governance,1-5,Cybersecurity in Change Management,Cover cybersecurity throughout the change lifecycle,1;2;3
-1-5-3-2,sub,1-5-3,1,Cybersecurity Governance,1-5,Cybersecurity in Change Management,Validate changes in a separate environment before production,1;2
-1-5-3-3,sub,1-5-3,1,Cybersecurity Governance,1-5,Cybersecurity in Change Management,Validate replacement devices for cybersecurity before operational use,1;2
-1-5-3-4,sub,1-5-3,1,Cybersecurity Governance,1-5,Cybersecurity in Change Management,Restrict and control emergency or exceptional changes,1;2;3
-1-5-3-5,sub,1-5-3,1,Cybersecurity Governance,1-5,Cybersecurity in Change Management,Detect configuration and asset changes automatically,1;2
-1-5-4,main,,1,Cybersecurity Governance,1-5,Cybersecurity in Change Management,Review change management cybersecurity requirements periodically,1;2
-1-6-1,main,,1,Cybersecurity Governance,1-6,Periodical Cybersecurity Review and Audit,Cybersecurity function reviews OTCC implementation at least annually,1;2;3
-1-6-2,main,,1,Cybersecurity Governance,1-6,Periodical Cybersecurity Review and Audit,Independent party reviews OTCC implementation at least every three years,1;2;3
-1-7-1,main,,1,Cybersecurity Governance,1-7,Cybersecurity in Human Resources,Screen or vet personnel before granting OT/ICS access,1;2
-1-7-2,main,,1,Cybersecurity Governance,1-7,Cybersecurity in Human Resources,Review HR cybersecurity requirements periodically,1;2
-1-8-1,main,,1,Cybersecurity Governance,1-8,Cybersecurity Awareness and Training Program,Awareness program covers secure and safe interaction with OT/ICS assets,1;2;3
-1-8-2,main,,1,Cybersecurity Governance,1-8,Cybersecurity Awareness and Training Program,Training program for OT/ICS personnel to include the following,1;2
-1-8-2-1,sub,1-8-2,1,Cybersecurity Governance,1-8,Cybersecurity Awareness and Training Program,Role-specific OT/ICS cybersecurity training and qualifications,1;2
-1-8-2-2,sub,1-8-2,1,Cybersecurity Governance,1-8,Cybersecurity Awareness and Training Program,Encourage participation in specialized OT security groups and organizations,1;2
-2-1-1,main,,2,Cybersecurity Defense,2-1,Asset Management,OT/ICS asset management requirements to include the following,1;2;3
-2-1-1-1,sub,2-1-1,2,Cybersecurity Defense,2-1,Asset Management,Maintain an electronic OT/ICS asset inventory and review it periodically,1;2;3
-2-1-1-2,sub,2-1-1,2,Cybersecurity Defense,2-1,Asset Management,Collect asset inventory information automatically,1
-2-1-1-3,sub,2-1-1,2,Cybersecurity Defense,2-1,Asset Management,Store the asset inventory securely,1
-2-1-1-4,sub,2-1-1,2,Cybersecurity Defense,2-1,Asset Management,Identify asset owners and involve them across the inventory lifecycle,1;2
-2-1-1-5,sub,2-1-1,2,Cybersecurity Defense,2-1,Asset Management,Document and approve a criticality rating for every asset,1;2
-2-1-2,main,,2,Cybersecurity Defense,2-1,Asset Management,Review asset management requirements periodically,1;2
-2-2-1,main,,2,Cybersecurity Defense,2-2,Identity and Access Management,OT/ICS identity and access management requirements to include the following,1;2;3
-2-2-1-1,sub,2-2-1,2,Cybersecurity Defense,2-2,Identity and Access Management,Manage OT/ICS identities centrally and separately from IT,1
-2-2-1-2,sub,2-2-1,2,Cybersecurity Defense,2-2,Identity and Access Management,Manage service accounts securely and separately from interactive logins,1;2
-2-2-1-3,sub,2-2-1,2,Cybersecurity Defense,2-2,Identity and Access Management,"Change, disable or remove default credentials",1;2;3
-2-2-1-4,sub,2-2-1,2,Cybersecurity Defense,2-2,Identity and Access Management,"Manage session authenticity, account lockout and timeouts",1
-2-2-1-5,sub,2-2-1,2,Cybersecurity Defense,2-2,Identity and Access Management,Prevent automatic disabling or removal of OT/ICS service accounts (monitoring systems excepted),1
-2-2-1-6,sub,2-2-1,2,Cybersecurity Defense,2-2,Identity and Access Management,Require dual approval and explicit elevation for sensitive actions,1
-2-2-1-7,sub,2-2-1,2,Cybersecurity Defense,2-2,Identity and Access Management,"Restrict, risk-assess, protect with MFA and monitor remote access",1;2
-2-2-1-8,sub,2-2-1,2,Cybersecurity Defense,2-2,Identity and Access Management,Enforce strong password standards,1;2
-2-2-1-9,sub,2-2-1,2,Cybersecurity Defense,2-2,Identity and Access Management,Store OT asset passwords in a secure mechanism,1
-2-2-1-10,sub,2-2-1,2,Cybersecurity Defense,2-2,Identity and Access Management,"Review access after incidents, role changes or architecture changes",1;2
-2-2-1-11,sub,2-2-1,2,Cybersecurity Defense,2-2,Identity and Access Management,Revoke access as soon as it is no longer needed,1;2
-2-2-2,main,,2,Cybersecurity Defense,2-2,Identity and Access Management,Review identity and access management requirements periodically,1;2
-2-3-1,main,,2,Cybersecurity Defense,2-3,System and Processing Facilities Protection,OT/ICS system protection requirements to include the following,1;2;3
-2-3-1-1,sub,2-3-1,2,Cybersecurity Defense,2-3,System and Processing Facilities Protection,Keep malware and advanced threat protection up to date,1;2
-2-3-1-2,sub,2-3-1,2,Cybersecurity Defense,2-3,System and Processing Facilities Protection,Review and harden security configurations periodically,1
-2-3-1-3,sub,2-3-1,2,Cybersecurity Defense,2-3,System and Processing Facilities Protection,Apply patches and upgrades periodically per vendor guidance,1
-2-3-1-4,sub,2-3-1,2,Cybersecurity Defense,2-3,System and Processing Facilities Protection,Apply least privilege and least functionality,1;2
-2-3-1-5,sub,2-3-1,2,Cybersecurity Defense,2-3,System and Processing Facilities Protection,"Keep SIS controllers in the correct, tamper-resistant operating mode",1;2
-2-3-1-6,sub,2-3-1,2,Cybersecurity Defense,2-3,System and Processing Facilities Protection,Use application allowlisting or equivalent controls,1;2
-2-3-1-7,sub,2-3-1,2,Cybersecurity Defense,2-3,System and Processing Facilities Protection,"Dedicate, segment and harden engineering workstations and HMIs",1
-2-3-1-8,sub,2-3-1,2,Cybersecurity Defense,2-3,System and Processing Facilities Protection,Scan external media in an isolated environment before use,1;2
-2-3-1-9,sub,2-3-1,2,Cybersecurity Defense,2-3,System and Processing Facilities Protection,Restrict external media in production unless securely managed,1;2;3
-2-3-1-10,sub,2-3-1,2,Cybersecurity Defense,2-3,System and Processing Facilities Protection,Protect logs and critical files from tampering or deletion,1
-2-3-1-11,sub,2-3-1,2,Cybersecurity Defense,2-3,System and Processing Facilities Protection,"Detect and analyze unauthorized software, scripts and changes",1;2
-2-3-1-12,sub,2-3-1,2,Cybersecurity Defense,2-3,System and Processing Facilities Protection,Detect and analyze new sessions and command execution,1;2
-2-3-1-13,sub,2-3-1,2,Cybersecurity Defense,2-3,System and Processing Facilities Protection,Detect and analyze direct communication with external hosts,1;2;3
-2-3-2,main,,2,Cybersecurity Defense,2-3,System and Processing Facilities Protection,Review system protection requirements periodically,1;2
-2-4-1,main,,2,Cybersecurity Defense,2-4,Network Security Management,OT/ICS network security requirements to include the following,1;2;3
-2-4-1-1,sub,2-4-1,2,Cybersecurity Defense,2-4,Network Security Management,Segment the OT/ICS environment logically or physically from other networks,1;2;3
-2-4-1-2,sub,2-4-1,2,Cybersecurity Defense,2-4,Network Security Management,Segment zones by level and route traffic through choke points,1
-2-4-1-3,sub,2-4-1,2,Cybersecurity Defense,2-4,Network Security Management,Segment Safety Instrumented Systems from other OT/ICS networks,1;2;3
-2-4-1-4,sub,2-4-1,2,Cybersecurity Defense,2-4,Network Security Management,Restrict wireless and use it only when secured,1;2
-2-4-1-5,sub,2-4-1,2,Cybersecurity Defense,2-4,Network Security Management,Segment wireless networks from OT/ICS networks,1;2
-2-4-1-6,sub,2-4-1,2,Cybersecurity Defense,2-4,Network Security Management,"Minimize communications, services and connections between zones",1;2;3
-2-4-1-7,sub,2-4-1,2,Cybersecurity Defense,2-4,Network Security Management,Do not expose remote authentication or access services on external-facing hosts,1;2;3
-2-4-1-8,sub,2-4-1,2,Cybersecurity Defense,2-4,Network Security Management,Expose only authorized business-critical services to OT networks; limit vulnerable services,1;2;3
-2-4-1-9,sub,2-4-1,2,Cybersecurity Defense,2-4,Network Security Management,Route corporate-to-OT access through a hardened jump host in a DMZ,1;2
-2-4-1-10,sub,2-4-1,2,Cybersecurity Defense,2-4,Network Security Management,"Connect DMZ remote access only when needed, with MFA and session recording",1;2
-2-4-1-11,sub,2-4-1,2,Cybersecurity Defense,2-4,Network Security Management,Use proxies for all machine-to-machine traffic between corporate and OT zones,1;2
-2-4-1-12,sub,2-4-1,2,Cybersecurity Defense,2-4,Network Security Management,Use dedicated gateways between OT and corporate networks,1
-2-4-1-13,sub,2-4-1,2,Cybersecurity Defense,2-4,Network Security Management,Host systems that need corporate services in a dedicated DMZ,1;2;3
-2-4-1-14,sub,2-4-1,2,Cybersecurity Defense,2-4,Network Security Management,Restrict industrial protocols and ports to the minimum needed,1;2;3
-2-4-1-15,sub,2-4-1,2,Cybersecurity Defense,2-4,Network Security Management,Use vendor-certified patches tested in a separate environment first,1;2
-2-4-1-16,sub,2-4-1,2,Cybersecurity Defense,2-4,Network Security Management,"Document and maintain network architecture, data flows and dependencies",1;2;3
-2-4-2,main,,2,Cybersecurity Defense,2-4,Network Security Management,Review network security requirements periodically,1;2
-2-5-1,main,,2,Cybersecurity Defense,2-5,Mobile Devices Security,Mobile device security requirements to include the following,1;2
-2-5-1-1,sub,2-5-1,2,Cybersecurity Defense,2-5,Mobile Devices Security,Restrict mobile device use with risk assessment and time-limited approval,1;2
-2-5-1-2,sub,2-5-1,2,Cybersecurity Defense,2-5,Mobile Devices Security,"Harden, patch and scan mobile devices; use them only as intended",1;2
-2-5-1-3,sub,2-5-1,2,Cybersecurity Defense,2-5,Mobile Devices Security,Allow only approved mobile devices to connect to OT,1;2
-2-5-1-4,sub,2-5-1,2,Cybersecurity Defense,2-5,Mobile Devices Security,Manage mobile devices centrally (MDM),1
-2-5-1-5,sub,2-5-1,2,Cybersecurity Defense,2-5,Mobile Devices Security,Encrypt mobile devices that access OT assets,1
-2-5-2,main,,2,Cybersecurity Defense,2-5,Mobile Devices Security,Review mobile device security requirements periodically,1;2
-2-6-1,main,,2,Cybersecurity Defense,2-6,Data and Information Protection,OT/ICS data protection requirements to include the following,1;2;3
-2-6-1-1,sub,2-6-1,2,Cybersecurity Defense,2-6,Data and Information Protection,Protect data at rest and in transit according to classification,1;2;3
-2-6-1-2,sub,2-6-1,2,Cybersecurity Defense,2-6,Data and Information Protection,Use data leakage prevention for classified data,1;2
-2-6-1-3,sub,2-6-1,2,Cybersecurity Defense,2-6,Data and Information Protection,Securely wipe OT asset data before decommissioning,1;2
-2-6-1-4,sub,2-6-1,2,Cybersecurity Defense,2-6,Data and Information Protection,Limit and strictly control use of OT data outside production,1
-2-6-2,main,,2,Cybersecurity Defense,2-6,Data and Information Protection,Review data protection requirements periodically,1;2
-2-7-1,main,,2,Cybersecurity Defense,2-7,Cryptography,Use cryptography in line with the National Cryptographic Standard (NCS-1:2020),1;2;3
-2-7-2,main,,2,Cybersecurity Defense,2-7,Cryptography,Review cryptography requirements periodically,1;2
-2-8-1,main,,2,Cybersecurity Defense,2-8,Backup and Recovery Management,OT/ICS backup requirements to include the following,1;2;3
-2-8-1-1,sub,2-8-1,2,Cybersecurity Defense,2-8,Backup and Recovery Management,Back up all OT assets to central and offline storage,1;2;3
-2-8-1-2,sub,2-8-1,2,Cybersecurity Defense,2-8,Backup and Recovery Management,Include critical configurations and engineering files in backups,1;2;3
-2-8-1-3,sub,2-8-1,2,Cybersecurity Defense,2-8,Backup and Recovery Management,Set backup frequency by asset classification and risk,1;2;3
-2-8-1-4,sub,2-8-1,2,Cybersecurity Defense,2-8,Backup and Recovery Management,"Secure access to, storage of and transfer of backups and media",1;2;3
-2-8-2,main,,2,Cybersecurity Defense,2-8,Backup and Recovery Management,Review backup requirements periodically,1;2
-2-9-1,main,,2,Cybersecurity Defense,2-9,Vulnerabilities Management,OT/ICS vulnerability management requirements to include the following,1;2;3
-2-9-1-1,sub,2-9-1,2,Cybersecurity Defense,2-9,Vulnerabilities Management,Scope vulnerability assessments to avoid production impact,1;2;3
-2-9-1-2,sub,2-9-1,2,Cybersecurity Defense,2-9,Vulnerabilities Management,"Remediate critical, high-risk vulnerabilities in a timely way",1
-2-9-1-3,sub,2-9-1,2,Cybersecurity Defense,2-9,Vulnerabilities Management,Assess OT/ICS vulnerabilities periodically,1;2;3
-2-9-2,main,,2,Cybersecurity Defense,2-9,Vulnerabilities Management,Review vulnerability management requirements periodically,1;2
-2-10-1,main,,2,Cybersecurity Defense,2-10,Penetration Testing,OT/ICS penetration testing requirements to include the following,1;2;3
-2-10-1-1,sub,2-10-1,2,Cybersecurity Defense,2-10,Penetration Testing,"Cover OT networks in scope, using qualified testers",1
-2-10-1-2,sub,2-10-1,2,Cybersecurity Defense,2-10,Penetration Testing,Avoid production impact or test in an identical environment,1
-2-10-1-3,sub,2-10-1,2,Cybersecurity Defense,2-10,Penetration Testing,Run OT/ICS penetration tests periodically,1;2;3
-2-10-1-4,sub,2-10-1,2,Cybersecurity Defense,2-10,Penetration Testing,Define passive alternatives where active testing could affect production,1
-2-10-2,main,,2,Cybersecurity Defense,2-10,Penetration Testing,Review penetration testing requirements periodically,1
-2-11-1,main,,2,Cybersecurity Defense,2-11,Cybersecurity Event Logs and Monitoring Management,OT/ICS logging and monitoring requirements to include the following,1;2;3
-2-11-1-1,sub,2-11-1,2,Cybersecurity Defense,2-11,Cybersecurity Event Logs and Monitoring Management,Enable event logs and audit trails on all OT assets,1;2;3
-2-11-1-2,sub,2-11-1,2,Cybersecurity Defense,2-11,Cybersecurity Event Logs and Monitoring Management,Detect and log failed access attempts to monitoring systems,1;2;3
-2-11-1-3,sub,2-11-1,2,Cybersecurity Defense,2-11,Cybersecurity Event Logs and Monitoring Management,Review logs and audit trails continuously and in depth,1
-2-11-1-4,sub,2-11-1,2,Cybersecurity Defense,2-11,Cybersecurity Event Logs and Monitoring Management,Monitor and analyze user behavior (UBA),1
-2-11-1-5,sub,2-11-1,2,Cybersecurity Defense,2-11,Cybersecurity Event Logs and Monitoring Management,"Detect program uploads and downloads on OT assets, including SIS",1
-2-11-1-6,sub,2-11-1,2,Cybersecurity Defense,2-11,Cybersecurity Event Logs and Monitoring Management,Monitor all remote access sessions,1;2
-2-11-1-7,sub,2-11-1,2,Cybersecurity Defense,2-11,Cybersecurity Event Logs and Monitoring Management,Detect and analyze malicious events,1;2;3
-2-11-1-8,sub,2-11-1,2,Cybersecurity Defense,2-11,Cybersecurity Event Logs and Monitoring Management,Alert when new or unauthorized devices connect,1;2;3
-2-11-1-9,sub,2-11-1,2,Cybersecurity Defense,2-11,Cybersecurity Event Logs and Monitoring Management,Tune SIEM alerts with OT threat intelligence,1
-2-11-1-10,sub,2-11-1,2,Cybersecurity Defense,2-11,Cybersecurity Event Logs and Monitoring Management,Monitor boundary access points and external connections,1;2;3
-2-11-2,main,,2,Cybersecurity Defense,2-11,Cybersecurity Event Logs and Monitoring Management,Review logging and monitoring requirements periodically,1;2
-2-12-1,main,,2,Cybersecurity Defense,2-12,Cybersecurity Incident and Threat Management,OT/ICS incident and threat management requirements to include the following,1;2;3
-2-12-1-1,sub,2-12-1,2,Cybersecurity Defense,2-12,Cybersecurity Incident and Threat Management,Align OT incident response plans with organizational plans,1;2;3
-2-12-1-2,sub,2-12-1,2,Cybersecurity Defense,2-12,Cybersecurity Incident and Threat Management,Perform formal incident response and root cause analysis,1;2;3
-2-12-1-3,sub,2-12-1,2,Cybersecurity Defense,2-12,Cybersecurity Incident and Threat Management,Define the sequence of steps to restore normal operations,1;2;3
-2-12-1-4,sub,2-12-1,2,Cybersecurity Defense,2-12,Cybersecurity Incident and Threat Management,Establish an incident communications plan,1;2;3
-2-12-1-5,sub,2-12-1,2,Cybersecurity Defense,2-12,Cybersecurity Incident and Threat Management,Include SIS and OT recovery in response and continuity plans,1
-2-12-1-6,sub,2-12-1,2,Cybersecurity Defense,2-12,Cybersecurity Incident and Threat Management,Train all relevant personnel in incident response,1;2;3
-2-12-1-7,sub,2-12-1,2,Cybersecurity Defense,2-12,Cybersecurity Incident and Threat Management,Run cyber-attack simulation exercises periodically,1;2
-2-12-1-8,sub,2-12-1,2,Cybersecurity Defense,2-12,Cybersecurity Incident and Threat Management,Use threat intelligence to identify TTPs targeting OT,1
-2-12-2,main,,2,Cybersecurity Defense,2-12,Cybersecurity Incident and Threat Management,Review incident and threat management requirements periodically,1;2
-2-13-1,main,,2,Cybersecurity Defense,2-13,Physical Security,OT/ICS physical security requirements to include the following,1;2;3
-2-13-1-1,sub,2-13-1,2,Cybersecurity Defense,2-13,Physical Security,Keep lists of personnel authorized for sensitive OT locations,1;2;3
-2-13-1-2,sub,2-13-1,2,Cybersecurity Defense,2-13,Physical Security,Use real-time intrusion alarms and surveillance with defined response,1
-2-13-1-3,sub,2-13-1,2,Cybersecurity Defense,2-13,Physical Security,Monitor physical access points and perimeters continuously,1;2;3
-2-13-1-4,sub,2-13-1,2,Cybersecurity Defense,2-13,Physical Security,Lock cabinets that contain control systems or sensitive assets,1;2;3
-2-13-1-5,sub,2-13-1,2,Cybersecurity Defense,2-13,Physical Security,"Strictly limit physical access to all OT assets, including SIS",1;2
-2-13-1-6,sub,2-13-1,2,Cybersecurity Defense,2-13,Physical Security,Keep visitor access records for restricted OT locations,1;2;3
-2-13-1-7,sub,2-13-1,2,Cybersecurity Defense,2-13,Physical Security,Monitor contractor and vendor work,1;2
-2-13-1-8,sub,2-13-1,2,Cybersecurity Defense,2-13,Physical Security,Train security guards on OT physical security duties,1;2;3
-2-13-1-9,sub,2-13-1,2,Cybersecurity Defense,2-13,Physical Security,"Test physical security periodically, e.g. social engineering exercises",1;2
-2-13-2,main,,2,Cybersecurity Defense,2-13,Physical Security,Review physical security requirements periodically,1;2
-3-1-1,main,,3,Cybersecurity Resilience,3-1,Cybersecurity Resilience Aspects of Business Continuity Management (BCM),OT/ICS cybersecurity resilience requirements to include the following,1;2;3
-3-1-1-1,sub,3-1-1,3,Cybersecurity Resilience,3-1,Cybersecurity Resilience Aspects of Business Continuity Management (BCM),Define the activities needed to keep minimum OT operations running,1;2;3
-3-1-1-2,sub,3-1-1,3,Cybersecurity Resilience,3-1,Cybersecurity Resilience Aspects of Business Continuity Management (BCM),"Provide redundant OT networks, connections and devices based on risk",1;2
-3-1-1-3,sub,3-1-1,3,Cybersecurity Resilience,3-1,Cybersecurity Resilience Aspects of Business Continuity Management (BCM),"Include OT in BCP, BIA, RTO and RPO",1;2;3
-3-1-1-4,sub,3-1-1,3,Cybersecurity Resilience,3-1,Cybersecurity Resilience Aspects of Business Continuity Management (BCM),Include OT in the disaster recovery plan,1;2;3
-3-1-1-5,sub,3-1-1,3,Cybersecurity Resilience,3-1,Cybersecurity Resilience Aspects of Business Continuity Management (BCM),Fail to a safe state after cyber-caused failures,1;2;3
-3-1-1-6,sub,3-1-1,3,Cybersecurity Resilience,3-1,Cybersecurity Resilience Aspects of Business Continuity Management (BCM),Test OT recovery plans and run tabletop exercises periodically,1;2
-3-1-2,main,,3,Cybersecurity Resilience,3-1,Cybersecurity Resilience Aspects of Business Continuity Management (BCM),Review resilience requirements periodically,1;2
-4-1-1,main,,4,Third-Party Cybersecurity,4-1,Third-Party Cybersecurity,OT/ICS third-party cybersecurity requirements to include the following,1;2;3
-4-1-1-1,sub,4-1-1,4,Third-Party Cybersecurity,4-1,Third-Party Cybersecurity,Include cybersecurity requirements across OT procurement,1;2;3
-4-1-1-2,sub,4-1-1,4,Third-Party Cybersecurity,4-1,Third-Party Cybersecurity,"Define requirements for evaluating, selecting and sharing information with third parties",1;2
-4-1-1-3,sub,4-1-1,4,Third-Party Cybersecurity,4-1,Third-Party Cybersecurity,Require vendors to follow a documented secure development lifecycle,1;2
-4-1-1-4,sub,4-1-1,4,Third-Party Cybersecurity,4-1,Third-Party Cybersecurity,Assess and audit third-party providers periodically,1
-4-1-2,main,,4,Third-Party Cybersecurity,4-1,Third-Party Cybersecurity,Review third-party cybersecurity requirements periodically,1;2
+otcc_id,kind,parent,domain_id,domain,subdomain_id,subdomain,title,levels,domain_ar,subdomain_ar
+1-1-1,main,,1,Cybersecurity Governance,1-1,Cybersecurity Policies and Procedures,"Document, approve and implement OT/ICS-specific cybersecurity policies and procedures",1;2;3,حوكمة الأمن السيبراني,سياسات وإجراءات الأمن السيبراني
+1-1-2,main,,1,Cybersecurity Governance,1-1,Cybersecurity Policies and Procedures,Base OT/ICS policies on vendor recommendations and secure configuration guidance,1;2;3,حوكمة الأمن السيبراني,سياسات وإجراءات الأمن السيبراني
+1-1-3,main,,1,Cybersecurity Governance,1-1,Cybersecurity Policies and Procedures,Review OT/ICS policies periodically and after risk or organizational changes,1;2;3,حوكمة الأمن السيبراني,سياسات وإجراءات الأمن السيبراني
+1-2-1,main,,1,Cybersecurity Governance,1-2,Cybersecurity Roles and Responsibilities,Define and assign OT/ICS cybersecurity roles and responsibilities,1;2;3,حوكمة الأمن السيبراني,أدوار ومسؤوليات الأمن السيبراني
+1-2-1-1,sub,1-2-1,1,Cybersecurity Governance,1-2,Cybersecurity Roles and Responsibilities,Approved RACI matrix for OT/ICS cybersecurity without conflicts of interest,1;2;3,حوكمة الأمن السيبراني,أدوار ومسؤوليات الأمن السيبراني
+1-2-1-2,sub,1-2-1,1,Cybersecurity Governance,1-2,Cybersecurity Roles and Responsibilities,Cybersecurity function holds the cybersecurity roles for OT/ICS assets,1;2,حوكمة الأمن السيبراني,أدوار ومسؤوليات الأمن السيبراني
+1-3-1,main,,1,Cybersecurity Governance,1-3,Cybersecurity Risk Management,Establish an OT/ICS cybersecurity risk management methodology and assessments,1;2;3,حوكمة الأمن السيبراني,إدارة مخاطر الأمن السيبراني
+1-3-1-1,sub,1-3-1,1,Cybersecurity Governance,1-3,Cybersecurity Risk Management,Integrate OT/ICS cyber risk management with process safety risk management,1;2;3,حوكمة الأمن السيبراني,إدارة مخاطر الأمن السيبراني
+1-3-1-2,sub,1-3-1,1,Cybersecurity Governance,1-3,Cybersecurity Risk Management,"Run risk assessments periodically, including third-party and regulatory changes",1;2;3,حوكمة الأمن السيبراني,إدارة مخاطر الأمن السيبراني
+1-3-1-3,sub,1-3-1,1,Cybersecurity Governance,1-3,Cybersecurity Risk Management,Record OT/ICS cyber risks in the organizational risk register,1;2;3,حوكمة الأمن السيبراني,إدارة مخاطر الأمن السيبراني
+1-3-1-4,sub,1-3-1,1,Cybersecurity Governance,1-3,Cybersecurity Risk Management,Assign each OT/ICS facility a level using the approved method,1;2;3,حوكمة الأمن السيبراني,إدارة مخاطر الأمن السيبراني
+1-3-1-5,sub,1-3-1,1,Cybersecurity Governance,1-3,Cybersecurity Risk Management,Include qualitative cyber risk analysis in Process Hazard Analysis (PHA),1,حوكمة الأمن السيبراني,إدارة مخاطر الأمن السيبراني
+1-3-1-6,sub,1-3-1,1,Cybersecurity Governance,1-3,Cybersecurity Risk Management,Document and approve justification for requirements that cannot be implemented,1;2;3,حوكمة الأمن السيبراني,إدارة مخاطر الأمن السيبراني
+1-3-1-7,sub,1-3-1,1,Cybersecurity Governance,1-3,Cybersecurity Risk Management,"Define, approve and reassess compensating controls for accepted risks",1;2;3,حوكمة الأمن السيبراني,إدارة مخاطر الأمن السيبراني
+1-4-1,main,,1,Cybersecurity Governance,1-4,Cybersecurity in Industrial Control System Project Management,Embed cybersecurity requirements in OT/ICS project management,1;2;3,حوكمة الأمن السيبراني,الأمن السيبراني ضمن إدارة مشاريع أنظمة التحكم الصناعي
+1-4-1-1,sub,1-4-1,1,Cybersecurity Governance,1-4,Cybersecurity in Industrial Control System Project Management,Cover cybersecurity across the whole project lifecycle,1;2;3,حوكمة الأمن السيبراني,الأمن السيبراني ضمن إدارة مشاريع أنظمة التحكم الصناعي
+1-4-1-2,sub,1-4-1,1,Cybersecurity Governance,1-4,Cybersecurity in Industrial Control System Project Management,Include cybersecurity checks in acceptance and integration testing (FAT/SAT),1;2,حوكمة الأمن السيبراني,الأمن السيبراني ضمن إدارة مشاريع أنظمة التحكم الصناعي
+1-4-1-3,sub,1-4-1,1,Cybersecurity Governance,1-4,Cybersecurity in Industrial Control System Project Management,Apply secure-by-design principles to OT/ICS architecture,1;2;3,حوكمة الأمن السيبراني,الأمن السيبراني ضمن إدارة مشاريع أنظمة التحكم الصناعي
+1-4-1-4,sub,1-4-1,1,Cybersecurity Governance,1-4,Cybersecurity in Industrial Control System Project Management,Protect development and test environments,1;2,حوكمة الأمن السيبراني,الأمن السيبراني ضمن إدارة مشاريع أنظمة التحكم الصناعي
+1-4-2,main,,1,Cybersecurity Governance,1-4,Cybersecurity in Industrial Control System Project Management,Review project cybersecurity requirements and their effectiveness periodically,1;2,حوكمة الأمن السيبراني,الأمن السيبراني ضمن إدارة مشاريع أنظمة التحكم الصناعي
+1-5-1,main,,1,Cybersecurity Governance,1-5,Cybersecurity in Change Management,"Define, document and approve cybersecurity requirements for OT/ICS change management",1;2;3,حوكمة الأمن السيبراني,الأمن السيبراني ضمن إدارة التغيير
+1-5-2,main,,1,Cybersecurity Governance,1-5,Cybersecurity in Change Management,Implement change management cybersecurity requirements,1;2;3,حوكمة الأمن السيبراني,الأمن السيبراني ضمن إدارة التغيير
+1-5-3,main,,1,Cybersecurity Governance,1-5,Cybersecurity in Change Management,Change management cybersecurity requirements to include the following,1;2;3,حوكمة الأمن السيبراني,الأمن السيبراني ضمن إدارة التغيير
+1-5-3-1,sub,1-5-3,1,Cybersecurity Governance,1-5,Cybersecurity in Change Management,Cover cybersecurity throughout the change lifecycle,1;2;3,حوكمة الأمن السيبراني,الأمن السيبراني ضمن إدارة التغيير
+1-5-3-2,sub,1-5-3,1,Cybersecurity Governance,1-5,Cybersecurity in Change Management,Validate changes in a separate environment before production,1;2,حوكمة الأمن السيبراني,الأمن السيبراني ضمن إدارة التغيير
+1-5-3-3,sub,1-5-3,1,Cybersecurity Governance,1-5,Cybersecurity in Change Management,Validate replacement devices for cybersecurity before operational use,1;2,حوكمة الأمن السيبراني,الأمن السيبراني ضمن إدارة التغيير
+1-5-3-4,sub,1-5-3,1,Cybersecurity Governance,1-5,Cybersecurity in Change Management,Restrict and control emergency or exceptional changes,1;2;3,حوكمة الأمن السيبراني,الأمن السيبراني ضمن إدارة التغيير
+1-5-3-5,sub,1-5-3,1,Cybersecurity Governance,1-5,Cybersecurity in Change Management,Detect configuration and asset changes automatically,1;2,حوكمة الأمن السيبراني,الأمن السيبراني ضمن إدارة التغيير
+1-5-4,main,,1,Cybersecurity Governance,1-5,Cybersecurity in Change Management,Review change management cybersecurity requirements periodically,1;2,حوكمة الأمن السيبراني,الأمن السيبراني ضمن إدارة التغيير
+1-6-1,main,,1,Cybersecurity Governance,1-6,Periodical Cybersecurity Review and Audit,Cybersecurity function reviews OTCC implementation at least annually,1;2;3,حوكمة الأمن السيبراني,المراجعة والتدقيق الدوري للأمن السيبراني
+1-6-2,main,,1,Cybersecurity Governance,1-6,Periodical Cybersecurity Review and Audit,Independent party reviews OTCC implementation at least every three years,1;2;3,حوكمة الأمن السيبراني,المراجعة والتدقيق الدوري للأمن السيبراني
+1-7-1,main,,1,Cybersecurity Governance,1-7,Cybersecurity in Human Resources,Screen or vet personnel before granting OT/ICS access,1;2,حوكمة الأمن السيبراني,الأمن السيبراني المتعلق بالموارد البشرية
+1-7-2,main,,1,Cybersecurity Governance,1-7,Cybersecurity in Human Resources,Review HR cybersecurity requirements periodically,1;2,حوكمة الأمن السيبراني,الأمن السيبراني المتعلق بالموارد البشرية
+1-8-1,main,,1,Cybersecurity Governance,1-8,Cybersecurity Awareness and Training Program,Awareness program covers secure and safe interaction with OT/ICS assets,1;2;3,حوكمة الأمن السيبراني,برنامج التوعية والتدريب بالأمن السيبراني
+1-8-2,main,,1,Cybersecurity Governance,1-8,Cybersecurity Awareness and Training Program,Training program for OT/ICS personnel to include the following,1;2,حوكمة الأمن السيبراني,برنامج التوعية والتدريب بالأمن السيبراني
+1-8-2-1,sub,1-8-2,1,Cybersecurity Governance,1-8,Cybersecurity Awareness and Training Program,Role-specific OT/ICS cybersecurity training and qualifications,1;2,حوكمة الأمن السيبراني,برنامج التوعية والتدريب بالأمن السيبراني
+1-8-2-2,sub,1-8-2,1,Cybersecurity Governance,1-8,Cybersecurity Awareness and Training Program,Encourage participation in specialized OT security groups and organizations,1;2,حوكمة الأمن السيبراني,برنامج التوعية والتدريب بالأمن السيبراني
+2-1-1,main,,2,Cybersecurity Defense,2-1,Asset Management,OT/ICS asset management requirements to include the following,1;2;3,تعزيز الأمن السيبراني,إدارة الأصول
+2-1-1-1,sub,2-1-1,2,Cybersecurity Defense,2-1,Asset Management,Maintain an electronic OT/ICS asset inventory and review it periodically,1;2;3,تعزيز الأمن السيبراني,إدارة الأصول
+2-1-1-2,sub,2-1-1,2,Cybersecurity Defense,2-1,Asset Management,Collect asset inventory information automatically,1,تعزيز الأمن السيبراني,إدارة الأصول
+2-1-1-3,sub,2-1-1,2,Cybersecurity Defense,2-1,Asset Management,Store the asset inventory securely,1,تعزيز الأمن السيبراني,إدارة الأصول
+2-1-1-4,sub,2-1-1,2,Cybersecurity Defense,2-1,Asset Management,Identify asset owners and involve them across the inventory lifecycle,1;2,تعزيز الأمن السيبراني,إدارة الأصول
+2-1-1-5,sub,2-1-1,2,Cybersecurity Defense,2-1,Asset Management,Document and approve a criticality rating for every asset,1;2,تعزيز الأمن السيبراني,إدارة الأصول
+2-1-2,main,,2,Cybersecurity Defense,2-1,Asset Management,Review asset management requirements periodically,1;2,تعزيز الأمن السيبراني,إدارة الأصول
+2-2-1,main,,2,Cybersecurity Defense,2-2,Identity and Access Management,OT/ICS identity and access management requirements to include the following,1;2;3,تعزيز الأمن السيبراني,إدارة هويات الدخول والصلاحيات
+2-2-1-1,sub,2-2-1,2,Cybersecurity Defense,2-2,Identity and Access Management,Manage OT/ICS identities centrally and separately from IT,1,تعزيز الأمن السيبراني,إدارة هويات الدخول والصلاحيات
+2-2-1-2,sub,2-2-1,2,Cybersecurity Defense,2-2,Identity and Access Management,Manage service accounts securely and separately from interactive logins,1;2,تعزيز الأمن السيبراني,إدارة هويات الدخول والصلاحيات
+2-2-1-3,sub,2-2-1,2,Cybersecurity Defense,2-2,Identity and Access Management,"Change, disable or remove default credentials",1;2;3,تعزيز الأمن السيبراني,إدارة هويات الدخول والصلاحيات
+2-2-1-4,sub,2-2-1,2,Cybersecurity Defense,2-2,Identity and Access Management,"Manage session authenticity, account lockout and timeouts",1,تعزيز الأمن السيبراني,إدارة هويات الدخول والصلاحيات
+2-2-1-5,sub,2-2-1,2,Cybersecurity Defense,2-2,Identity and Access Management,Prevent automatic disabling or removal of OT/ICS service accounts (monitoring systems excepted),1,تعزيز الأمن السيبراني,إدارة هويات الدخول والصلاحيات
+2-2-1-6,sub,2-2-1,2,Cybersecurity Defense,2-2,Identity and Access Management,Require dual approval and explicit elevation for sensitive actions,1,تعزيز الأمن السيبراني,إدارة هويات الدخول والصلاحيات
+2-2-1-7,sub,2-2-1,2,Cybersecurity Defense,2-2,Identity and Access Management,"Restrict, risk-assess, protect with MFA and monitor remote access",1;2,تعزيز الأمن السيبراني,إدارة هويات الدخول والصلاحيات
+2-2-1-8,sub,2-2-1,2,Cybersecurity Defense,2-2,Identity and Access Management,Enforce strong password standards,1;2,تعزيز الأمن السيبراني,إدارة هويات الدخول والصلاحيات
+2-2-1-9,sub,2-2-1,2,Cybersecurity Defense,2-2,Identity and Access Management,Store OT asset passwords in a secure mechanism,1,تعزيز الأمن السيبراني,إدارة هويات الدخول والصلاحيات
+2-2-1-10,sub,2-2-1,2,Cybersecurity Defense,2-2,Identity and Access Management,"Review access after incidents, role changes or architecture changes",1;2,تعزيز الأمن السيبراني,إدارة هويات الدخول والصلاحيات
+2-2-1-11,sub,2-2-1,2,Cybersecurity Defense,2-2,Identity and Access Management,Revoke access as soon as it is no longer needed,1;2,تعزيز الأمن السيبراني,إدارة هويات الدخول والصلاحيات
+2-2-2,main,,2,Cybersecurity Defense,2-2,Identity and Access Management,Review identity and access management requirements periodically,1;2,تعزيز الأمن السيبراني,إدارة هويات الدخول والصلاحيات
+2-3-1,main,,2,Cybersecurity Defense,2-3,System and Processing Facilities Protection,OT/ICS system protection requirements to include the following,1;2;3,تعزيز الأمن السيبراني,حماية الأنظمة وأجهزة معالجة المعلومات
+2-3-1-1,sub,2-3-1,2,Cybersecurity Defense,2-3,System and Processing Facilities Protection,Keep malware and advanced threat protection up to date,1;2,تعزيز الأمن السيبراني,حماية الأنظمة وأجهزة معالجة المعلومات
+2-3-1-2,sub,2-3-1,2,Cybersecurity Defense,2-3,System and Processing Facilities Protection,Review and harden security configurations periodically,1,تعزيز الأمن السيبراني,حماية الأنظمة وأجهزة معالجة المعلومات
+2-3-1-3,sub,2-3-1,2,Cybersecurity Defense,2-3,System and Processing Facilities Protection,Apply patches and upgrades periodically per vendor guidance,1,تعزيز الأمن السيبراني,حماية الأنظمة وأجهزة معالجة المعلومات
+2-3-1-4,sub,2-3-1,2,Cybersecurity Defense,2-3,System and Processing Facilities Protection,Apply least privilege and least functionality,1;2,تعزيز الأمن السيبراني,حماية الأنظمة وأجهزة معالجة المعلومات
+2-3-1-5,sub,2-3-1,2,Cybersecurity Defense,2-3,System and Processing Facilities Protection,"Keep SIS controllers in the correct, tamper-resistant operating mode",1;2,تعزيز الأمن السيبراني,حماية الأنظمة وأجهزة معالجة المعلومات
+2-3-1-6,sub,2-3-1,2,Cybersecurity Defense,2-3,System and Processing Facilities Protection,Use application allowlisting or equivalent controls,1;2,تعزيز الأمن السيبراني,حماية الأنظمة وأجهزة معالجة المعلومات
+2-3-1-7,sub,2-3-1,2,Cybersecurity Defense,2-3,System and Processing Facilities Protection,"Dedicate, segment and harden engineering workstations and HMIs",1,تعزيز الأمن السيبراني,حماية الأنظمة وأجهزة معالجة المعلومات
+2-3-1-8,sub,2-3-1,2,Cybersecurity Defense,2-3,System and Processing Facilities Protection,Scan external media in an isolated environment before use,1;2,تعزيز الأمن السيبراني,حماية الأنظمة وأجهزة معالجة المعلومات
+2-3-1-9,sub,2-3-1,2,Cybersecurity Defense,2-3,System and Processing Facilities Protection,Restrict external media in production unless securely managed,1;2;3,تعزيز الأمن السيبراني,حماية الأنظمة وأجهزة معالجة المعلومات
+2-3-1-10,sub,2-3-1,2,Cybersecurity Defense,2-3,System and Processing Facilities Protection,Protect logs and critical files from tampering or deletion,1,تعزيز الأمن السيبراني,حماية الأنظمة وأجهزة معالجة المعلومات
+2-3-1-11,sub,2-3-1,2,Cybersecurity Defense,2-3,System and Processing Facilities Protection,"Detect and analyze unauthorized software, scripts and changes",1;2,تعزيز الأمن السيبراني,حماية الأنظمة وأجهزة معالجة المعلومات
+2-3-1-12,sub,2-3-1,2,Cybersecurity Defense,2-3,System and Processing Facilities Protection,Detect and analyze new sessions and command execution,1;2,تعزيز الأمن السيبراني,حماية الأنظمة وأجهزة معالجة المعلومات
+2-3-1-13,sub,2-3-1,2,Cybersecurity Defense,2-3,System and Processing Facilities Protection,Detect and analyze direct communication with external hosts,1;2;3,تعزيز الأمن السيبراني,حماية الأنظمة وأجهزة معالجة المعلومات
+2-3-2,main,,2,Cybersecurity Defense,2-3,System and Processing Facilities Protection,Review system protection requirements periodically,1;2,تعزيز الأمن السيبراني,حماية الأنظمة وأجهزة معالجة المعلومات
+2-4-1,main,,2,Cybersecurity Defense,2-4,Network Security Management,OT/ICS network security requirements to include the following,1;2;3,تعزيز الأمن السيبراني,إدارة أمن الشبكات
+2-4-1-1,sub,2-4-1,2,Cybersecurity Defense,2-4,Network Security Management,Segment the OT/ICS environment logically or physically from other networks,1;2;3,تعزيز الأمن السيبراني,إدارة أمن الشبكات
+2-4-1-2,sub,2-4-1,2,Cybersecurity Defense,2-4,Network Security Management,Segment zones by level and route traffic through choke points,1,تعزيز الأمن السيبراني,إدارة أمن الشبكات
+2-4-1-3,sub,2-4-1,2,Cybersecurity Defense,2-4,Network Security Management,Segment Safety Instrumented Systems from other OT/ICS networks,1;2;3,تعزيز الأمن السيبراني,إدارة أمن الشبكات
+2-4-1-4,sub,2-4-1,2,Cybersecurity Defense,2-4,Network Security Management,Restrict wireless and use it only when secured,1;2,تعزيز الأمن السيبراني,إدارة أمن الشبكات
+2-4-1-5,sub,2-4-1,2,Cybersecurity Defense,2-4,Network Security Management,Segment wireless networks from OT/ICS networks,1;2,تعزيز الأمن السيبراني,إدارة أمن الشبكات
+2-4-1-6,sub,2-4-1,2,Cybersecurity Defense,2-4,Network Security Management,"Minimize communications, services and connections between zones",1;2;3,تعزيز الأمن السيبراني,إدارة أمن الشبكات
+2-4-1-7,sub,2-4-1,2,Cybersecurity Defense,2-4,Network Security Management,Do not expose remote authentication or access services on external-facing hosts,1;2;3,تعزيز الأمن السيبراني,إدارة أمن الشبكات
+2-4-1-8,sub,2-4-1,2,Cybersecurity Defense,2-4,Network Security Management,Expose only authorized business-critical services to OT networks; limit vulnerable services,1;2;3,تعزيز الأمن السيبراني,إدارة أمن الشبكات
+2-4-1-9,sub,2-4-1,2,Cybersecurity Defense,2-4,Network Security Management,Route corporate-to-OT access through a hardened jump host in a DMZ,1;2,تعزيز الأمن السيبراني,إدارة أمن الشبكات
+2-4-1-10,sub,2-4-1,2,Cybersecurity Defense,2-4,Network Security Management,"Connect DMZ remote access only when needed, with MFA and session recording",1;2,تعزيز الأمن السيبراني,إدارة أمن الشبكات
+2-4-1-11,sub,2-4-1,2,Cybersecurity Defense,2-4,Network Security Management,Use proxies for all machine-to-machine traffic between corporate and OT zones,1;2,تعزيز الأمن السيبراني,إدارة أمن الشبكات
+2-4-1-12,sub,2-4-1,2,Cybersecurity Defense,2-4,Network Security Management,Use dedicated gateways between OT and corporate networks,1,تعزيز الأمن السيبراني,إدارة أمن الشبكات
+2-4-1-13,sub,2-4-1,2,Cybersecurity Defense,2-4,Network Security Management,Host systems that need corporate services in a dedicated DMZ,1;2;3,تعزيز الأمن السيبراني,إدارة أمن الشبكات
+2-4-1-14,sub,2-4-1,2,Cybersecurity Defense,2-4,Network Security Management,Restrict industrial protocols and ports to the minimum needed,1;2;3,تعزيز الأمن السيبراني,إدارة أمن الشبكات
+2-4-1-15,sub,2-4-1,2,Cybersecurity Defense,2-4,Network Security Management,Use vendor-certified patches tested in a separate environment first,1;2,تعزيز الأمن السيبراني,إدارة أمن الشبكات
+2-4-1-16,sub,2-4-1,2,Cybersecurity Defense,2-4,Network Security Management,"Document and maintain network architecture, data flows and dependencies",1;2;3,تعزيز الأمن السيبراني,إدارة أمن الشبكات
+2-4-2,main,,2,Cybersecurity Defense,2-4,Network Security Management,Review network security requirements periodically,1;2,تعزيز الأمن السيبراني,إدارة أمن الشبكات
+2-5-1,main,,2,Cybersecurity Defense,2-5,Mobile Devices Security,Mobile device security requirements to include the following,1;2,تعزيز الأمن السيبراني,أمن الأجهزة المحمولة
+2-5-1-1,sub,2-5-1,2,Cybersecurity Defense,2-5,Mobile Devices Security,Restrict mobile device use with risk assessment and time-limited approval,1;2,تعزيز الأمن السيبراني,أمن الأجهزة المحمولة
+2-5-1-2,sub,2-5-1,2,Cybersecurity Defense,2-5,Mobile Devices Security,"Harden, patch and scan mobile devices; use them only as intended",1;2,تعزيز الأمن السيبراني,أمن الأجهزة المحمولة
+2-5-1-3,sub,2-5-1,2,Cybersecurity Defense,2-5,Mobile Devices Security,Allow only approved mobile devices to connect to OT,1;2,تعزيز الأمن السيبراني,أمن الأجهزة المحمولة
+2-5-1-4,sub,2-5-1,2,Cybersecurity Defense,2-5,Mobile Devices Security,Manage mobile devices centrally (MDM),1,تعزيز الأمن السيبراني,أمن الأجهزة المحمولة
+2-5-1-5,sub,2-5-1,2,Cybersecurity Defense,2-5,Mobile Devices Security,Encrypt mobile devices that access OT assets,1,تعزيز الأمن السيبراني,أمن الأجهزة المحمولة
+2-5-2,main,,2,Cybersecurity Defense,2-5,Mobile Devices Security,Review mobile device security requirements periodically,1;2,تعزيز الأمن السيبراني,أمن الأجهزة المحمولة
+2-6-1,main,,2,Cybersecurity Defense,2-6,Data and Information Protection,OT/ICS data protection requirements to include the following,1;2;3,تعزيز الأمن السيبراني,حماية البيانات والمعلومات
+2-6-1-1,sub,2-6-1,2,Cybersecurity Defense,2-6,Data and Information Protection,Protect data at rest and in transit according to classification,1;2;3,تعزيز الأمن السيبراني,حماية البيانات والمعلومات
+2-6-1-2,sub,2-6-1,2,Cybersecurity Defense,2-6,Data and Information Protection,Use data leakage prevention for classified data,1;2,تعزيز الأمن السيبراني,حماية البيانات والمعلومات
+2-6-1-3,sub,2-6-1,2,Cybersecurity Defense,2-6,Data and Information Protection,Securely wipe OT asset data before decommissioning,1;2,تعزيز الأمن السيبراني,حماية البيانات والمعلومات
+2-6-1-4,sub,2-6-1,2,Cybersecurity Defense,2-6,Data and Information Protection,Limit and strictly control use of OT data outside production,1,تعزيز الأمن السيبراني,حماية البيانات والمعلومات
+2-6-2,main,,2,Cybersecurity Defense,2-6,Data and Information Protection,Review data protection requirements periodically,1;2,تعزيز الأمن السيبراني,حماية البيانات والمعلومات
+2-7-1,main,,2,Cybersecurity Defense,2-7,Cryptography,Use cryptography in line with the National Cryptographic Standard (NCS-1:2020),1;2;3,تعزيز الأمن السيبراني,التشفير
+2-7-2,main,,2,Cybersecurity Defense,2-7,Cryptography,Review cryptography requirements periodically,1;2,تعزيز الأمن السيبراني,التشفير
+2-8-1,main,,2,Cybersecurity Defense,2-8,Backup and Recovery Management,OT/ICS backup requirements to include the following,1;2;3,تعزيز الأمن السيبراني,إدارة النسخ الاحتياطية
+2-8-1-1,sub,2-8-1,2,Cybersecurity Defense,2-8,Backup and Recovery Management,Back up all OT assets to central and offline storage,1;2;3,تعزيز الأمن السيبراني,إدارة النسخ الاحتياطية
+2-8-1-2,sub,2-8-1,2,Cybersecurity Defense,2-8,Backup and Recovery Management,Include critical configurations and engineering files in backups,1;2;3,تعزيز الأمن السيبراني,إدارة النسخ الاحتياطية
+2-8-1-3,sub,2-8-1,2,Cybersecurity Defense,2-8,Backup and Recovery Management,Set backup frequency by asset classification and risk,1;2;3,تعزيز الأمن السيبراني,إدارة النسخ الاحتياطية
+2-8-1-4,sub,2-8-1,2,Cybersecurity Defense,2-8,Backup and Recovery Management,"Secure access to, storage of and transfer of backups and media",1;2;3,تعزيز الأمن السيبراني,إدارة النسخ الاحتياطية
+2-8-2,main,,2,Cybersecurity Defense,2-8,Backup and Recovery Management,Review backup requirements periodically,1;2,تعزيز الأمن السيبراني,إدارة النسخ الاحتياطية
+2-9-1,main,,2,Cybersecurity Defense,2-9,Vulnerabilities Management,OT/ICS vulnerability management requirements to include the following,1;2;3,تعزيز الأمن السيبراني,إدارة الثغرات
+2-9-1-1,sub,2-9-1,2,Cybersecurity Defense,2-9,Vulnerabilities Management,Scope vulnerability assessments to avoid production impact,1;2;3,تعزيز الأمن السيبراني,إدارة الثغرات
+2-9-1-2,sub,2-9-1,2,Cybersecurity Defense,2-9,Vulnerabilities Management,"Remediate critical, high-risk vulnerabilities in a timely way",1,تعزيز الأمن السيبراني,إدارة الثغرات
+2-9-1-3,sub,2-9-1,2,Cybersecurity Defense,2-9,Vulnerabilities Management,Assess OT/ICS vulnerabilities periodically,1;2;3,تعزيز الأمن السيبراني,إدارة الثغرات
+2-9-2,main,,2,Cybersecurity Defense,2-9,Vulnerabilities Management,Review vulnerability management requirements periodically,1;2,تعزيز الأمن السيبراني,إدارة الثغرات
+2-10-1,main,,2,Cybersecurity Defense,2-10,Penetration Testing,OT/ICS penetration testing requirements to include the following,1;2;3,تعزيز الأمن السيبراني,اختبار الاختراق
+2-10-1-1,sub,2-10-1,2,Cybersecurity Defense,2-10,Penetration Testing,"Cover OT networks in scope, using qualified testers",1,تعزيز الأمن السيبراني,اختبار الاختراق
+2-10-1-2,sub,2-10-1,2,Cybersecurity Defense,2-10,Penetration Testing,Avoid production impact or test in an identical environment,1,تعزيز الأمن السيبراني,اختبار الاختراق
+2-10-1-3,sub,2-10-1,2,Cybersecurity Defense,2-10,Penetration Testing,Run OT/ICS penetration tests periodically,1;2;3,تعزيز الأمن السيبراني,اختبار الاختراق
+2-10-1-4,sub,2-10-1,2,Cybersecurity Defense,2-10,Penetration Testing,Define passive alternatives where active testing could affect production,1,تعزيز الأمن السيبراني,اختبار الاختراق
+2-10-2,main,,2,Cybersecurity Defense,2-10,Penetration Testing,Review penetration testing requirements periodically,1,تعزيز الأمن السيبراني,اختبار الاختراق
+2-11-1,main,,2,Cybersecurity Defense,2-11,Cybersecurity Event Logs and Monitoring Management,OT/ICS logging and monitoring requirements to include the following,1;2;3,تعزيز الأمن السيبراني,إدارة سجلات الأحداث ومراقبة الأمن السيبراني
+2-11-1-1,sub,2-11-1,2,Cybersecurity Defense,2-11,Cybersecurity Event Logs and Monitoring Management,Enable event logs and audit trails on all OT assets,1;2;3,تعزيز الأمن السيبراني,إدارة سجلات الأحداث ومراقبة الأمن السيبراني
+2-11-1-2,sub,2-11-1,2,Cybersecurity Defense,2-11,Cybersecurity Event Logs and Monitoring Management,Detect and log failed access attempts to monitoring systems,1;2;3,تعزيز الأمن السيبراني,إدارة سجلات الأحداث ومراقبة الأمن السيبراني
+2-11-1-3,sub,2-11-1,2,Cybersecurity Defense,2-11,Cybersecurity Event Logs and Monitoring Management,Review logs and audit trails continuously and in depth,1,تعزيز الأمن السيبراني,إدارة سجلات الأحداث ومراقبة الأمن السيبراني
+2-11-1-4,sub,2-11-1,2,Cybersecurity Defense,2-11,Cybersecurity Event Logs and Monitoring Management,Monitor and analyze user behavior (UBA),1,تعزيز الأمن السيبراني,إدارة سجلات الأحداث ومراقبة الأمن السيبراني
+2-11-1-5,sub,2-11-1,2,Cybersecurity Defense,2-11,Cybersecurity Event Logs and Monitoring Management,"Detect program uploads and downloads on OT assets, including SIS",1,تعزيز الأمن السيبراني,إدارة سجلات الأحداث ومراقبة الأمن السيبراني
+2-11-1-6,sub,2-11-1,2,Cybersecurity Defense,2-11,Cybersecurity Event Logs and Monitoring Management,Monitor all remote access sessions,1;2,تعزيز الأمن السيبراني,إدارة سجلات الأحداث ومراقبة الأمن السيبراني
+2-11-1-7,sub,2-11-1,2,Cybersecurity Defense,2-11,Cybersecurity Event Logs and Monitoring Management,Detect and analyze malicious events,1;2;3,تعزيز الأمن السيبراني,إدارة سجلات الأحداث ومراقبة الأمن السيبراني
+2-11-1-8,sub,2-11-1,2,Cybersecurity Defense,2-11,Cybersecurity Event Logs and Monitoring Management,Alert when new or unauthorized devices connect,1;2;3,تعزيز الأمن السيبراني,إدارة سجلات الأحداث ومراقبة الأمن السيبراني
+2-11-1-9,sub,2-11-1,2,Cybersecurity Defense,2-11,Cybersecurity Event Logs and Monitoring Management,Tune SIEM alerts with OT threat intelligence,1,تعزيز الأمن السيبراني,إدارة سجلات الأحداث ومراقبة الأمن السيبراني
+2-11-1-10,sub,2-11-1,2,Cybersecurity Defense,2-11,Cybersecurity Event Logs and Monitoring Management,Monitor boundary access points and external connections,1;2;3,تعزيز الأمن السيبراني,إدارة سجلات الأحداث ومراقبة الأمن السيبراني
+2-11-2,main,,2,Cybersecurity Defense,2-11,Cybersecurity Event Logs and Monitoring Management,Review logging and monitoring requirements periodically,1;2,تعزيز الأمن السيبراني,إدارة سجلات الأحداث ومراقبة الأمن السيبراني
+2-12-1,main,,2,Cybersecurity Defense,2-12,Cybersecurity Incident and Threat Management,OT/ICS incident and threat management requirements to include the following,1;2;3,تعزيز الأمن السيبراني,إدارة حوادث وتهديدات الأمن السيبراني
+2-12-1-1,sub,2-12-1,2,Cybersecurity Defense,2-12,Cybersecurity Incident and Threat Management,Align OT incident response plans with organizational plans,1;2;3,تعزيز الأمن السيبراني,إدارة حوادث وتهديدات الأمن السيبراني
+2-12-1-2,sub,2-12-1,2,Cybersecurity Defense,2-12,Cybersecurity Incident and Threat Management,Perform formal incident response and root cause analysis,1;2;3,تعزيز الأمن السيبراني,إدارة حوادث وتهديدات الأمن السيبراني
+2-12-1-3,sub,2-12-1,2,Cybersecurity Defense,2-12,Cybersecurity Incident and Threat Management,Define the sequence of steps to restore normal operations,1;2;3,تعزيز الأمن السيبراني,إدارة حوادث وتهديدات الأمن السيبراني
+2-12-1-4,sub,2-12-1,2,Cybersecurity Defense,2-12,Cybersecurity Incident and Threat Management,Establish an incident communications plan,1;2;3,تعزيز الأمن السيبراني,إدارة حوادث وتهديدات الأمن السيبراني
+2-12-1-5,sub,2-12-1,2,Cybersecurity Defense,2-12,Cybersecurity Incident and Threat Management,Include SIS and OT recovery in response and continuity plans,1,تعزيز الأمن السيبراني,إدارة حوادث وتهديدات الأمن السيبراني
+2-12-1-6,sub,2-12-1,2,Cybersecurity Defense,2-12,Cybersecurity Incident and Threat Management,Train all relevant personnel in incident response,1;2;3,تعزيز الأمن السيبراني,إدارة حوادث وتهديدات الأمن السيبراني
+2-12-1-7,sub,2-12-1,2,Cybersecurity Defense,2-12,Cybersecurity Incident and Threat Management,Run cyber-attack simulation exercises periodically,1;2,تعزيز الأمن السيبراني,إدارة حوادث وتهديدات الأمن السيبراني
+2-12-1-8,sub,2-12-1,2,Cybersecurity Defense,2-12,Cybersecurity Incident and Threat Management,Use threat intelligence to identify TTPs targeting OT,1,تعزيز الأمن السيبراني,إدارة حوادث وتهديدات الأمن السيبراني
+2-12-2,main,,2,Cybersecurity Defense,2-12,Cybersecurity Incident and Threat Management,Review incident and threat management requirements periodically,1;2,تعزيز الأمن السيبراني,إدارة حوادث وتهديدات الأمن السيبراني
+2-13-1,main,,2,Cybersecurity Defense,2-13,Physical Security,OT/ICS physical security requirements to include the following,1;2;3,تعزيز الأمن السيبراني,الأمن المادي
+2-13-1-1,sub,2-13-1,2,Cybersecurity Defense,2-13,Physical Security,Keep lists of personnel authorized for sensitive OT locations,1;2;3,تعزيز الأمن السيبراني,الأمن المادي
+2-13-1-2,sub,2-13-1,2,Cybersecurity Defense,2-13,Physical Security,Use real-time intrusion alarms and surveillance with defined response,1,تعزيز الأمن السيبراني,الأمن المادي
+2-13-1-3,sub,2-13-1,2,Cybersecurity Defense,2-13,Physical Security,Monitor physical access points and perimeters continuously,1;2;3,تعزيز الأمن السيبراني,الأمن المادي
+2-13-1-4,sub,2-13-1,2,Cybersecurity Defense,2-13,Physical Security,Lock cabinets that contain control systems or sensitive assets,1;2;3,تعزيز الأمن السيبراني,الأمن المادي
+2-13-1-5,sub,2-13-1,2,Cybersecurity Defense,2-13,Physical Security,"Strictly limit physical access to all OT assets, including SIS",1;2,تعزيز الأمن السيبراني,الأمن المادي
+2-13-1-6,sub,2-13-1,2,Cybersecurity Defense,2-13,Physical Security,Keep visitor access records for restricted OT locations,1;2;3,تعزيز الأمن السيبراني,الأمن المادي
+2-13-1-7,sub,2-13-1,2,Cybersecurity Defense,2-13,Physical Security,Monitor contractor and vendor work,1;2,تعزيز الأمن السيبراني,الأمن المادي
+2-13-1-8,sub,2-13-1,2,Cybersecurity Defense,2-13,Physical Security,Train security guards on OT physical security duties,1;2;3,تعزيز الأمن السيبراني,الأمن المادي
+2-13-1-9,sub,2-13-1,2,Cybersecurity Defense,2-13,Physical Security,"Test physical security periodically, e.g. social engineering exercises",1;2,تعزيز الأمن السيبراني,الأمن المادي
+2-13-2,main,,2,Cybersecurity Defense,2-13,Physical Security,Review physical security requirements periodically,1;2,تعزيز الأمن السيبراني,الأمن المادي
+3-1-1,main,,3,Cybersecurity Resilience,3-1,Cybersecurity Resilience Aspects of Business Continuity Management (BCM),OT/ICS cybersecurity resilience requirements to include the following,1;2;3,صمود الأمن السيبراني,جوانب صمود الأمن السيبراني في إدارة استمرارية الأعمال
+3-1-1-1,sub,3-1-1,3,Cybersecurity Resilience,3-1,Cybersecurity Resilience Aspects of Business Continuity Management (BCM),Define the activities needed to keep minimum OT operations running,1;2;3,صمود الأمن السيبراني,جوانب صمود الأمن السيبراني في إدارة استمرارية الأعمال
+3-1-1-2,sub,3-1-1,3,Cybersecurity Resilience,3-1,Cybersecurity Resilience Aspects of Business Continuity Management (BCM),"Provide redundant OT networks, connections and devices based on risk",1;2,صمود الأمن السيبراني,جوانب صمود الأمن السيبراني في إدارة استمرارية الأعمال
+3-1-1-3,sub,3-1-1,3,Cybersecurity Resilience,3-1,Cybersecurity Resilience Aspects of Business Continuity Management (BCM),"Include OT in BCP, BIA, RTO and RPO",1;2;3,صمود الأمن السيبراني,جوانب صمود الأمن السيبراني في إدارة استمرارية الأعمال
+3-1-1-4,sub,3-1-1,3,Cybersecurity Resilience,3-1,Cybersecurity Resilience Aspects of Business Continuity Management (BCM),Include OT in the disaster recovery plan,1;2;3,صمود الأمن السيبراني,جوانب صمود الأمن السيبراني في إدارة استمرارية الأعمال
+3-1-1-5,sub,3-1-1,3,Cybersecurity Resilience,3-1,Cybersecurity Resilience Aspects of Business Continuity Management (BCM),Fail to a safe state after cyber-caused failures,1;2;3,صمود الأمن السيبراني,جوانب صمود الأمن السيبراني في إدارة استمرارية الأعمال
+3-1-1-6,sub,3-1-1,3,Cybersecurity Resilience,3-1,Cybersecurity Resilience Aspects of Business Continuity Management (BCM),Test OT recovery plans and run tabletop exercises periodically,1;2,صمود الأمن السيبراني,جوانب صمود الأمن السيبراني في إدارة استمرارية الأعمال
+3-1-2,main,,3,Cybersecurity Resilience,3-1,Cybersecurity Resilience Aspects of Business Continuity Management (BCM),Review resilience requirements periodically,1;2,صمود الأمن السيبراني,جوانب صمود الأمن السيبراني في إدارة استمرارية الأعمال
+4-1-1,main,,4,Third-Party Cybersecurity,4-1,Third-Party Cybersecurity,OT/ICS third-party cybersecurity requirements to include the following,1;2;3,الأمن السيبراني المتعلق بالأطراف الخارجية,الأمن السيبراني للأطراف الخارجية
+4-1-1-1,sub,4-1-1,4,Third-Party Cybersecurity,4-1,Third-Party Cybersecurity,Include cybersecurity requirements across OT procurement,1;2;3,الأمن السيبراني المتعلق بالأطراف الخارجية,الأمن السيبراني للأطراف الخارجية
+4-1-1-2,sub,4-1-1,4,Third-Party Cybersecurity,4-1,Third-Party Cybersecurity,"Define requirements for evaluating, selecting and sharing information with third parties",1;2,الأمن السيبراني المتعلق بالأطراف الخارجية,الأمن السيبراني للأطراف الخارجية
+4-1-1-3,sub,4-1-1,4,Third-Party Cybersecurity,4-1,Third-Party Cybersecurity,Require vendors to follow a documented secure development lifecycle,1;2,الأمن السيبراني المتعلق بالأطراف الخارجية,الأمن السيبراني للأطراف الخارجية
+4-1-1-4,sub,4-1-1,4,Third-Party Cybersecurity,4-1,Third-Party Cybersecurity,Assess and audit third-party providers periodically,1,الأمن السيبراني المتعلق بالأطراف الخارجية,الأمن السيبراني للأطراف الخارجية
+4-1-2,main,,4,Third-Party Cybersecurity,4-1,Third-Party Cybersecurity,Review third-party cybersecurity requirements periodically,1;2,الأمن السيبراني المتعلق بالأطراف الخارجية,الأمن السيبراني للأطراف الخارجية
