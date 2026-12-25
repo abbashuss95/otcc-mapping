@@ -64,12 +64,13 @@ All screenshots are of the real Explorer file in this repository, taken in Chrom
 
 ```mermaid
 flowchart LR
-    A["Published by the NCA<br>OTCC-1:2022 document<br>Mapping Annex (PDF)<br>Assessment Tool (Excel)"]
-    B["This repository: data/<br>169 controls and levels<br>official mapping: 1,221 refs<br>inferred mapping: current NIST"]
-    C["Checked on every change<br>JSON Schemas<br>tests + CI"]
-    D["What you use<br>Explorer: one HTML file<br>Excel / CSV exports<br>JSON · otcc CLI"]
-    A -- source --> B --> C --> D
+    A["NCA documents"] --> B["Data files"] --> C["Automatic checks"] --> D["Explorer, Excel, JSON"]
 ```
+
+1. **NCA documents:** the OTCC-1:2022 document, the Methodology and Mapping Annex (PDF) and the Assessment and Compliance Tool (Excel).
+2. **Data files** in `data/`: the 169 controls with their levels and Arabic names, the official mapping (1,221 NCA references) and this project's inferred mapping to current NIST versions.
+3. **Automatic checks** on every change: JSON Schemas, tests and CI.
+4. **What you use:** the Explorer (one HTML file), Excel and CSV exports, JSON for tools, and the `otcc` command line.
 
 The official mapping is copied from the NCA annex exactly, mistakes included (they are listed, not silently fixed). The inferred mapping is kept in a separate file, so you always know whose claim you are reading.
 
