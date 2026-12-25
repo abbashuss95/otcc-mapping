@@ -171,6 +171,7 @@ const T = {
   en: {
     title: "OTCC Explorer", subtitle: "NCA OTCC-1:2022 controls mapped to IEC 62443 and NIST. Unofficial.",
     searchPh: "Search a topic, an OTCC ID, or a standard ID such as SR 5.1 or CM-8",
+    searchPhMid: "Search a topic, OTCC ID or SR 5.1", searchPhShort: "Topic or ID",
     domain: "Domain", subdomain: "Subdomain", level: "Facility level", standard: "Standard", source: "Mapping source",
     all: "All", any: "Any", l1: "Level 1 (most critical)", l2: "Level 2", l3: "Level 3",
     both: "Official and inferred", official: "Official (NCA annex)", inferred: "Inferred (this project)",
@@ -186,6 +187,7 @@ const T = {
   ar: {
     title: "مستكشف OTCC", subtitle: "ضوابط OTCC-1:2022 من الهيئة الوطنية للأمن السيبراني مربوطة بـ IEC 62443 وNIST. غير رسمي.",
     searchPh: "ابحث بموضوع أو رقم ضابط أو رقم معيار مثل SR 5.1 أو CM-8",
+    searchPhMid: "ابحث بموضوع أو رقم ضابط أو معيار", searchPhShort: "موضوع أو رقم",
     domain: "المكون الأساسي", subdomain: "المكون الفرعي", level: "مستوى المنشأة", standard: "المعيار", source: "مصدر الربط",
     all: "الكل", any: "أي معيار", l1: "المستوى 1 (الأعلى حساسية)", l2: "المستوى 2", l3: "المستوى 3",
     both: "الرسمي والمستنتج", official: "رسمي (ملحق الهيئة)", inferred: "مستنتج (من المشروع)",
@@ -249,11 +251,27 @@ function applyLang() {
     const v = T[L][el.dataset.i18n === "official" && el.tagName === "A" ? "officialLink" : el.dataset.i18n];
     if (typeof v === "string") el.textContent = v;
   });
-  document.querySelectorAll("[data-i18n-ph]").forEach((el) => { el.placeholder = T[L][el.dataset.i18nPh]; });
+  fitPlaceholder();
   $("lang").textContent = t("lang");
   labelSelects();
   renderTries();
   render();
+}
+
+// A placeholder can't wrap, so on narrow screens use the longest wording that fits the box.
+function fitPlaceholder() {
+  const el = $("q");
+  const cs = getComputedStyle(el);
+  const room = el.clientWidth - parseFloat(cs.paddingLeft || 0) - parseFloat(cs.paddingRight || 0) - 24;
+  let ctx = null;
+  try { ctx = document.createElement("canvas").getContext("2d"); } catch (_) { /* no canvas */ }
+  const fits = (txt) => {
+    if (!ctx || !(room > 0)) return true;
+    ctx.font = `${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`;
+    return ctx.measureText(txt).width <= room;
+  };
+  const options = ["searchPh", "searchPhMid", "searchPhShort"].map((k) => t(k));
+  el.placeholder = options.find(fits) || options[options.length - 1];
 }
 
 function renderTries() {
@@ -431,6 +449,7 @@ function wire() {
   $("copy").addEventListener("click", copyTsv);
   // Embedded viewers (for example a sandboxed frame) can block file downloads: offer copy only there.
   if (window.self !== window.top) $("export").hidden = true;
+  window.addEventListener("resize", fitPlaceholder);
   $("lang").addEventListener("click", () => {
     state.lang = state.lang === "en" ? "ar" : "en";
     store.set("otcc-lang", state.lang);
