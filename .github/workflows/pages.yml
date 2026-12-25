@@ -33,6 +33,9 @@ jobs:
           mkdir -p _site
           cp site/* _site/
           cp exports/otcc.json _site/otcc.json
+          # Bust browser caches so visitors get the new app.js and style.css right after a deploy.
+          v="${GITHUB_SHA::7}"
+          sed -i "s|href=\"style.css\"|href=\"style.css?v=$v\"|; s|src=\"app.js\"|src=\"app.js?v=$v\"|" _site/index.html
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
